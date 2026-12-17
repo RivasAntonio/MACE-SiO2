@@ -7,14 +7,14 @@ Companion code, structures, trained potentials, simulation protocols, processed 
 > *Universidad Pablo de Olavide & Universidad de Sevilla*
 
 - **GitHub Repository** (`https://github.com/RivasAntonio/MACE-SiO2`, `< 100 MB` per file): simulation scripts, multi-head fine-tuning protocol, processing/plotting pipelines, canonical input structures, compact domain potentials (`MACE-SiO2`, `DeePMD`), and pre-processed tabular datasets + manuscript figures.
-- **Zenodo Archive** (`DOI: 10.5281/zenodo.XXXXXXX` — update placeholder before submission): all files `> 100 MB`, foundation models (`MACE-MP-0`, `MACE-MatPES-r2SCAN-0`), the 26,507-frame r$^2$SCAN+rVV10 training/validation/test `.xyz` splits, all raw MLFF trajectories (`.traj`, `.lammpstrj`) and thermodynamic logs (`.log`), raw VASP DFT outputs (`POTCAR` excluded), and fine-tuning logs/checkpoints.
+- **Zenodo Archive** (`https://doi.org/10.5281/zenodo.25330389`): all files `> 100 MB`, foundation models (`MACE-MP-0`, `MACE-MatPES-r2SCAN-0`), the 26,507-frame r$^2$SCAN+rVV10 training/validation/test `.xyz` splits, all raw MLFF trajectories (`.traj`, `.lammpstrj`) and thermodynamic logs (`.log`), raw VASP DFT outputs (`POTCAR` excluded), and fine-tuning logs/checkpoints.
 
 ---
 
 ## 1. Scientific Highlights
 
-- **Compact Pressure-Sampled Training Set**: **26,507** r$^2$SCAN+rVV10 configurations across **31** $\mathrm{SiO_2}$ structures (27 zeolites + 4 dense polymorphs) sampled at $-0.40, -0.20, 0.00, +1.00, +1.50\ \text{GPa}$ (relaxations, 300–1500 K NVT ramps, and 450/1000 K NPT MD) — 11× smaller than Si-ZEO22 (`DeePMD`).
-- **941-State Multi-Pressure Benchmark (199 Frameworks)**: `MACE-SiO2` achieves **$\mathrm{MAE}(\Delta E_{\mathrm{quartz}}) = 1.01\ \text{meV/atom}$** ($\mathrm{MAE}(\Delta H) = 1.31\ \text{meV/atom}$) and **$1.56\%$** cell volume MAE against r$^2$SCAN+rVV10, compared with $9.18\ \text{meV/atom}$ / $2.81\%$ (`DeePMD`), $45.82\ \text{meV/atom}$ / $6.28\%$ (`MACE-MP-0`, which places 98/197 zeolites below $\alpha$-quartz at 0 GPa), and $39.25\ \text{meV/atom}$ / $3.70\%$ (`MACE-MatPES-r2SCAN-0`).
+- **Compact Pressure-Sampled Training Set**: **26,507** $\mathrm{r}^2$SCAN+rVV10 configurations across **31** $\mathrm{SiO_2}$ structures (27 zeolites + 4 dense polymorphs) sampled at $-0.40, -0.20, 0.00, +1.00, +1.50\ \text{GPa}$ (relaxations, 300–1500 K NVT ramps, and 450/1000 K NPT MD) — 11× smaller than Si-ZEO22 (`DeePMD`).
+- **941-State Multi-Pressure Benchmark (199 Frameworks)**: `MACE-SiO2` achieves **$\mathrm{MAE}(\Delta E_{\mathrm{quartz}}) = 1.01\ \text{meV/atom}$** ($\mathrm{MAE}(\Delta H) = 1.31\ \text{meV/atom}$) and **$1.56\%$** cell volume MAE against $\mathrm{r}^2$SCAN+rVV10, compared with $9.18\ \text{meV/atom}$ / $2.81\%$ (`DeePMD`), $45.82\ \text{meV/atom}$ / $6.28\%$ (`MACE-MP-0`, which places 98/197 zeolites below $\alpha$-quartz at 0 GPa), and $39.25\ \text{meV/atom}$ / $3.70\%$ (`MACE-MatPES-r2SCAN-0`).
 - **Zero-Shot Transfer to Unseen Topologies**: Equal accuracy on the **173** frameworks absent from training ($1.01\ \text{meV/atom}$), including **56** large- and extra-large-pore ($\ge 12\text{MR}$) frameworks ($1.38\ \text{meV/atom}$ MAE in $\Delta E$, $1.13\%$ volume MAE).
 - **Collective Mechanics & Phase Transitions**:
   - **AFI (SSZ-24)**: Unconstrained internal relaxation lowers `MACE-SiO2` $K_0$ from $51.3\ \text{GPa}$ ($P6/mcc$-fixed) to $18.1\ \text{GPa}$ (DFT: $21.2\ \text{GPa}$; Exp.: $21.7 \pm 0.3\ \text{GPa}$).
@@ -98,7 +98,7 @@ python scripts/plotting/run_all_plotting.py
 Outputs (`.pdf` + 300 dpi `.png`) are written to `figures/`. Override paths anytime via `MACE_DATA_DIR` / `MACE_FIGURES_DIR`.
 
 ### 3.3 Full Raw-to-Processed Reproduction (With Zenodo Bundles)
-1. Download the `.tar.gz` archives from **Zenodo (`DOI: 10.5281/zenodo.XXXXXXX`)** and verify checksums:
+1. Download the `.tar.gz` archives from **Zenodo (`https://doi.org/10.5281/zenodo.25330389`)** and verify checksums:
    ```bash
    sha256sum -c SHA256SUMS.txt
    ```
@@ -146,7 +146,7 @@ calc = MACECalculator(
 | **Figs. S9–S11** | Compendium Si–O / O–Si–O / Si–O–Si geometry & pore classification | `T00_compendium_728/` | `process_t00_compendium.py`, `process_t00_poreblazer.py` | `plot_compendium_geometry_and_rings.py`, `plot_figure1_geometric_classification.py` | `benchmark_941/` |
 | **Figs. S12–S14** | 0 GPa & multi-pressure $\Delta E/\Delta H$ vs. FD & ring errors by pressure | `F02_benchmark_941/` | `benchmark_941/relax_compendium.py` | `plot_f03_f06_benchmark_941_si.py` | `benchmark_941/` |
 | **Fig. S15** | Shear stiffness softening ($k_{\min}$ vs. $k_{\mathrm{SP}}$) across 89 frameworks | `shear_S21/` | `process_shear_s21.py` | `plot_shear_stiffness_scaling.py` | — (DFT in Zenodo `07_raw_dft_*`) |
-| **Fig. S18** | r$^2$SCAN+rVV10 vs. r$^2$SCAN against experimental calorimetry | `S20_calorimetry/` | `calorimetry/` | `plot_s20_calorimetry.py` | — |
+| **Fig. S18** | $\mathrm{r}^2$SCAN+rVV10 vs. $\mathrm{r}^2$SCAN against experimental calorimetry | `S20_calorimetry/` | `calorimetry/` | `plot_s20_calorimetry.py` | — |
 
 ---
 

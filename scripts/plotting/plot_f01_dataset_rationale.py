@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 from matplotlib.gridspec import GridSpec
 from scipy.stats import gaussian_kde
 
-C_OURS, C_SZ, C_MP, C_IZA = '#ff7f0e', '#1f77b4', '#2ca02c', '#9a9a9a'
+C_OURS, C_SZ, C_MP, C_IZA, C_IZA_PTS = '#ff7f0e', '#1f77b4', '#2ca02c', '#9a9a9a', '#000000'
 INK, MUTED = '#222222', '#666666'
 plt.rcParams.update({'font.size': 7, 'axes.labelsize': 7, 'xtick.labelsize': 6, 'ytick.labelsize': 6,
                      'axes.linewidth': 0.6, 'xtick.major.width': 0.6, 'ytick.major.width': 0.6,
@@ -31,11 +31,11 @@ rng = np.random.default_rng(1)
 import sys
 NOF = '--with-f' not in sys.argv      # five-panel version without (f), for main.tex (the comparison of models is in the benchmark)
 
-fig = plt.figure(figsize=(7.1, 5.0))
+fig = plt.figure(figsize=(7.0, 6.6))
 if NOF:
-    gs = GridSpec(2, 3, figure=fig, width_ratios=[1.0, 1.0, 1.0], height_ratios=[1.12, 1.0],
-                  hspace=0.52, wspace=0.55, left=0.075, right=0.99, top=0.90, bottom=0.11)
-    POS = dict(a=gs[0, 0:2], b=gs[0, 2], c=gs[1, 0], d=gs[1, 1], e=gs[1, 2])
+    gs = GridSpec(2, 3, figure=fig, width_ratios=[1.0, 1.0, 1.0], height_ratios=[1.08, 1.0],
+                  hspace=0.38, wspace=0.52, left=0.075, right=0.985, top=0.915, bottom=0.09)
+    POS = dict(a=gs[0, 0:2], b=gs[0, 2], c=gs[1, 0], d=gs[1, 1:3])
 else:
     gs = GridSpec(2, 4, figure=fig, width_ratios=[1.0, 1.0, 1.0, 1.0], height_ratios=[1.12, 1.0],
                   hspace=0.52, wspace=0.62, left=0.075, right=0.99, top=0.90, bottom=0.11)
@@ -44,7 +44,7 @@ else:
 # ---------------- (a) local-environment map ----------------
 axa = fig.add_subplot(POS['a'])
 Yi, Yo, Ys, Ym = (E[k]['Y'][:, :2] for k in ('iza', 'ours', 'sizeo22', 'matpes'))
-axa.scatter(Yi[:, 0], Yi[:, 1], s=3, c=C_IZA, alpha=0.55, lw=0, label='IZA silicate T sites (static)', zorder=1)
+axa.scatter(Yi[:, 0], Yi[:, 1], s=3.2, c=C_IZA_PTS, alpha=0.55, lw=0, label='IZA silicate T sites (static)', zorder=1)
 # Si-ZEO22: KDE contours enclosing 50 / 90 / 99 % of the environments
 sub = Ys[rng.choice(len(Ys), 4000, replace=False)]
 kde = gaussian_kde(sub.T, bw_method=0.18)
@@ -62,7 +62,7 @@ axa.set_ylabel('PC2')
 axa.set_xlabel('PC1 of local SOAP (6 Å):   ← denser (more Si within 6 Å)   |   more open →')
 axa.text(-0.345, -0.232, 'dense polymorphs + compressed zeolites', ha='left', va='bottom', fontsize=5.6, color=INK, bbox=dict(boxstyle='round,pad=0.15', fc='white', ec='none', alpha=0.85), zorder=6)
 from matplotlib.lines import Line2D
-h = [Line2D([], [], ls='', marker='o', ms=3, mfc=C_IZA, mec='none', label='IZA silicates (static T sites)'),
+h = [Line2D([], [], ls='', marker='o', ms=3, mfc=C_IZA_PTS, mec='none', label='IZA silicates (static T sites)'),
      Line2D([], [], color=C_SZ, lw=1.0, label='Si-ZEO22 (PBE-D3BJ): 50/90/99 %'),
      Line2D([], [], ls='', marker='o', ms=3, mfc=C_OURS, mec='none', label='This work (r$^2$SCAN+rVV10)'),
      Line2D([], [], ls='', marker='^', ms=4, mfc='none', mec=C_MP, label='MatPES SiO$_2$ (foundation; our replay)')]
@@ -129,28 +129,29 @@ axc.spines[['top', 'right']].set_visible(True)
 axc.text(0.03, 0.97, f'2--98 % range\nthis work {np.mean([r["ours_p98"]-r["ours_p2"] for r in rows]):.1f} %\nSi-ZEO22 {np.mean([r["sz_p98"]-r["sz_p2"] for r in rows]):.1f} %'.replace('--', '–'),
          transform=axc.transAxes, fontsize=5.8, va='top', color=INK)
 axc.set_title('same 25 topologies', fontsize=6.5, color=MUTED, pad=2)
-axc.text(-0.38, 1.02, 'd', transform=axc.transAxes, fontweight='bold', fontsize=9)
+axc.text(-0.12 if NOF else -0.38, 1.02, 'd', transform=axc.transAxes, fontweight='bold', fontsize=9)
 
-# ---------------- (d) novelty vs pressure ----------------
-axd = fig.add_subplot(POS['e'])
-P = E['ours']['P']
-bins = [(-9, -1), (-1, -0.3), (-0.3, 0.3), (0.3, 1), (1, 2), (2, 20)]
-lab = ['<−1', '−1/−0.3', '±0.3', '0.3/1', '1/2', '>2']
-fr = []; nn = []
-for lo, hi in bins:
-    m = (P >= lo) & (P < hi); fr.append(100 * ((d_all > thr) & m).sum() / max(1, m.sum())); nn.append(m.sum())
-xb = np.arange(len(bins))
-axd.bar(xb, fr, width=0.66, color=C_OURS, edgecolor='white', lw=0.8, zorder=2)
-for xi, v in zip(xb, fr):
-    axd.text(xi, v + 1.5, f'{v:.0f}', ha='center', va='bottom', fontsize=6, color=INK)
-axd.axhline(100 * (d_all > thr).mean(), color=MUTED, lw=0.6, ls='--')
-axd.text(-0.45, 100 * (d_all > thr).mean() + 1.5, 'all frames', fontsize=5.8, color=MUTED, ha='left')
-axd.set_xticks(xb); axd.set_xticklabels(lab, fontsize=5.4, rotation=40, ha='right')
-axd.set_xlabel('instantaneous pressure (GPa)')
-axd.set_ylabel('our environments absent\nfrom Si-ZEO22 (%)')
-axd.set_ylim(0, 100)
-axd.spines[['top', 'right']].set_visible(True)
-axd.text(-0.50, 1.02, 'e', transform=axd.transAxes, fontweight='bold', fontsize=9)
+# ---------------- (e) novelty vs pressure (only when --with-f is passed) ----------------
+if not NOF and 'e' in POS:
+    axd = fig.add_subplot(POS['e'])
+    P = E['ours']['P']
+    bins = [(-9, -1), (-1, -0.3), (-0.3, 0.3), (0.3, 1), (1, 2), (2, 20)]
+    lab = ['<−1', '−1/−0.3', '±0.3', '0.3/1', '1/2', '>2']
+    fr = []; nn = []
+    for lo, hi in bins:
+        m = (P >= lo) & (P < hi); fr.append(100 * ((d_all > thr) & m).sum() / max(1, m.sum())); nn.append(m.sum())
+    xb = np.arange(len(bins))
+    axd.bar(xb, fr, width=0.66, color=C_OURS, edgecolor='white', lw=0.8, zorder=2)
+    for xi, v in zip(xb, fr):
+        axd.text(xi, v + 1.5, f'{v:.0f}', ha='center', va='bottom', fontsize=6, color=INK)
+    axd.axhline(100 * (d_all > thr).mean(), color=MUTED, lw=0.6, ls='--')
+    axd.text(-0.45, 100 * (d_all > thr).mean() + 1.5, 'all frames', fontsize=5.8, color=MUTED, ha='left')
+    axd.set_xticks(xb); axd.set_xticklabels(lab, fontsize=5.4, rotation=40, ha='right')
+    axd.set_xlabel('instantaneous pressure (GPa)')
+    axd.set_ylabel('our environments absent\nfrom Si-ZEO22 (%)')
+    axd.set_ylim(0, 100)
+    axd.spines[['top', 'right']].set_visible(True)
+    axd.text(-0.50, 1.02, 'e', transform=axd.transAxes, fontweight='bold', fontsize=9)
 
 # ---------------- (f) distance to the reference functional (compendium, energies vs quartz) ----------------
 # Reads compendium_dft.csv and compendium_<model>.csv (relax_compendium.py) and, when available, pbe_band.json
