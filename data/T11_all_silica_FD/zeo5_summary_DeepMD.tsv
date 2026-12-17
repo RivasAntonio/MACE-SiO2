@@ -1,0 +1,2 @@
+Model	Structure	Pressure_Label	Pressure_GPa	Num_Atoms	Total_Energy_eV	Energy_per_atom_eV	Volume_ang3	Volume_per_atom_ang3	FD_Si_T_per_1000ang3	a_ang	b_ang	c_ang	alpha_deg	beta_deg	gamma_deg	Space_Group	Space_Group_Number	Optimization_Time_s	Status
+DeepMD	ZEO-5	posit_00.00GPa	0.0	288	-2299.3576478019927	-7.983880721534697	9029.107354639	31.351067203607638	10.632280271944806	25.69370804165743	25.044191753956525	14.523074155358412	90.00053377489178	104.94639035728993	89.99939257385525	P2_1/c (14)	14	112.12	Converged

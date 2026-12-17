@@ -1,0 +1,4217 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<modeling>
+ <generator>
+  <i name="program" type="string">vasp </i>
+  <i name="version" type="string">6.5.0  </i>
+  <i name="subversion" type="string">16Dec24 (build Nov 24 2026 16:27:27) complex                          parallel </i>
+  <i name="platform" type="string">LinuxGNU </i>
+  <i name="date" type="string">2026 11 25 </i>
+  <i name="time" type="string">16:27:25 </i>
+ </generator>
+ <incar>
+  <i type="int" name="ISTART">     1</i>
+  <i type="string" name="PREC">Accurate</i>
+  <i type="string" name="ALGO">Normal</i>
+  <i type="logical" name="ADDGRID"> T  </i>
+  <i type="int" name="ISPIN">     1</i>
+  <i type="int" name="ICHARG">     0</i>
+  <i type="int" name="NELM">   800</i>
+  <i type="int" name="NELMIN">     4</i>
+  <i type="int" name="IBRION">     2</i>
+  <i name="EDIFF">      0.00000100</i>
+  <i type="int" name="NSW">  1000</i>
+  <i type="int" name="ISIF">     3</i>
+  <i type="int" name="ISYM">    -1</i>
+  <i name="ENCUT">    700.00000000</i>
+  <i name="ENAUG">   1400.00000000</i>
+  <i type="logical" name="LREAL"> F  </i>
+  <i type="int" name="ISMEAR">     0</i>
+  <i name="SIGMA">      0.10000000</i>
+  <i name="PSTRESS">      0.00000000</i>
+  <i type="logical" name="LWAVE"> F  </i>
+  <i type="logical" name="LCHARG"> F  </i>
+  <i type="logical" name="LSCALAPACK"> T  </i>
+  <i type="logical" name="LASPH"> T  </i>
+  <i type="string" name="METAGGA">R2SCAN</i>
+  <i type="logical" name="LUSE_VDW"> T  </i>
+  <i name="BPARAM">     11.95000000</i>
+  <i name="CPARAM">      0.00930000</i>
+ </incar>
+ <primitive_cell>
+  <structure name="primitive_cell" >
+   <crystal>
+    <varray name="basis" >
+     <v>       4.89214704       0.00000002       0.00001660 </v>
+     <v>       0.00000002       4.89214427       0.00000865 </v>
+     <v>       0.00002294       0.00001145       6.73595957 </v>
+    </varray>
+    <i name="volume">    161.21232078 </i>
+    <varray name="rec_basis" >
+     <v>       0.20440923      -0.00000000      -0.00000070 </v>
+     <v>      -0.00000000       0.20440934      -0.00000035 </v>
+     <v>      -0.00000050      -0.00000026       0.14845695 </v>
+    </varray>
+   </crystal>
+   <varray name="positions" >
+    <v>       0.31281653       0.31282036       0.00000590 </v>
+    <v>       0.18718093       0.81281933       0.24999812 </v>
+    <v>       0.68717933       0.68718313       0.49999387 </v>
+    <v>       0.81281768       0.18718159       0.75000130 </v>
+    <v>       0.23396867       0.12888511       0.19080289 </v>
+    <v>       0.37112290       0.73396627       0.44080788 </v>
+    <v>       0.76603342       0.87112129       0.69080726 </v>
+    <v>       0.62888731       0.26603108       0.94080218 </v>
+    <v>       0.73396830       0.37111482       0.55919643 </v>
+    <v>       0.26603288       0.62887964       0.05919396 </v>
+    <v>       0.12887882       0.23396640       0.80919233 </v>
+    <v>       0.87111321       0.76603098       0.30919788 </v>
+   </varray>
+  </structure>
+  <varray name="primitive_index" >
+   <v type="int" >        1 </v>
+   <v type="int" >        2 </v>
+   <v type="int" >        3 </v>
+   <v type="int" >        4 </v>
+   <v type="int" >        5 </v>
+   <v type="int" >        6 </v>
+   <v type="int" >        7 </v>
+   <v type="int" >        8 </v>
+   <v type="int" >        9 </v>
+   <v type="int" >       10 </v>
+   <v type="int" >       11 </v>
+   <v type="int" >       12 </v>
+  </varray>
+ </primitive_cell>
+ <kpoints>
+  <generation param="Monkhorst-Pack">
+   <v type="int" name="divisions">       4        4        4 </v>
+   <v name="usershift">      0.00000000       0.00000000       0.00000000 </v>
+   <v name="genvec1">      0.25000000      -0.00000000      -0.00000000 </v>
+   <v name="genvec2">     -0.00000000       0.25000000      -0.00000000 </v>
+   <v name="genvec3">      0.00000000       0.00000000       0.25000000 </v>
+   <v name="shift">      0.50000000       0.50000000       0.50000000 </v>
+  </generation>
+  <varray name="kpointlist" >
+   <v>       0.12500000       0.12500000       0.12500000 </v>
+   <v>       0.37500000       0.12500000       0.12500000 </v>
+   <v>      -0.37500000       0.12500000       0.12500000 </v>
+   <v>      -0.12500000       0.12500000       0.12500000 </v>
+   <v>       0.12500000       0.37500000       0.12500000 </v>
+   <v>       0.37500000       0.37500000       0.12500000 </v>
+   <v>      -0.37500000       0.37500000       0.12500000 </v>
+   <v>      -0.12500000       0.37500000       0.12500000 </v>
+   <v>       0.12500000      -0.37500000       0.12500000 </v>
+   <v>       0.37500000      -0.37500000       0.12500000 </v>
+   <v>      -0.37500000      -0.37500000       0.12500000 </v>
+   <v>      -0.12500000      -0.37500000       0.12500000 </v>
+   <v>       0.12500000      -0.12500000       0.12500000 </v>
+   <v>       0.37500000      -0.12500000       0.12500000 </v>
+   <v>      -0.37500000      -0.12500000       0.12500000 </v>
+   <v>      -0.12500000      -0.12500000       0.12500000 </v>
+   <v>       0.12500000       0.12500000       0.37500000 </v>
+   <v>       0.37500000       0.12500000       0.37500000 </v>
+   <v>      -0.37500000       0.12500000       0.37500000 </v>
+   <v>      -0.12500000       0.12500000       0.37500000 </v>
+   <v>       0.12500000       0.37500000       0.37500000 </v>
+   <v>       0.37500000       0.37500000       0.37500000 </v>
+   <v>      -0.37500000       0.37500000       0.37500000 </v>
+   <v>      -0.12500000       0.37500000       0.37500000 </v>
+   <v>       0.12500000      -0.37500000       0.37500000 </v>
+   <v>       0.37500000      -0.37500000       0.37500000 </v>
+   <v>      -0.37500000      -0.37500000       0.37500000 </v>
+   <v>      -0.12500000      -0.37500000       0.37500000 </v>
+   <v>       0.12500000      -0.12500000       0.37500000 </v>
+   <v>       0.37500000      -0.12500000       0.37500000 </v>
+   <v>      -0.37500000      -0.12500000       0.37500000 </v>
+   <v>      -0.12500000      -0.12500000       0.37500000 </v>
+   <v>       0.12500000       0.12500000      -0.37500000 </v>
+   <v>       0.37500000       0.12500000      -0.37500000 </v>
+   <v>      -0.37500000       0.12500000      -0.37500000 </v>
+   <v>      -0.12500000       0.12500000      -0.37500000 </v>
+   <v>       0.12500000       0.37500000      -0.37500000 </v>
+   <v>       0.37500000       0.37500000      -0.37500000 </v>
+   <v>      -0.37500000       0.37500000      -0.37500000 </v>
+   <v>      -0.12500000       0.37500000      -0.37500000 </v>
+   <v>       0.12500000      -0.37500000      -0.37500000 </v>
+   <v>       0.37500000      -0.37500000      -0.37500000 </v>
+   <v>      -0.37500000      -0.37500000      -0.37500000 </v>
+   <v>      -0.12500000      -0.37500000      -0.37500000 </v>
+   <v>       0.12500000      -0.12500000      -0.37500000 </v>
+   <v>       0.37500000      -0.12500000      -0.37500000 </v>
+   <v>      -0.37500000      -0.12500000      -0.37500000 </v>
+   <v>      -0.12500000      -0.12500000      -0.37500000 </v>
+   <v>       0.12500000       0.12500000      -0.12500000 </v>
+   <v>       0.37500000       0.12500000      -0.12500000 </v>
+   <v>      -0.37500000       0.12500000      -0.12500000 </v>
+   <v>      -0.12500000       0.12500000      -0.12500000 </v>
+   <v>       0.12500000       0.37500000      -0.12500000 </v>
+   <v>       0.37500000       0.37500000      -0.12500000 </v>
+   <v>      -0.37500000       0.37500000      -0.12500000 </v>
+   <v>      -0.12500000       0.37500000      -0.12500000 </v>
+   <v>       0.12500000      -0.37500000      -0.12500000 </v>
+   <v>       0.37500000      -0.37500000      -0.12500000 </v>
+   <v>      -0.37500000      -0.37500000      -0.12500000 </v>
+   <v>      -0.12500000      -0.37500000      -0.12500000 </v>
+   <v>       0.12500000      -0.12500000      -0.12500000 </v>
+   <v>       0.37500000      -0.12500000      -0.12500000 </v>
+   <v>      -0.37500000      -0.12500000      -0.12500000 </v>
+   <v>      -0.12500000      -0.12500000      -0.12500000 </v>
+  </varray>
+  <varray name="weights" >
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+   <v>       0.01562500 </v>
+  </varray>
+ </kpoints>
+ <parameters>
+  <separator name="general" >
+   <i type="string" name="SYSTEM">unknown system</i>
+   <i type="logical" name="LCOMPAT"> F  </i>
+  </separator>
+  <separator name="electronic" >
+   <i type="string" name="PREC">accura</i>
+   <i name="ENMAX">    700.00000000</i>
+   <i name="ENAUG">   1400.00000000</i>
+   <i name="EDIFF">      0.00000100</i>
+   <i type="int" name="IALGO">    38</i>
+   <i type="int" name="IWAVPR">    11</i>
+   <i type="int" name="NBANDS">    42</i>
+   <i type="int" name="NBANDSLOW">    -1</i>
+   <i type="int" name="NBANDSHIGH">    -1</i>
+   <i name="NELECT">     64.00000000</i>
+   <i type="int" name="TURBO">     0</i>
+   <i type="int" name="IRESTART">     0</i>
+   <i type="int" name="NREBOOT">     0</i>
+   <i type="int" name="NMIN">     0</i>
+   <i name="EREF">      0.00000000</i>
+   <separator name="electronic smearing" >
+    <i type="int" name="ISMEAR">     0</i>
+    <i name="SIGMA">      0.10000000</i>
+    <i name="KSPACING">      0.50000000</i>
+    <i type="logical" name="KGAMMA"> T  </i>
+    <i type="logical" name="KBLOWUP"> F  </i>
+   </separator>
+   <separator name="electronic projectors" >
+    <i type="logical" name="LREAL"> F  </i>
+    <v name="ROPT">      0.00000000      0.00000000</v>
+    <i type="int" name="LMAXPAW">  -100</i>
+    <i type="int" name="LMAXMIX">     2</i>
+    <i type="logical" name="NLSPLINE"> F  </i>
+   </separator>
+   <separator name="electronic startup" >
+    <i type="int" name="ISTART">     0</i>
+    <i type="int" name="ICHARG">     2</i>
+    <i type="int" name="INIWAV">     1</i>
+   </separator>
+   <separator name="electronic spin" >
+    <i type="int" name="ISPIN">     1</i>
+    <i type="logical" name="LNONCOLLINEAR"> F  </i>
+    <v name="MAGMOM">      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000</v>
+    <i name="NUPDOWN">     -1.00000000</i>
+    <i type="logical" name="LSORBIT"> F  </i>
+    <v name="SAXIS">      0.00000000      0.00000000      1.00000000</v>
+    <i type="logical" name="LSPIRAL"> F  </i>
+    <v name="QSPIRAL">      0.00000000      0.00000000      0.00000000</v>
+    <i type="logical" name="LZEROZ"> F  </i>
+   </separator>
+   <separator name="electronic exchange-correlation" >
+    <i type="logical" name="LASPH"> T  </i>
+   </separator>
+   <separator name="electronic convergence" >
+    <i type="int" name="NELM">   800</i>
+    <i type="int" name="NELMDL">     0</i>
+    <i type="int" name="NELMIN">     4</i>
+    <i name="ENINI">    700.00000000</i>
+    <separator name="electronic convergence detail" >
+     <i type="logical" name="LDIAG"> T  </i>
+     <i type="logical" name="LSUBROT"> F  </i>
+     <i name="WEIMIN">      0.00100000</i>
+     <i name="EBREAK">      0.00000001</i>
+     <i name="DEPER">      0.30000000</i>
+     <i type="int" name="NRMM">     4</i>
+     <i name="TIME">      0.40000000</i>
+    </separator>
+   </separator>
+   <separator name="electronic mixer" >
+    <i name="AMIX">      0.40000000</i>
+    <i name="BMIX">      1.00000000</i>
+    <i name="AMIN">      0.10000000</i>
+    <i name="AMIX_MAG">      1.60000000</i>
+    <i name="BMIX_MAG">      1.00000000</i>
+    <separator name="electronic mixer details" >
+     <i type="int" name="IMIX">     4</i>
+     <i type="logical" name="MIXFIRST"> F  </i>
+     <i type="int" name="MAXMIX">   -45</i>
+     <i name="WC">    100.00000000</i>
+     <i type="int" name="INIMIX">     1</i>
+     <i type="int" name="MIXPRE">     1</i>
+     <i type="int" name="MREMOVE">     5</i>
+    </separator>
+   </separator>
+   <separator name="electronic dipolcorrection" >
+    <i type="logical" name="LDIPOL"> F  </i>
+    <i type="logical" name="LMONO"> F  </i>
+    <i type="int" name="IDIPOL">     0</i>
+    <i name="EPSILON">      1.00000000</i>
+    <v name="DIPOL">   -100.00000000   -100.00000000   -100.00000000</v>
+    <i name="EFIELD">      0.00000000</i>
+    <i type="logical" name="LVACPOTAV"> F  </i>
+   </separator>
+  </separator>
+  <separator name="grids" >
+   <i type="int" name="NGX">    42</i>
+   <i type="int" name="NGY">    42</i>
+   <i type="int" name="NGZ">    60</i>
+   <i type="int" name="NGXF">    84</i>
+   <i type="int" name="NGYF">    84</i>
+   <i type="int" name="NGZF">   120</i>
+   <i type="logical" name="ADDGRID"> T  </i>
+  </separator>
+  <separator name="ionic" >
+   <i type="int" name="NSW">  1000</i>
+   <i type="int" name="IBRION">     2</i>
+   <i type="int" name="MDALGO">     0</i>
+   <i type="int" name="ISIF">     3</i>
+   <i name="PSTRESS">      0.00000000</i>
+   <i name="EDIFFG">      0.00001000</i>
+   <i type="int" name="NFREE">     1</i>
+   <i name="POTIM">      0.50000000</i>
+   <i name="SMASS">     -3.00000000</i>
+   <i name="SCALEE">      1.00000000</i>
+  </separator>
+  <separator name="ionic md" >
+   <i name="TEBEG">      0.00010000</i>
+   <i name="TEEND">      0.00010000</i>
+   <i type="int" name="NBLOCK">     1</i>
+   <i type="int" name="KBLOCK">  1000</i>
+   <i type="int" name="NPACO">   256</i>
+   <i name="APACO">     10.00000000</i>
+  </separator>
+  <separator name="symmetry" >
+   <i type="int" name="ISYM">    -1</i>
+   <i name="SYMPREC">      0.00001000</i>
+  </separator>
+  <separator name="dos" >
+   <i type="int" name="LORBIT">     0</i>
+   <v name="RWIGS">     -1.00000000     -1.00000000</v>
+   <i type="int" name="NEDOS">   301</i>
+   <i name="EMIN">     10.00000000</i>
+   <i name="EMAX">    -10.00000000</i>
+   <i name="EFERMI">      0.00000000</i>
+  </separator>
+  <separator name="writing" >
+   <i type="int" name="NWRITE">     2</i>
+   <i type="logical" name="LWAVE"> F  </i>
+   <i type="logical" name="LDOWNSAMPLE"> F  </i>
+   <i type="logical" name="LCHARG"> F  </i>
+   <i type="logical" name="LPARD"> F  </i>
+   <i type="logical" name="LVTOT"> F  </i>
+   <i type="logical" name="LVHAR"> F  </i>
+   <i type="logical" name="LELF"> F  </i>
+   <i type="logical" name="LOPTICS"> F  </i>
+   <v name="STM">      0.00000000      0.00000000      0.00000000      0.00000000      0.00000000      0.00000000      0.00000000</v>
+  </separator>
+  <separator name="performance" >
+   <i type="int" name="NPAR">     6</i>
+   <i type="int" name="NSIM">     4</i>
+   <i type="int" name="NBLK">    -1</i>
+   <i type="logical" name="LPLANE"> T  </i>
+   <i type="logical" name="LSCALAPACK"> T  </i>
+   <i type="logical" name="LSCAAWARE"> F  </i>
+   <i type="logical" name="LSCALU"> F  </i>
+   <i type="logical" name="LASYNC"> F  </i>
+   <i type="logical" name="LORBITALREAL"> F  </i>
+  </separator>
+  <separator name="miscellaneous" >
+   <i type="int" name="IDIOT">     3</i>
+   <i type="int" name="PHON_NSTRUCT">    -1</i>
+   <i type="logical" name="LMUSIC"> F  </i>
+   <v name="POMASS">     28.08500000     16.00000000</v>
+   <v name="DARWINR">      0.00000000      0.00000000</v>
+   <v name="DARWINV">      1.00000000      1.00000000</v>
+   <i type="logical" name="LCORR"> T  </i>
+  </separator>
+  <i type="logical" name="GGA_COMPAT"> T  </i>
+  <i type="logical" name="LBERRY"> F  </i>
+  <i type="int" name="ICORELEVEL">     0</i>
+  <i type="logical" name="LDAU"> F  </i>
+  <i type="int" name="I_CONSTRAINED_M">     0</i>
+  <separator name="electronic exchange-correlation" >
+   <i type="string" name="METAGGA">R2SCAN</i>
+   <i type="string" name="XC_C">1</i>
+   <i type="int" name="VOSKOWN">     0</i>
+   <i type="logical" name="LHFCALC"> F  </i>
+   <i type="string" name="PRECFOCK"></i>
+   <i type="logical" name="LSYMGRAD"> F  </i>
+   <i type="logical" name="LHFONE"> F  </i>
+   <i type="logical" name="LRHFCALC"> F  </i>
+   <i type="logical" name="LTHOMAS"> F  </i>
+   <i type="logical" name="LMODELHF"> F  </i>
+   <i type="logical" name="LFOCKACE"> F  </i>
+   <i name="ENCUT4O">     -1.00000000</i>
+   <i type="int" name="EXXOEP">     0</i>
+   <i type="int" name="FOURORBIT">     0</i>
+   <i name="AEXX">      0.00000000</i>
+   <i name="HFALPHA">      0.00000000</i>
+   <i name="MCALPHA">      0.00000000</i>
+   <i name="ALDAX">      1.00000000</i>
+   <i name="AGGAX">      1.00000000</i>
+   <i name="AMGGAX">      1.00000000</i>
+   <i name="ALDAC">      1.00000000</i>
+   <i name="AGGAC">      1.00000000</i>
+   <i name="AMGGAC">      1.00000000</i>
+   <i type="int" name="NKREDX">     1</i>
+   <i type="int" name="NKREDY">     1</i>
+   <i type="int" name="NKREDZ">     1</i>
+   <i type="logical" name="SHIFTRED"> F  </i>
+   <i type="logical" name="ODDONLY"> F  </i>
+   <i type="logical" name="EVENONLY"> F  </i>
+   <i type="int" name="LMAXFOCK">     0</i>
+   <i type="int" name="NMAXFOCKAE">     0</i>
+   <i type="logical" name="LFOCKAEDFT"> F  </i>
+   <i name="HFSCREEN">      0.00000000</i>
+   <i name="HFSCREENC">      0.00000000</i>
+   <i type="int" name="NBANDSGWLOW">     0</i>
+  </separator>
+  <separator name="vdW DFT" >
+   <i type="logical" name="LUSE_VDW"> T  </i>
+   <i type="int" name="IVDW_NL">     2</i>
+   <i type="logical" name="LSPIN_VDW"> F  </i>
+   <i name="ZAB_VDW">     -0.84910000</i>
+   <i name="GAMMA_VDW">      1.39626340</i>
+   <i name="ALPHA_VDW">      0.00000000</i>
+   <i name="PARAM1">      0.12340000</i>
+   <i name="PARAM2">      1.00000000</i>
+   <i name="BPARAM">     11.95000000</i>
+   <i name="CPARAM">      0.00930000</i>
+  </separator>
+  <separator name="model GW" >
+   <i type="int" name="MODEL_GW">     0</i>
+   <i name="MODEL_EPS0">      8.06061604</i>
+   <i name="MODEL_ALPHA">      1.00000000</i>
+  </separator>
+  <separator name="linear response parameters" >
+   <i type="logical" name="LEPSILON"> F  </i>
+   <i type="logical" name="LRPA"> F  </i>
+   <i type="logical" name="LNABLA"> F  </i>
+   <i type="logical" name="LVEL"> F  </i>
+   <i name="CSHIFT">      0.10000000</i>
+   <i name="OMEGAMAX">     -1.00000000</i>
+   <i name="DEG_THRESHOLD">      0.00200000</i>
+   <i name="RTIME">     -0.10000000</i>
+   <i name="WPLASMAI">      0.00000000</i>
+   <v name="DFIELD">      0.00000000      0.00000000      0.00000000</v>
+   <v name="WPLASMA">      0.00000000      0.00000000      0.00000000      0.00000000      0.00000000      0.00000000      0.00000000      0.00000000      0.00000000</v>
+  </separator>
+  <separator name="orbital magnetization" >
+   <i type="logical" name="NUCIND"> F  </i>
+   <v name="MAGPOS">      0.00000000      0.00000000      0.00000000</v>
+   <i type="logical" name="LNICSALL"> T  </i>
+   <i type="logical" name="ORBITALMAG"> F  </i>
+   <i type="logical" name="LMAGBLOCH"> F  </i>
+   <i type="logical" name="LCHIMAG"> F  </i>
+   <i type="logical" name="LGAUGE"> T  </i>
+   <i type="int" name="MAGATOM">     0</i>
+   <v name="MAGDIPOL">      0.00000000      0.00000000      0.00000000</v>
+   <v name="AVECCONST">      0.00000000      0.00000000      0.00000000</v>
+  </separator>
+  <separator name="response functions" >
+   <i type="logical" name="LALL_IN_ONE"> F  </i>
+   <i type="int" name="IALL_IN_ONE">    -1</i>
+   <i type="int" name="NBANDS_WAVE">    -1</i>
+   <i type="logical" name="LFINITE_TEMPERATURE"> F  </i>
+   <i type="logical" name="LADDER"> F  </i>
+   <i type="logical" name="LRPAFORCE"> F  </i>
+   <i type="logical" name="LFXC"> F  </i>
+   <i type="logical" name="LHARTREE"> T  </i>
+   <i type="int" name="IBSE">     2</i>
+   <v type="int" name="KPOINT">    -1     0     0     0</v>
+   <i type="logical" name="LTCTC"> F  </i>
+   <i type="logical" name="LTCTE"> F  </i>
+   <i type="logical" name="LTETE"> F  </i>
+   <i type="logical" name="LTRIPLET"> F  </i>
+   <i type="logical" name="LFXCEPS"> F  </i>
+   <i type="logical" name="LFXHEG"> F  </i>
+   <i type="int" name="NATURALO">     2</i>
+   <i type="logical" name="LHOLEGF"> F  </i>
+   <i type="logical" name="L2ORDER"> F  </i>
+   <i type="logical" name="LDMP1"> F  </i>
+   <i type="logical" name="LMP2LT"> F  </i>
+   <i type="logical" name="LSMP2LT"> F  </i>
+   <i type="logical" name="LGWLF"> F  </i>
+   <i name="ENCUTGW">     -1.60000002</i>
+   <i name="ENCUTGWSOFT">     -1.60000002</i>
+   <i name="ENCUTLF">     -1.00000000</i>
+   <i type="logical" name="ESF_SPLINES"> F  </i>
+   <i name="ESF_CONV">      0.01000000</i>
+   <i type="int" name="ESF_NINTER">    15</i>
+   <i type="int" name="LMAXMP2">    -1</i>
+   <i name="SCISSOR">      0.00000000</i>
+   <i type="int" name="NOMEGA">     0</i>
+   <i type="int" name="NOMEGAR">     0</i>
+   <i type="int" name="NBANDSGW">    -1</i>
+   <i type="int" name="NBANDSO">    -1</i>
+   <i type="int" name="NBANDSV">    -1</i>
+   <i type="int" name="NELMGW">     1</i>
+   <i type="int" name="NELMHF">     1</i>
+   <i type="int" name="DIM">     3</i>
+   <i type="int" name="IESPILON">     4</i>
+   <i type="int" name="ANTIRES">     0</i>
+   <i name="OMEGAMAX">    -30.00000000</i>
+   <i name="OMEGAMIN">    -30.00000000</i>
+   <i name="OMEGATL">   -200.00000000</i>
+   <i type="int" name="OMEGAGRID">     0</i>
+   <i name="CSHIFT">     -0.10000000</i>
+   <i type="logical" name="LSELFENERGY"> F  </i>
+   <i type="logical" name="LSPECTRAL"> F  </i>
+   <i type="logical" name="LSPECTRALGW"> F  </i>
+   <i type="logical" name="LSINGLES"> F  </i>
+   <i type="logical" name="LFERMIGW"> F  </i>
+   <i type="logical" name="ODDONLYGW"> F  </i>
+   <i type="logical" name="EVENONLYGW"> F  </i>
+   <i type="int" name="NKREDLFX">     1</i>
+   <i type="int" name="NKREDLFY">     1</i>
+   <i type="int" name="NKREDLFZ">     1</i>
+   <i type="int" name="MAXMEM">  2800</i>
+   <i type="int" name="TELESCOPE">     0</i>
+   <i type="int" name="NTAUPAR">    -1</i>
+   <i type="int" name="NOMEGAPAR">    -1</i>
+   <i name="DAMP_NEWTON">      0.80000001</i>
+   <i name="LAMBDA">      1.00000000</i>
+  </separator>
+  <separator name="External order field" >
+   <i name="OFIELD_KAPPA">      0.00000000</i>
+   <v name="OFIELD_K">      0.00000000      0.00000000      0.00000000</v>
+   <i name="OFIELD_Q6_NEAR">      0.00000000</i>
+   <i name="OFIELD_Q6_FAR">      0.00000000</i>
+   <i name="OFIELD_A">      0.00000000</i>
+  </separator>
+  <separator name="optional k-points parameters" >
+   <i type="int" name="KPOINTS_OPT_MODE">     1</i>
+   <i type="logical" name="LKPOINTS_OPT"> F  </i>
+  </separator>
+ </parameters>
+ <atominfo>
+  <atoms>      12 </atoms>
+  <types>       2 </types>
+  <array name="atoms" >
+   <dimension dim="1">ion</dimension>
+   <field type="string">element</field>
+   <field type="int">atomtype</field>
+   <set>
+    <rc><c>Si</c><c>   1</c></rc>
+    <rc><c>Si</c><c>   1</c></rc>
+    <rc><c>Si</c><c>   1</c></rc>
+    <rc><c>Si</c><c>   1</c></rc>
+    <rc><c>O </c><c>   2</c></rc>
+    <rc><c>O </c><c>   2</c></rc>
+    <rc><c>O </c><c>   2</c></rc>
+    <rc><c>O </c><c>   2</c></rc>
+    <rc><c>O </c><c>   2</c></rc>
+    <rc><c>O </c><c>   2</c></rc>
+    <rc><c>O </c><c>   2</c></rc>
+    <rc><c>O </c><c>   2</c></rc>
+   </set>
+  </array>
+  <array name="atomtypes" >
+   <dimension dim="1">type</dimension>
+   <field type="int">atomspertype</field>
+   <field type="string">element</field>
+   <field>mass</field>
+   <field>valence</field>
+   <field type="string">pseudopotential</field>
+   <set>
+    <rc><c>   4</c><c>Si</c><c>     28.08500000</c><c>      4.00000000</c><c>  PAW_PBE Si 05Jan2001                  </c></rc>
+    <rc><c>   8</c><c>O </c><c>     16.00000000</c><c>      6.00000000</c><c>  PAW_PBE O 08Apr2002                   </c></rc>
+   </set>
+  </array>
+ </atominfo>
+ <structure name="initialpos" >
+  <crystal>
+   <varray name="basis" >
+    <v>       4.89214704       0.00000002       0.00001660 </v>
+    <v>       0.00000002       4.89214427       0.00000865 </v>
+    <v>       0.00002294       0.00001145       6.73595957 </v>
+   </varray>
+   <i name="volume">    161.21232078 </i>
+   <varray name="rec_basis" >
+    <v>       0.20440923      -0.00000000      -0.00000070 </v>
+    <v>      -0.00000000       0.20440934      -0.00000035 </v>
+    <v>      -0.00000050      -0.00000026       0.14845695 </v>
+   </varray>
+  </crystal>
+  <varray name="positions" >
+   <v>       0.31281653       0.31282036       0.00000590 </v>
+   <v>       0.18718093       0.81281933       0.24999812 </v>
+   <v>       0.68717933       0.68718313       0.49999387 </v>
+   <v>       0.81281768       0.18718159       0.75000130 </v>
+   <v>       0.23396867       0.12888511       0.19080289 </v>
+   <v>       0.37112290       0.73396627       0.44080788 </v>
+   <v>       0.76603342       0.87112129       0.69080726 </v>
+   <v>       0.62888731       0.26603108       0.94080218 </v>
+   <v>       0.73396830       0.37111482       0.55919643 </v>
+   <v>       0.26603288       0.62887964       0.05919396 </v>
+   <v>       0.12887882       0.23396640       0.80919233 </v>
+   <v>       0.87111321       0.76603098       0.30919788 </v>
+  </varray>
+ </structure>
+ <calculation>
+  <scstep>
+   <time name="dav">    5.32    5.32</time>
+   <time name="total">    8.20    8.20</time>
+   <energy>
+    <i name="alphaZ">     86.91573457 </i>
+    <i name="ewald">  -2357.45671469 </i>
+    <i name="hartreedc">  -1364.63234951 </i>
+    <i name="XCdc">    241.82338140 </i>
+    <i name="pawpsdc">   3063.38508633 </i>
+    <i name="pawaedc">  -3043.70899072 </i>
+    <i name="eentropy">     -0.00932101 </i>
+    <i name="bandstr">    -67.50308484 </i>
+    <i name="atom">   3871.22415147 </i>
+    <i name="e_fr_energy">    430.03789302 </i>
+    <i name="e_wo_entrp">    430.04721403 </i>
+    <i name="e_0_energy">    430.04255352 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">    9.84    9.85</time>
+   <time name="total">    9.84    9.85</time>
+   <energy>
+    <i name="e_fr_energy">   -116.83475484 </i>
+    <i name="e_wo_entrp">   -116.83475484 </i>
+    <i name="e_0_energy">   -116.83475484 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">   10.34   10.34</time>
+   <time name="total">   10.34   10.34</time>
+   <energy>
+    <i name="e_fr_energy">   -148.39236627 </i>
+    <i name="e_wo_entrp">   -148.39236627 </i>
+    <i name="e_0_energy">   -148.39236627 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">   11.13   11.14</time>
+   <time name="total">   11.13   11.14</time>
+   <energy>
+    <i name="e_fr_energy">   -148.71953062 </i>
+    <i name="e_wo_entrp">   -148.71953062 </i>
+    <i name="e_0_energy">   -148.71953062 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">   10.60   10.61</time>
+   <time name="total">   11.07   11.08</time>
+   <energy>
+    <i name="e_fr_energy">   -148.72320059 </i>
+    <i name="e_wo_entrp">   -148.72320059 </i>
+    <i name="e_0_energy">   -148.72320059 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">   10.17   10.17</time>
+   <time name="total">   13.16   13.17</time>
+   <energy>
+    <i name="e_fr_energy">   -116.52688899 </i>
+    <i name="e_wo_entrp">   -116.52688899 </i>
+    <i name="e_0_energy">   -116.52688899 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">   10.60   10.61</time>
+   <time name="total">   13.57   13.58</time>
+   <energy>
+    <i name="e_fr_energy">   -116.99003074 </i>
+    <i name="e_wo_entrp">   -116.99003074 </i>
+    <i name="e_0_energy">   -116.99003074 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">   10.48   10.49</time>
+   <time name="total">   13.46   13.47</time>
+   <energy>
+    <i name="e_fr_energy">   -117.11484181 </i>
+    <i name="e_wo_entrp">   -117.11484181 </i>
+    <i name="e_0_energy">   -117.11484181 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">    9.84    9.85</time>
+   <time name="total">   12.83   12.84</time>
+   <energy>
+    <i name="e_fr_energy">   -117.14062675 </i>
+    <i name="e_wo_entrp">   -117.14062675 </i>
+    <i name="e_0_energy">   -117.14062675 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">   10.31   10.32</time>
+   <time name="total">   13.30   13.31</time>
+   <energy>
+    <i name="e_fr_energy">   -117.14227014 </i>
+    <i name="e_wo_entrp">   -117.14227014 </i>
+    <i name="e_0_energy">   -117.14227014 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">   10.09   10.10</time>
+   <time name="total">   13.11   13.13</time>
+   <energy>
+    <i name="e_fr_energy">   -117.14283143 </i>
+    <i name="e_wo_entrp">   -117.14283143 </i>
+    <i name="e_0_energy">   -117.14283143 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">   11.10   11.12</time>
+   <time name="total">   14.14   14.15</time>
+   <energy>
+    <i name="e_fr_energy">   -117.14282112 </i>
+    <i name="e_wo_entrp">   -117.14282112 </i>
+    <i name="e_0_energy">   -117.14282112 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">    9.27    9.27</time>
+   <time name="total">   12.29   12.30</time>
+   <energy>
+    <i name="e_fr_energy">   -117.14282382 </i>
+    <i name="e_wo_entrp">   -117.14282382 </i>
+    <i name="e_0_energy">   -117.14282382 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">    9.37    9.38</time>
+   <time name="total">   11.94   11.95</time>
+   <energy>
+    <i name="alphaZ">     86.91573457 </i>
+    <i name="ewald">  -2357.45671469 </i>
+    <i name="hartreedc">  -1548.86965519 </i>
+    <i name="XCdc">    266.08612515 </i>
+    <i name="pawpsdc">  13575.78115317 </i>
+    <i name="pawaedc"> -13558.53654694 </i>
+    <i name="eentropy">     -0.00000000 </i>
+    <i name="bandstr">   -452.28707104 </i>
+    <i name="atom">   3871.22415147 </i>
+    <i name="e_fr_energy">   -117.14282349 </i>
+    <i name="e_wo_entrp">   -117.14282349 </i>
+    <i name="e_0_energy">   -117.14282349 </i>
+   </energy>
+  </scstep>
+  <structure>
+   <crystal>
+    <varray name="basis" >
+     <v>       4.89214704       0.00000002       0.00001660 </v>
+     <v>       0.00000002       4.89214427       0.00000865 </v>
+     <v>       0.00002294       0.00001145       6.73595957 </v>
+    </varray>
+    <i name="volume">    161.21232078 </i>
+    <varray name="rec_basis" >
+     <v>       0.20440923      -0.00000000      -0.00000070 </v>
+     <v>      -0.00000000       0.20440934      -0.00000035 </v>
+     <v>      -0.00000050      -0.00000026       0.14845695 </v>
+    </varray>
+   </crystal>
+   <varray name="positions" >
+    <v>       0.31281653       0.31282036       0.00000590 </v>
+    <v>       0.18718093       0.81281933       0.24999812 </v>
+    <v>       0.68717933       0.68718313       0.49999387 </v>
+    <v>       0.81281768       0.18718159       0.75000130 </v>
+    <v>       0.23396867       0.12888511       0.19080289 </v>
+    <v>       0.37112290       0.73396627       0.44080788 </v>
+    <v>       0.76603342       0.87112129       0.69080726 </v>
+    <v>       0.62888731       0.26603108       0.94080218 </v>
+    <v>       0.73396830       0.37111482       0.55919643 </v>
+    <v>       0.26603288       0.62887964       0.05919396 </v>
+    <v>       0.12887882       0.23396640       0.80919233 </v>
+    <v>       0.87111321       0.76603098       0.30919788 </v>
+   </varray>
+  </structure>
+  <varray name="forces" >
+   <v>       0.00107224      -0.00073270      -0.00406257 </v>
+   <v>       0.00003368      -0.00025222       0.00123743 </v>
+   <v>       0.00082319      -0.00095748       0.00419578 </v>
+   <v>       0.00049407      -0.00024016      -0.00090910 </v>
+   <v>      -0.00026944       0.00198320       0.00232119 </v>
+   <v>      -0.00588417       0.00086435      -0.00107990 </v>
+   <v>      -0.00073745      -0.00508281      -0.00074135 </v>
+   <v>       0.00094838       0.00043594       0.00271503 </v>
+   <v>      -0.00008433      -0.00195313      -0.00174704 </v>
+   <v>      -0.00047471       0.00466028      -0.00005174 </v>
+   <v>       0.00524378       0.00081663       0.00098392 </v>
+   <v>      -0.00116523       0.00045810      -0.00286165 </v>
+  </varray>
+  <varray name="stress" >
+   <v>       0.01067762       0.00033323      -0.04105143 </v>
+   <v>       0.00033328       0.01765248      -0.02141982 </v>
+   <v>      -0.04105083      -0.02141995      -0.20029276 </v>
+  </varray>
+  <energy>
+   <i name="e_fr_energy">   -117.14282349 </i>
+   <i name="e_wo_entrp">   -117.14282349 </i>
+   <i name="e_0_energy">   -117.14282349 </i>
+  </energy>
+  <time name="totalsc">  184.15  184.29</time>
+ </calculation>
+ <calculation>
+  <scstep>
+   <time name="dav">    9.81    9.82</time>
+   <time name="total">   12.81   12.83</time>
+   <energy>
+    <i name="alphaZ">     86.92178113 </i>
+    <i name="ewald">  -2357.62207778 </i>
+    <i name="hartreedc">  -1548.82660952 </i>
+    <i name="XCdc">    266.08935779 </i>
+    <i name="pawpsdc">  13575.51773771 </i>
+    <i name="pawaedc"> -13558.27318513 </i>
+    <i name="eentropy">     -0.00000000 </i>
+    <i name="bandstr">   -452.17397817 </i>
+    <i name="atom">   3871.22415147 </i>
+    <i name="e_fr_energy">   -117.14282250 </i>
+    <i name="e_wo_entrp">   -117.14282250 </i>
+    <i name="e_0_energy">   -117.14282250 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">   11.25   11.26</time>
+   <time name="total">   14.25   14.26</time>
+   <energy>
+    <i name="e_fr_energy">   -117.14282089 </i>
+    <i name="e_wo_entrp">   -117.14282089 </i>
+    <i name="e_0_energy">   -117.14282089 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">    9.89    9.90</time>
+   <time name="total">   12.89   12.90</time>
+   <energy>
+    <i name="e_fr_energy">   -117.14281919 </i>
+    <i name="e_wo_entrp">   -117.14281919 </i>
+    <i name="e_0_energy">   -117.14281919 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">    9.15    9.16</time>
+   <time name="total">   11.67   11.68</time>
+   <energy>
+    <i name="alphaZ">     86.92178113 </i>
+    <i name="ewald">  -2357.62207778 </i>
+    <i name="hartreedc">  -1548.74212554 </i>
+    <i name="XCdc">    266.08552872 </i>
+    <i name="pawpsdc">  13575.01808839 </i>
+    <i name="pawaedc"> -13557.77340382 </i>
+    <i name="eentropy">     -0.00000000 </i>
+    <i name="bandstr">   -452.25476134 </i>
+    <i name="atom">   3871.22415147 </i>
+    <i name="e_fr_energy">   -117.14281875 </i>
+    <i name="e_wo_entrp">   -117.14281875 </i>
+    <i name="e_0_energy">   -117.14281875 </i>
+   </energy>
+  </scstep>
+  <structure>
+   <crystal>
+    <varray name="basis" >
+     <v>       4.89216817       0.00000068      -0.00006464 </v>
+     <v>       0.00000068       4.89217921      -0.00003374 </v>
+     <v>      -0.00008891      -0.00004691       6.73541381 </v>
+    </varray>
+    <i name="volume">    161.20110634 </i>
+    <varray name="rec_basis" >
+     <v>       0.20440835      -0.00000003       0.00000270 </v>
+     <v>      -0.00000003       0.20440788       0.00000142 </v>
+     <v>       0.00000196       0.00000102       0.14846898 </v>
+    </varray>
+   </crystal>
+   <varray name="positions" >
+    <v>       0.31282710       0.31281313       0.99997680 </v>
+    <v>       0.18718126       0.81281684       0.25000698 </v>
+    <v>       0.68718745       0.68717369       0.50002392 </v>
+    <v>       0.81282256       0.18717922       0.74999479 </v>
+    <v>       0.23396602       0.12890466       0.19081952 </v>
+    <v>       0.37106488       0.73397480       0.44080014 </v>
+    <v>       0.76602615       0.87107117       0.69080195 </v>
+    <v>       0.62889666       0.26603538       0.94082163 </v>
+    <v>       0.73396747       0.37109556       0.55918392 </v>
+    <v>       0.26602820       0.62892560       0.05919359 </v>
+    <v>       0.12893053       0.23397445       0.80919937 </v>
+    <v>       0.87110172       0.76603550       0.30917739 </v>
+   </varray>
+  </structure>
+  <varray name="forces" >
+   <v>       0.00212996       0.00872995       0.01532716 </v>
+   <v>      -0.00598397       0.00697903      -0.00448889 </v>
+   <v>      -0.00892383      -0.00242811      -0.01578104 </v>
+   <v>       0.00438753      -0.00490099       0.00346460 </v>
+   <v>       0.00030841       0.00277649      -0.00072176 </v>
+   <v>       0.01208299      -0.00389994       0.01202300 </v>
+   <v>       0.00349361       0.00886023       0.01137998 </v>
+   <v>       0.00652620      -0.00083430      -0.00163791 </v>
+   <v>      -0.00047939      -0.00274173      -0.00210681 </v>
+   <v>       0.00243977      -0.00762289      -0.00776056 </v>
+   <v>      -0.01003199      -0.00385060      -0.01241181 </v>
+   <v>      -0.00594927      -0.00106714       0.00271403 </v>
+  </varray>
+  <varray name="stress" >
+   <v>      -0.10969157      -0.00044083       0.15861595 </v>
+   <v>      -0.00044055      -0.13311229       0.08525579 </v>
+   <v>       0.15861610       0.08525465       0.12070282 </v>
+  </varray>
+  <energy>
+   <i name="e_fr_energy">   -117.14281875 </i>
+   <i name="e_wo_entrp">   -117.14281875 </i>
+   <i name="e_0_energy">   -117.14281875 </i>
+  </energy>
+  <time name="totalsc">   67.38   67.44</time>
+ </calculation>
+ <calculation>
+  <scstep>
+   <time name="dav">    9.63    9.64</time>
+   <time name="total">   12.63   12.64</time>
+   <energy>
+    <i name="alphaZ">     86.91786479 </i>
+    <i name="ewald">  -2357.51499285 </i>
+    <i name="hartreedc">  -1548.76856795 </i>
+    <i name="XCdc">    266.08322959 </i>
+    <i name="pawpsdc">  13575.09833115 </i>
+    <i name="pawaedc"> -13557.85368026 </i>
+    <i name="eentropy">     -0.00000000 </i>
+    <i name="bandstr">   -452.32916301 </i>
+    <i name="atom">   3871.22415147 </i>
+    <i name="e_fr_energy">   -117.14282707 </i>
+    <i name="e_wo_entrp">   -117.14282707 </i>
+    <i name="e_0_energy">   -117.14282707 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">   11.20   11.20</time>
+   <time name="total">   14.21   14.22</time>
+   <energy>
+    <i name="e_fr_energy">   -117.14282631 </i>
+    <i name="e_wo_entrp">   -117.14282631 </i>
+    <i name="e_0_energy">   -117.14282631 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">    8.97    8.98</time>
+   <time name="total">   11.98   11.98</time>
+   <energy>
+    <i name="e_fr_energy">   -117.14282562 </i>
+    <i name="e_wo_entrp">   -117.14282562 </i>
+    <i name="e_0_energy">   -117.14282562 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">    7.86    7.86</time>
+   <time name="total">   10.41   10.42</time>
+   <energy>
+    <i name="alphaZ">     86.91786479 </i>
+    <i name="ewald">  -2357.51499285 </i>
+    <i name="hartreedc">  -1548.82033006 </i>
+    <i name="XCdc">    266.08554992 </i>
+    <i name="pawpsdc">  13575.21972198 </i>
+    <i name="pawaedc"> -13557.97511899 </i>
+    <i name="eentropy">     -0.00000000 </i>
+    <i name="bandstr">   -452.27967175 </i>
+    <i name="atom">   3871.22415147 </i>
+    <i name="e_fr_energy">   -117.14282548 </i>
+    <i name="e_wo_entrp">   -117.14282548 </i>
+    <i name="e_0_energy">   -117.14282548 </i>
+   </energy>
+  </scstep>
+  <structure>
+   <crystal>
+    <varray name="basis" >
+     <v>       4.89215449       0.00000025      -0.00001202 </v>
+     <v>       0.00000025       4.89215658      -0.00000629 </v>
+     <v>      -0.00001647      -0.00000911       6.73576729 </v>
+    </varray>
+    <i name="volume">    161.20836973 </i>
+    <varray name="rec_basis" >
+     <v>       0.20440892      -0.00000001       0.00000050 </v>
+     <v>      -0.00000001       0.20440883       0.00000028 </v>
+     <v>       0.00000036       0.00000019       0.14846119 </v>
+    </varray>
+   </crystal>
+   <varray name="positions" >
+    <v>       0.31282025       0.31281781       0.99999565 </v>
+    <v>       0.18718105       0.81281845       0.25000124 </v>
+    <v>       0.68718219       0.68717981       0.50000445 </v>
+    <v>       0.81281940       0.18718075       0.74999900 </v>
+    <v>       0.23396774       0.12889200       0.19080875 </v>
+    <v>       0.37110246       0.73396928       0.44080515 </v>
+    <v>       0.76603086       0.87110363       0.69080539 </v>
+    <v>       0.62889060       0.26603260       0.94080903 </v>
+    <v>       0.73396801       0.37110804       0.55919202 </v>
+    <v>       0.26603123       0.62889584       0.05919383 </v>
+    <v>       0.12889704       0.23396923       0.80919481 </v>
+    <v>       0.87110916       0.76603257       0.30919066 </v>
+   </varray>
+  </structure>
+  <varray name="forces" >
+   <v>       0.00141019       0.00265436       0.00331769 </v>
+   <v>      -0.00206806       0.00233111      -0.00088393 </v>
+   <v>      -0.00265089      -0.00145119      -0.00337061 </v>
+   <v>       0.00192277      -0.00192145       0.00077215 </v>
+   <v>      -0.00001652       0.00251184       0.00151537 </v>
+   <v>       0.00029012      -0.00090464       0.00413845 </v>
+   <v>       0.00081571      -0.00008526       0.00366160 </v>
+   <v>       0.00319794      -0.00012914       0.00097768 </v>
+   <v>      -0.00012657      -0.00238742      -0.00164483 </v>
+   <v>       0.00065897       0.00046376      -0.00348473 </v>
+   <v>      -0.00024563      -0.00092392      -0.00402787 </v>
+   <v>      -0.00318804      -0.00015806      -0.00097095 </v>
+  </varray>
+  <varray name="stress" >
+   <v>      -0.02523315       0.00001021       0.02979571 </v>
+   <v>       0.00001006      -0.02983300       0.01721197 </v>
+   <v>       0.02979644       0.01721086      -0.06730757 </v>
+  </varray>
+  <energy>
+   <i name="e_fr_energy">   -117.14282548 </i>
+   <i name="e_wo_entrp">   -117.14282548 </i>
+   <i name="e_0_energy">   -117.14282548 </i>
+  </energy>
+  <time name="totalsc">   64.75   64.79</time>
+  <eigenvalues>
+   <array>
+    <dimension dim="1">band</dimension>
+    <dimension dim="2">kpoint</dimension>
+    <dimension dim="3">spin</dimension>
+    <field>eigene</field>
+    <field>occ</field>
+    <set>
+     <set comment="spin 1">
+      <set comment="kpoint 1">
+       <r>  -20.2771    1.0000 </r>
+       <r>  -19.5998    1.0000 </r>
+       <r>  -19.2363    1.0000 </r>
+       <r>  -18.3675    1.0000 </r>
+       <r>  -18.2727    1.0000 </r>
+       <r>  -18.2317    1.0000 </r>
+       <r>  -18.2286    1.0000 </r>
+       <r>  -18.2264    1.0000 </r>
+       <r>   -9.0712    1.0000 </r>
+       <r>   -7.5620    1.0000 </r>
+       <r>   -6.8793    1.0000 </r>
+       <r>   -5.7634    1.0000 </r>
+       <r>   -5.6109    1.0000 </r>
+       <r>   -5.4680    1.0000 </r>
+       <r>   -5.1103    1.0000 </r>
+       <r>   -4.9260    1.0000 </r>
+       <r>   -3.1255    1.0000 </r>
+       <r>   -2.9632    1.0000 </r>
+       <r>   -2.7896    1.0000 </r>
+       <r>   -2.2538    1.0000 </r>
+       <r>   -2.1038    1.0000 </r>
+       <r>   -1.8131    1.0000 </r>
+       <r>   -1.7875    1.0000 </r>
+       <r>   -1.6218    1.0000 </r>
+       <r>   -1.5462    1.0000 </r>
+       <r>   -1.3757    1.0000 </r>
+       <r>   -1.2316    1.0000 </r>
+       <r>   -0.8882    1.0000 </r>
+       <r>   -0.6772    1.0000 </r>
+       <r>   -0.4271    1.0000 </r>
+       <r>   -0.3185    1.0000 </r>
+       <r>    0.0247    1.0000 </r>
+       <r>    6.9360    0.0000 </r>
+       <r>    9.5367    0.0000 </r>
+       <r>   10.0820    0.0000 </r>
+       <r>   10.1625    0.0000 </r>
+       <r>   10.5735    0.0000 </r>
+       <r>   10.8991    0.0000 </r>
+       <r>   11.2949    0.0000 </r>
+       <r>   11.6066    0.0000 </r>
+       <r>   11.9734    0.0000 </r>
+       <r>   12.2586    0.0000 </r>
+      </set>
+      <set comment="kpoint 2">
+       <r>  -20.0267    1.0000 </r>
+       <r>  -19.6900    1.0000 </r>
+       <r>  -19.1059    1.0000 </r>
+       <r>  -18.6908    1.0000 </r>
+       <r>  -18.3066    1.0000 </r>
+       <r>  -18.2918    1.0000 </r>
+       <r>  -18.2326    1.0000 </r>
+       <r>  -18.2298    1.0000 </r>
+       <r>   -8.5467    1.0000 </r>
+       <r>   -7.8519    1.0000 </r>
+       <r>   -6.5987    1.0000 </r>
+       <r>   -6.0676    1.0000 </r>
+       <r>   -5.3834    1.0000 </r>
+       <r>   -5.2208    1.0000 </r>
+       <r>   -5.1750    1.0000 </r>
+       <r>   -4.9766    1.0000 </r>
+       <r>   -3.2017    1.0000 </r>
+       <r>   -2.8588    1.0000 </r>
+       <r>   -2.7401    1.0000 </r>
+       <r>   -2.5365    1.0000 </r>
+       <r>   -2.1526    1.0000 </r>
+       <r>   -2.0009    1.0000 </r>
+       <r>   -1.9477    1.0000 </r>
+       <r>   -1.6763    1.0000 </r>
+       <r>   -1.5491    1.0000 </r>
+       <r>   -1.3792    1.0000 </r>
+       <r>   -1.0211    1.0000 </r>
+       <r>   -0.8610    1.0000 </r>
+       <r>   -0.6376    1.0000 </r>
+       <r>   -0.5534    1.0000 </r>
+       <r>   -0.4447    1.0000 </r>
+       <r>   -0.1795    1.0000 </r>
+       <r>    8.0736    0.0000 </r>
+       <r>    9.5572    0.0000 </r>
+       <r>    9.8200    0.0000 </r>
+       <r>   10.2053    0.0000 </r>
+       <r>   10.5357    0.0000 </r>
+       <r>   10.8772    0.0000 </r>
+       <r>   11.1707    0.0000 </r>
+       <r>   11.3661    0.0000 </r>
+       <r>   11.7089    0.0000 </r>
+       <r>   11.9098    0.0000 </r>
+      </set>
+      <set comment="kpoint 3">
+       <r>  -20.0267    1.0000 </r>
+       <r>  -19.6900    1.0000 </r>
+       <r>  -19.1060    1.0000 </r>
+       <r>  -18.6907    1.0000 </r>
+       <r>  -18.3066    1.0000 </r>
+       <r>  -18.2919    1.0000 </r>
+       <r>  -18.2325    1.0000 </r>
+       <r>  -18.2299    1.0000 </r>
+       <r>   -8.5468    1.0000 </r>
+       <r>   -7.8519    1.0000 </r>
+       <r>   -6.5988    1.0000 </r>
+       <r>   -6.0675    1.0000 </r>
+       <r>   -5.3835    1.0000 </r>
+       <r>   -5.2207    1.0000 </r>
+       <r>   -5.1752    1.0000 </r>
+       <r>   -4.9766    1.0000 </r>
+       <r>   -3.2016    1.0000 </r>
+       <r>   -2.8589    1.0000 </r>
+       <r>   -2.7401    1.0000 </r>
+       <r>   -2.5364    1.0000 </r>
+       <r>   -2.1526    1.0000 </r>
+       <r>   -2.0008    1.0000 </r>
+       <r>   -1.9478    1.0000 </r>
+       <r>   -1.6763    1.0000 </r>
+       <r>   -1.5490    1.0000 </r>
+       <r>   -1.3793    1.0000 </r>
+       <r>   -1.0210    1.0000 </r>
+       <r>   -0.8609    1.0000 </r>
+       <r>   -0.6379    1.0000 </r>
+       <r>   -0.5535    1.0000 </r>
+       <r>   -0.4443    1.0000 </r>
+       <r>   -0.1796    1.0000 </r>
+       <r>    8.0736    0.0000 </r>
+       <r>    9.5572    0.0000 </r>
+       <r>    9.8199    0.0000 </r>
+       <r>   10.2054    0.0000 </r>
+       <r>   10.5356    0.0000 </r>
+       <r>   10.8774    0.0000 </r>
+       <r>   11.1708    0.0000 </r>
+       <r>   11.3659    0.0000 </r>
+       <r>   11.7088    0.0000 </r>
+       <r>   11.9094    0.0000 </r>
+      </set>
+      <set comment="kpoint 4">
+       <r>  -20.2771    1.0000 </r>
+       <r>  -19.5997    1.0000 </r>
+       <r>  -19.2363    1.0000 </r>
+       <r>  -18.3674    1.0000 </r>
+       <r>  -18.2728    1.0000 </r>
+       <r>  -18.2320    1.0000 </r>
+       <r>  -18.2284    1.0000 </r>
+       <r>  -18.2263    1.0000 </r>
+       <r>   -9.0712    1.0000 </r>
+       <r>   -7.5620    1.0000 </r>
+       <r>   -6.8793    1.0000 </r>
+       <r>   -5.7633    1.0000 </r>
+       <r>   -5.6110    1.0000 </r>
+       <r>   -5.4680    1.0000 </r>
+       <r>   -5.1103    1.0000 </r>
+       <r>   -4.9260    1.0000 </r>
+       <r>   -3.1254    1.0000 </r>
+       <r>   -2.9633    1.0000 </r>
+       <r>   -2.7897    1.0000 </r>
+       <r>   -2.2537    1.0000 </r>
+       <r>   -2.1038    1.0000 </r>
+       <r>   -1.8133    1.0000 </r>
+       <r>   -1.7875    1.0000 </r>
+       <r>   -1.6217    1.0000 </r>
+       <r>   -1.5462    1.0000 </r>
+       <r>   -1.3756    1.0000 </r>
+       <r>   -1.2317    1.0000 </r>
+       <r>   -0.8881    1.0000 </r>
+       <r>   -0.6773    1.0000 </r>
+       <r>   -0.4271    1.0000 </r>
+       <r>   -0.3185    1.0000 </r>
+       <r>    0.0247    1.0000 </r>
+       <r>    6.9360    0.0000 </r>
+       <r>    9.5366    0.0000 </r>
+       <r>   10.0820    0.0000 </r>
+       <r>   10.1625    0.0000 </r>
+       <r>   10.5736    0.0000 </r>
+       <r>   10.8991    0.0000 </r>
+       <r>   11.2949    0.0000 </r>
+       <r>   11.6066    0.0000 </r>
+       <r>   11.9733    0.0000 </r>
+       <r>   12.2585    0.0000 </r>
+      </set>
+      <set comment="kpoint 5">
+       <r>  -20.0267    1.0000 </r>
+       <r>  -19.6900    1.0000 </r>
+       <r>  -19.1059    1.0000 </r>
+       <r>  -18.6908    1.0000 </r>
+       <r>  -18.3066    1.0000 </r>
+       <r>  -18.2918    1.0000 </r>
+       <r>  -18.2326    1.0000 </r>
+       <r>  -18.2299    1.0000 </r>
+       <r>   -8.5467    1.0000 </r>
+       <r>   -7.8519    1.0000 </r>
+       <r>   -6.5987    1.0000 </r>
+       <r>   -6.0676    1.0000 </r>
+       <r>   -5.3834    1.0000 </r>
+       <r>   -5.2208    1.0000 </r>
+       <r>   -5.1751    1.0000 </r>
+       <r>   -4.9766    1.0000 </r>
+       <r>   -3.2017    1.0000 </r>
+       <r>   -2.8588    1.0000 </r>
+       <r>   -2.7401    1.0000 </r>
+       <r>   -2.5365    1.0000 </r>
+       <r>   -2.1525    1.0000 </r>
+       <r>   -2.0009    1.0000 </r>
+       <r>   -1.9477    1.0000 </r>
+       <r>   -1.6763    1.0000 </r>
+       <r>   -1.5491    1.0000 </r>
+       <r>   -1.3792    1.0000 </r>
+       <r>   -1.0210    1.0000 </r>
+       <r>   -0.8610    1.0000 </r>
+       <r>   -0.6376    1.0000 </r>
+       <r>   -0.5534    1.0000 </r>
+       <r>   -0.4447    1.0000 </r>
+       <r>   -0.1795    1.0000 </r>
+       <r>    8.0736    0.0000 </r>
+       <r>    9.5572    0.0000 </r>
+       <r>    9.8200    0.0000 </r>
+       <r>   10.2053    0.0000 </r>
+       <r>   10.5357    0.0000 </r>
+       <r>   10.8772    0.0000 </r>
+       <r>   11.1707    0.0000 </r>
+       <r>   11.3661    0.0000 </r>
+       <r>   11.7089    0.0000 </r>
+       <r>   11.9104    0.0000 </r>
+      </set>
+      <set comment="kpoint 6">
+       <r>  -19.7648    1.0000 </r>
+       <r>  -19.4621    1.0000 </r>
+       <r>  -19.3102    1.0000 </r>
+       <r>  -18.9723    1.0000 </r>
+       <r>  -18.3187    1.0000 </r>
+       <r>  -18.3076    1.0000 </r>
+       <r>  -18.2856    1.0000 </r>
+       <r>  -18.2838    1.0000 </r>
+       <r>   -8.0195    1.0000 </r>
+       <r>   -7.4424    1.0000 </r>
+       <r>   -7.1144    1.0000 </r>
+       <r>   -6.6220    1.0000 </r>
+       <r>   -5.0867    1.0000 </r>
+       <r>   -4.9994    1.0000 </r>
+       <r>   -4.9046    1.0000 </r>
+       <r>   -4.8239    1.0000 </r>
+       <r>   -3.1452    1.0000 </r>
+       <r>   -2.9617    1.0000 </r>
+       <r>   -2.8556    1.0000 </r>
+       <r>   -2.7168    1.0000 </r>
+       <r>   -2.3111    1.0000 </r>
+       <r>   -2.2287    1.0000 </r>
+       <r>   -1.9954    1.0000 </r>
+       <r>   -1.8532    1.0000 </r>
+       <r>   -1.5625    1.0000 </r>
+       <r>   -1.2535    1.0000 </r>
+       <r>   -1.1441    1.0000 </r>
+       <r>   -0.8695    1.0000 </r>
+       <r>   -0.6535    1.0000 </r>
+       <r>   -0.4801    1.0000 </r>
+       <r>   -0.4291    1.0000 </r>
+       <r>   -0.2879    1.0000 </r>
+       <r>    8.9402    0.0000 </r>
+       <r>    9.6607    0.0000 </r>
+       <r>    9.8053    0.0000 </r>
+       <r>    9.9822    0.0000 </r>
+       <r>   10.6356    0.0000 </r>
+       <r>   10.8656    0.0000 </r>
+       <r>   10.9376    0.0000 </r>
+       <r>   11.1188    0.0000 </r>
+       <r>   12.0574    0.0000 </r>
+       <r>   12.2127    0.0000 </r>
+      </set>
+      <set comment="kpoint 7">
+       <r>  -19.7648    1.0000 </r>
+       <r>  -19.4620    1.0000 </r>
+       <r>  -19.3103    1.0000 </r>
+       <r>  -18.9723    1.0000 </r>
+       <r>  -18.3187    1.0000 </r>
+       <r>  -18.3077    1.0000 </r>
+       <r>  -18.2856    1.0000 </r>
+       <r>  -18.2837    1.0000 </r>
+       <r>   -8.0195    1.0000 </r>
+       <r>   -7.4423    1.0000 </r>
+       <r>   -7.1145    1.0000 </r>
+       <r>   -6.6220    1.0000 </r>
+       <r>   -5.0867    1.0000 </r>
+       <r>   -4.9994    1.0000 </r>
+       <r>   -4.9046    1.0000 </r>
+       <r>   -4.8239    1.0000 </r>
+       <r>   -3.1452    1.0000 </r>
+       <r>   -2.9617    1.0000 </r>
+       <r>   -2.8556    1.0000 </r>
+       <r>   -2.7168    1.0000 </r>
+       <r>   -2.3111    1.0000 </r>
+       <r>   -2.2288    1.0000 </r>
+       <r>   -1.9955    1.0000 </r>
+       <r>   -1.8531    1.0000 </r>
+       <r>   -1.5623    1.0000 </r>
+       <r>   -1.2536    1.0000 </r>
+       <r>   -1.1439    1.0000 </r>
+       <r>   -0.8696    1.0000 </r>
+       <r>   -0.6537    1.0000 </r>
+       <r>   -0.4801    1.0000 </r>
+       <r>   -0.4291    1.0000 </r>
+       <r>   -0.2878    1.0000 </r>
+       <r>    8.9402    0.0000 </r>
+       <r>    9.6608    0.0000 </r>
+       <r>    9.8053    0.0000 </r>
+       <r>    9.9821    0.0000 </r>
+       <r>   10.6356    0.0000 </r>
+       <r>   10.8655    0.0000 </r>
+       <r>   10.9376    0.0000 </r>
+       <r>   11.1189    0.0000 </r>
+       <r>   12.0574    0.0000 </r>
+       <r>   12.2119    0.0000 </r>
+      </set>
+      <set comment="kpoint 8">
+       <r>  -20.0267    1.0000 </r>
+       <r>  -19.6900    1.0000 </r>
+       <r>  -19.1059    1.0000 </r>
+       <r>  -18.6907    1.0000 </r>
+       <r>  -18.3066    1.0000 </r>
+       <r>  -18.2919    1.0000 </r>
+       <r>  -18.2326    1.0000 </r>
+       <r>  -18.2299    1.0000 </r>
+       <r>   -8.5467    1.0000 </r>
+       <r>   -7.8519    1.0000 </r>
+       <r>   -6.5987    1.0000 </r>
+       <r>   -6.0676    1.0000 </r>
+       <r>   -5.3835    1.0000 </r>
+       <r>   -5.2209    1.0000 </r>
+       <r>   -5.1750    1.0000 </r>
+       <r>   -4.9766    1.0000 </r>
+       <r>   -3.2017    1.0000 </r>
+       <r>   -2.8588    1.0000 </r>
+       <r>   -2.7401    1.0000 </r>
+       <r>   -2.5364    1.0000 </r>
+       <r>   -2.1526    1.0000 </r>
+       <r>   -2.0008    1.0000 </r>
+       <r>   -1.9478    1.0000 </r>
+       <r>   -1.6762    1.0000 </r>
+       <r>   -1.5490    1.0000 </r>
+       <r>   -1.3792    1.0000 </r>
+       <r>   -1.0211    1.0000 </r>
+       <r>   -0.8610    1.0000 </r>
+       <r>   -0.6376    1.0000 </r>
+       <r>   -0.5535    1.0000 </r>
+       <r>   -0.4446    1.0000 </r>
+       <r>   -0.1795    1.0000 </r>
+       <r>    8.0736    0.0000 </r>
+       <r>    9.5571    0.0000 </r>
+       <r>    9.8199    0.0000 </r>
+       <r>   10.2053    0.0000 </r>
+       <r>   10.5358    0.0000 </r>
+       <r>   10.8772    0.0000 </r>
+       <r>   11.1707    0.0000 </r>
+       <r>   11.3661    0.0000 </r>
+       <r>   11.7088    0.0000 </r>
+       <r>   11.9102    0.0000 </r>
+      </set>
+      <set comment="kpoint 9">
+       <r>  -20.0267    1.0000 </r>
+       <r>  -19.6900    1.0000 </r>
+       <r>  -19.1059    1.0000 </r>
+       <r>  -18.6907    1.0000 </r>
+       <r>  -18.3066    1.0000 </r>
+       <r>  -18.2919    1.0000 </r>
+       <r>  -18.2325    1.0000 </r>
+       <r>  -18.2299    1.0000 </r>
+       <r>   -8.5468    1.0000 </r>
+       <r>   -7.8519    1.0000 </r>
+       <r>   -6.5988    1.0000 </r>
+       <r>   -6.0675    1.0000 </r>
+       <r>   -5.3835    1.0000 </r>
+       <r>   -5.2207    1.0000 </r>
+       <r>   -5.1752    1.0000 </r>
+       <r>   -4.9766    1.0000 </r>
+       <r>   -3.2016    1.0000 </r>
+       <r>   -2.8589    1.0000 </r>
+       <r>   -2.7401    1.0000 </r>
+       <r>   -2.5364    1.0000 </r>
+       <r>   -2.1526    1.0000 </r>
+       <r>   -2.0009    1.0000 </r>
+       <r>   -1.9477    1.0000 </r>
+       <r>   -1.6763    1.0000 </r>
+       <r>   -1.5490    1.0000 </r>
+       <r>   -1.3792    1.0000 </r>
+       <r>   -1.0210    1.0000 </r>
+       <r>   -0.8610    1.0000 </r>
+       <r>   -0.6378    1.0000 </r>
+       <r>   -0.5535    1.0000 </r>
+       <r>   -0.4444    1.0000 </r>
+       <r>   -0.1796    1.0000 </r>
+       <r>    8.0736    0.0000 </r>
+       <r>    9.5572    0.0000 </r>
+       <r>    9.8199    0.0000 </r>
+       <r>   10.2054    0.0000 </r>
+       <r>   10.5356    0.0000 </r>
+       <r>   10.8773    0.0000 </r>
+       <r>   11.1708    0.0000 </r>
+       <r>   11.3659    0.0000 </r>
+       <r>   11.7088    0.0000 </r>
+       <r>   11.9098    0.0000 </r>
+      </set>
+      <set comment="kpoint 10">
+       <r>  -19.7648    1.0000 </r>
+       <r>  -19.4620    1.0000 </r>
+       <r>  -19.3103    1.0000 </r>
+       <r>  -18.9723    1.0000 </r>
+       <r>  -18.3187    1.0000 </r>
+       <r>  -18.3076    1.0000 </r>
+       <r>  -18.2856    1.0000 </r>
+       <r>  -18.2838    1.0000 </r>
+       <r>   -8.0195    1.0000 </r>
+       <r>   -7.4423    1.0000 </r>
+       <r>   -7.1144    1.0000 </r>
+       <r>   -6.6220    1.0000 </r>
+       <r>   -5.0867    1.0000 </r>
+       <r>   -4.9994    1.0000 </r>
+       <r>   -4.9046    1.0000 </r>
+       <r>   -4.8239    1.0000 </r>
+       <r>   -3.1452    1.0000 </r>
+       <r>   -2.9617    1.0000 </r>
+       <r>   -2.8556    1.0000 </r>
+       <r>   -2.7168    1.0000 </r>
+       <r>   -2.3111    1.0000 </r>
+       <r>   -2.2287    1.0000 </r>
+       <r>   -1.9955    1.0000 </r>
+       <r>   -1.8532    1.0000 </r>
+       <r>   -1.5624    1.0000 </r>
+       <r>   -1.2535    1.0000 </r>
+       <r>   -1.1440    1.0000 </r>
+       <r>   -0.8696    1.0000 </r>
+       <r>   -0.6536    1.0000 </r>
+       <r>   -0.4801    1.0000 </r>
+       <r>   -0.4291    1.0000 </r>
+       <r>   -0.2878    1.0000 </r>
+       <r>    8.9402    0.0000 </r>
+       <r>    9.6608    0.0000 </r>
+       <r>    9.8053    0.0000 </r>
+       <r>    9.9821    0.0000 </r>
+       <r>   10.6356    0.0000 </r>
+       <r>   10.8655    0.0000 </r>
+       <r>   10.9376    0.0000 </r>
+       <r>   11.1188    0.0000 </r>
+       <r>   12.0574    0.0000 </r>
+       <r>   12.2127    0.0000 </r>
+      </set>
+      <set comment="kpoint 11">
+       <r>  -19.7648    1.0000 </r>
+       <r>  -19.4619    1.0000 </r>
+       <r>  -19.3104    1.0000 </r>
+       <r>  -18.9723    1.0000 </r>
+       <r>  -18.3187    1.0000 </r>
+       <r>  -18.3077    1.0000 </r>
+       <r>  -18.2855    1.0000 </r>
+       <r>  -18.2837    1.0000 </r>
+       <r>   -8.0196    1.0000 </r>
+       <r>   -7.4422    1.0000 </r>
+       <r>   -7.1145    1.0000 </r>
+       <r>   -6.6219    1.0000 </r>
+       <r>   -5.0867    1.0000 </r>
+       <r>   -4.9993    1.0000 </r>
+       <r>   -4.9046    1.0000 </r>
+       <r>   -4.8239    1.0000 </r>
+       <r>   -3.1452    1.0000 </r>
+       <r>   -2.9617    1.0000 </r>
+       <r>   -2.8556    1.0000 </r>
+       <r>   -2.7168    1.0000 </r>
+       <r>   -2.3111    1.0000 </r>
+       <r>   -2.2288    1.0000 </r>
+       <r>   -1.9955    1.0000 </r>
+       <r>   -1.8531    1.0000 </r>
+       <r>   -1.5623    1.0000 </r>
+       <r>   -1.2536    1.0000 </r>
+       <r>   -1.1439    1.0000 </r>
+       <r>   -0.8697    1.0000 </r>
+       <r>   -0.6537    1.0000 </r>
+       <r>   -0.4801    1.0000 </r>
+       <r>   -0.4291    1.0000 </r>
+       <r>   -0.2878    1.0000 </r>
+       <r>    8.9402    0.0000 </r>
+       <r>    9.6608    0.0000 </r>
+       <r>    9.8053    0.0000 </r>
+       <r>    9.9821    0.0000 </r>
+       <r>   10.6356    0.0000 </r>
+       <r>   10.8655    0.0000 </r>
+       <r>   10.9376    0.0000 </r>
+       <r>   11.1189    0.0000 </r>
+       <r>   12.0574    0.0000 </r>
+       <r>   12.2125    0.0000 </r>
+      </set>
+      <set comment="kpoint 12">
+       <r>  -20.0267    1.0000 </r>
+       <r>  -19.6900    1.0000 </r>
+       <r>  -19.1059    1.0000 </r>
+       <r>  -18.6907    1.0000 </r>
+       <r>  -18.3066    1.0000 </r>
+       <r>  -18.2919    1.0000 </r>
+       <r>  -18.2325    1.0000 </r>
+       <r>  -18.2299    1.0000 </r>
+       <r>   -8.5468    1.0000 </r>
+       <r>   -7.8519    1.0000 </r>
+       <r>   -6.5988    1.0000 </r>
+       <r>   -6.0675    1.0000 </r>
+       <r>   -5.3835    1.0000 </r>
+       <r>   -5.2208    1.0000 </r>
+       <r>   -5.1751    1.0000 </r>
+       <r>   -4.9766    1.0000 </r>
+       <r>   -3.2016    1.0000 </r>
+       <r>   -2.8589    1.0000 </r>
+       <r>   -2.7401    1.0000 </r>
+       <r>   -2.5364    1.0000 </r>
+       <r>   -2.1526    1.0000 </r>
+       <r>   -2.0008    1.0000 </r>
+       <r>   -1.9478    1.0000 </r>
+       <r>   -1.6762    1.0000 </r>
+       <r>   -1.5490    1.0000 </r>
+       <r>   -1.3792    1.0000 </r>
+       <r>   -1.0210    1.0000 </r>
+       <r>   -0.8610    1.0000 </r>
+       <r>   -0.6378    1.0000 </r>
+       <r>   -0.5536    1.0000 </r>
+       <r>   -0.4444    1.0000 </r>
+       <r>   -0.1796    1.0000 </r>
+       <r>    8.0736    0.0000 </r>
+       <r>    9.5571    0.0000 </r>
+       <r>    9.8199    0.0000 </r>
+       <r>   10.2054    0.0000 </r>
+       <r>   10.5357    0.0000 </r>
+       <r>   10.8774    0.0000 </r>
+       <r>   11.1708    0.0000 </r>
+       <r>   11.3659    0.0000 </r>
+       <r>   11.7088    0.0000 </r>
+       <r>   11.9120    0.0000 </r>
+      </set>
+      <set comment="kpoint 13">
+       <r>  -20.2771    1.0000 </r>
+       <r>  -19.5997    1.0000 </r>
+       <r>  -19.2363    1.0000 </r>
+       <r>  -18.3675    1.0000 </r>
+       <r>  -18.2727    1.0000 </r>
+       <r>  -18.2319    1.0000 </r>
+       <r>  -18.2285    1.0000 </r>
+       <r>  -18.2263    1.0000 </r>
+       <r>   -9.0712    1.0000 </r>
+       <r>   -7.5620    1.0000 </r>
+       <r>   -6.8793    1.0000 </r>
+       <r>   -5.7633    1.0000 </r>
+       <r>   -5.6110    1.0000 </r>
+       <r>   -5.4680    1.0000 </r>
+       <r>   -5.1103    1.0000 </r>
+       <r>   -4.9260    1.0000 </r>
+       <r>   -3.1254    1.0000 </r>
+       <r>   -2.9633    1.0000 </r>
+       <r>   -2.7897    1.0000 </r>
+       <r>   -2.2537    1.0000 </r>
+       <r>   -2.1038    1.0000 </r>
+       <r>   -1.8133    1.0000 </r>
+       <r>   -1.7875    1.0000 </r>
+       <r>   -1.6217    1.0000 </r>
+       <r>   -1.5462    1.0000 </r>
+       <r>   -1.3756    1.0000 </r>
+       <r>   -1.2317    1.0000 </r>
+       <r>   -0.8882    1.0000 </r>
+       <r>   -0.6772    1.0000 </r>
+       <r>   -0.4271    1.0000 </r>
+       <r>   -0.3185    1.0000 </r>
+       <r>    0.0247    1.0000 </r>
+       <r>    6.9360    0.0000 </r>
+       <r>    9.5367    0.0000 </r>
+       <r>   10.0820    0.0000 </r>
+       <r>   10.1625    0.0000 </r>
+       <r>   10.5736    0.0000 </r>
+       <r>   10.8991    0.0000 </r>
+       <r>   11.2949    0.0000 </r>
+       <r>   11.6066    0.0000 </r>
+       <r>   11.9733    0.0000 </r>
+       <r>   12.2585    0.0000 </r>
+      </set>
+      <set comment="kpoint 14">
+       <r>  -20.0267    1.0000 </r>
+       <r>  -19.6900    1.0000 </r>
+       <r>  -19.1059    1.0000 </r>
+       <r>  -18.6908    1.0000 </r>
+       <r>  -18.3066    1.0000 </r>
+       <r>  -18.2918    1.0000 </r>
+       <r>  -18.2326    1.0000 </r>
+       <r>  -18.2298    1.0000 </r>
+       <r>   -8.5467    1.0000 </r>
+       <r>   -7.8519    1.0000 </r>
+       <r>   -6.5987    1.0000 </r>
+       <r>   -6.0676    1.0000 </r>
+       <r>   -5.3835    1.0000 </r>
+       <r>   -5.2209    1.0000 </r>
+       <r>   -5.1749    1.0000 </r>
+       <r>   -4.9766    1.0000 </r>
+       <r>   -3.2017    1.0000 </r>
+       <r>   -2.8588    1.0000 </r>
+       <r>   -2.7402    1.0000 </r>
+       <r>   -2.5364    1.0000 </r>
+       <r>   -2.1526    1.0000 </r>
+       <r>   -2.0009    1.0000 </r>
+       <r>   -1.9478    1.0000 </r>
+       <r>   -1.6763    1.0000 </r>
+       <r>   -1.5491    1.0000 </r>
+       <r>   -1.3792    1.0000 </r>
+       <r>   -1.0211    1.0000 </r>
+       <r>   -0.8610    1.0000 </r>
+       <r>   -0.6375    1.0000 </r>
+       <r>   -0.5535    1.0000 </r>
+       <r>   -0.4447    1.0000 </r>
+       <r>   -0.1794    1.0000 </r>
+       <r>    8.0736    0.0000 </r>
+       <r>    9.5571    0.0000 </r>
+       <r>    9.8200    0.0000 </r>
+       <r>   10.2053    0.0000 </r>
+       <r>   10.5358    0.0000 </r>
+       <r>   10.8772    0.0000 </r>
+       <r>   11.1707    0.0000 </r>
+       <r>   11.3661    0.0000 </r>
+       <r>   11.7088    0.0000 </r>
+       <r>   11.9097    0.0000 </r>
+      </set>
+      <set comment="kpoint 15">
+       <r>  -20.0267    1.0000 </r>
+       <r>  -19.6900    1.0000 </r>
+       <r>  -19.1060    1.0000 </r>
+       <r>  -18.6907    1.0000 </r>
+       <r>  -18.3066    1.0000 </r>
+       <r>  -18.2919    1.0000 </r>
+       <r>  -18.2325    1.0000 </r>
+       <r>  -18.2299    1.0000 </r>
+       <r>   -8.5468    1.0000 </r>
+       <r>   -7.8519    1.0000 </r>
+       <r>   -6.5988    1.0000 </r>
+       <r>   -6.0675    1.0000 </r>
+       <r>   -5.3835    1.0000 </r>
+       <r>   -5.2207    1.0000 </r>
+       <r>   -5.1751    1.0000 </r>
+       <r>   -4.9766    1.0000 </r>
+       <r>   -3.2016    1.0000 </r>
+       <r>   -2.8589    1.0000 </r>
+       <r>   -2.7401    1.0000 </r>
+       <r>   -2.5364    1.0000 </r>
+       <r>   -2.1526    1.0000 </r>
+       <r>   -2.0008    1.0000 </r>
+       <r>   -1.9478    1.0000 </r>
+       <r>   -1.6763    1.0000 </r>
+       <r>   -1.5490    1.0000 </r>
+       <r>   -1.3793    1.0000 </r>
+       <r>   -1.0210    1.0000 </r>
+       <r>   -0.8610    1.0000 </r>
+       <r>   -0.6378    1.0000 </r>
+       <r>   -0.5536    1.0000 </r>
+       <r>   -0.4443    1.0000 </r>
+       <r>   -0.1796    1.0000 </r>
+       <r>    8.0736    0.0000 </r>
+       <r>    9.5571    0.0000 </r>
+       <r>    9.8199    0.0000 </r>
+       <r>   10.2054    0.0000 </r>
+       <r>   10.5357    0.0000 </r>
+       <r>   10.8774    0.0000 </r>
+       <r>   11.1708    0.0000 </r>
+       <r>   11.3659    0.0000 </r>
+       <r>   11.7088    0.0000 </r>
+       <r>   11.9118    0.0000 </r>
+      </set>
+      <set comment="kpoint 16">
+       <r>  -20.2771    1.0000 </r>
+       <r>  -19.5997    1.0000 </r>
+       <r>  -19.2364    1.0000 </r>
+       <r>  -18.3673    1.0000 </r>
+       <r>  -18.2728    1.0000 </r>
+       <r>  -18.2323    1.0000 </r>
+       <r>  -18.2282    1.0000 </r>
+       <r>  -18.2263    1.0000 </r>
+       <r>   -9.0712    1.0000 </r>
+       <r>   -7.5619    1.0000 </r>
+       <r>   -6.8794    1.0000 </r>
+       <r>   -5.7632    1.0000 </r>
+       <r>   -5.6111    1.0000 </r>
+       <r>   -5.4680    1.0000 </r>
+       <r>   -5.1103    1.0000 </r>
+       <r>   -4.9260    1.0000 </r>
+       <r>   -3.1254    1.0000 </r>
+       <r>   -2.9633    1.0000 </r>
+       <r>   -2.7897    1.0000 </r>
+       <r>   -2.2536    1.0000 </r>
+       <r>   -2.1037    1.0000 </r>
+       <r>   -1.8134    1.0000 </r>
+       <r>   -1.7876    1.0000 </r>
+       <r>   -1.6216    1.0000 </r>
+       <r>   -1.5462    1.0000 </r>
+       <r>   -1.3756    1.0000 </r>
+       <r>   -1.2318    1.0000 </r>
+       <r>   -0.8881    1.0000 </r>
+       <r>   -0.6773    1.0000 </r>
+       <r>   -0.4271    1.0000 </r>
+       <r>   -0.3185    1.0000 </r>
+       <r>    0.0247    1.0000 </r>
+       <r>    6.9360    0.0000 </r>
+       <r>    9.5366    0.0000 </r>
+       <r>   10.0820    0.0000 </r>
+       <r>   10.1626    0.0000 </r>
+       <r>   10.5737    0.0000 </r>
+       <r>   10.8992    0.0000 </r>
+       <r>   11.2949    0.0000 </r>
+       <r>   11.6065    0.0000 </r>
+       <r>   11.9732    0.0000 </r>
+       <r>   12.2585    0.0000 </r>
+      </set>
+      <set comment="kpoint 17">
+       <r>  -20.1526    1.0000 </r>
+       <r>  -19.9178    1.0000 </r>
+       <r>  -18.8749    1.0000 </r>
+       <r>  -18.5696    1.0000 </r>
+       <r>  -18.2466    1.0000 </r>
+       <r>  -18.2348    1.0000 </r>
+       <r>  -18.2246    1.0000 </r>
+       <r>  -18.2236    1.0000 </r>
+       <r>   -8.7697    1.0000 </r>
+       <r>   -8.2322    1.0000 </r>
+       <r>   -6.3132    1.0000 </r>
+       <r>   -5.9515    1.0000 </r>
+       <r>   -5.4729    1.0000 </r>
+       <r>   -5.3411    1.0000 </r>
+       <r>   -5.2675    1.0000 </r>
+       <r>   -5.0904    1.0000 </r>
+       <r>   -2.9803    1.0000 </r>
+       <r>   -2.8495    1.0000 </r>
+       <r>   -2.6931    1.0000 </r>
+       <r>   -2.4758    1.0000 </r>
+       <r>   -2.0659    1.0000 </r>
+       <r>   -1.9374    1.0000 </r>
+       <r>   -1.7266    1.0000 </r>
+       <r>   -1.6541    1.0000 </r>
+       <r>   -1.5515    1.0000 </r>
+       <r>   -1.4800    1.0000 </r>
+       <r>   -1.1214    1.0000 </r>
+       <r>   -0.7682    1.0000 </r>
+       <r>   -0.6763    1.0000 </r>
+       <r>   -0.5231    1.0000 </r>
+       <r>   -0.3474    1.0000 </r>
+       <r>   -0.0974    1.0000 </r>
+       <r>    7.5981    0.0000 </r>
+       <r>    8.6373    0.0000 </r>
+       <r>   10.1619    0.0000 </r>
+       <r>   10.5580    0.0000 </r>
+       <r>   10.8527    0.0000 </r>
+       <r>   10.9835    0.0000 </r>
+       <r>   11.1329    0.0000 </r>
+       <r>   11.5596    0.0000 </r>
+       <r>   11.8087    0.0000 </r>
+       <r>   12.2099    0.0000 </r>
+      </set>
+      <set comment="kpoint 18">
+       <r>  -19.9481    1.0000 </r>
+       <r>  -19.8153    1.0000 </r>
+       <r>  -18.9688    1.0000 </r>
+       <r>  -18.8062    1.0000 </r>
+       <r>  -18.2895    1.0000 </r>
+       <r>  -18.2826    1.0000 </r>
+       <r>  -18.2332    1.0000 </r>
+       <r>  -18.2316    1.0000 </r>
+       <r>   -8.3906    1.0000 </r>
+       <r>   -8.1198    1.0000 </r>
+       <r>   -6.3269    1.0000 </r>
+       <r>   -6.1198    1.0000 </r>
+       <r>   -5.2988    1.0000 </r>
+       <r>   -5.2448    1.0000 </r>
+       <r>   -5.2153    1.0000 </r>
+       <r>   -5.0948    1.0000 </r>
+       <r>   -3.1819    1.0000 </r>
+       <r>   -3.0009    1.0000 </r>
+       <r>   -2.5828    1.0000 </r>
+       <r>   -2.5439    1.0000 </r>
+       <r>   -2.1928    1.0000 </r>
+       <r>   -2.1169    1.0000 </r>
+       <r>   -1.8014    1.0000 </r>
+       <r>   -1.6389    1.0000 </r>
+       <r>   -1.4882    1.0000 </r>
+       <r>   -1.4195    1.0000 </r>
+       <r>   -1.0675    1.0000 </r>
+       <r>   -0.9206    1.0000 </r>
+       <r>   -0.8388    1.0000 </r>
+       <r>   -0.6819    1.0000 </r>
+       <r>   -0.2089    1.0000 </r>
+       <r>   -0.0934    1.0000 </r>
+       <r>    8.5366    0.0000 </r>
+       <r>    9.2141    0.0000 </r>
+       <r>   10.0404    0.0000 </r>
+       <r>   10.4297    0.0000 </r>
+       <r>   10.5128    0.0000 </r>
+       <r>   10.7456    0.0000 </r>
+       <r>   11.0134    0.0000 </r>
+       <r>   11.2035    0.0000 </r>
+       <r>   11.4273    0.0000 </r>
+       <r>   11.7021    0.0000 </r>
+      </set>
+      <set comment="kpoint 19">
+       <r>  -19.9481    1.0000 </r>
+       <r>  -19.8152    1.0000 </r>
+       <r>  -18.9690    1.0000 </r>
+       <r>  -18.8060    1.0000 </r>
+       <r>  -18.2893    1.0000 </r>
+       <r>  -18.2828    1.0000 </r>
+       <r>  -18.2331    1.0000 </r>
+       <r>  -18.2317    1.0000 </r>
+       <r>   -8.3907    1.0000 </r>
+       <r>   -8.1198    1.0000 </r>
+       <r>   -6.3271    1.0000 </r>
+       <r>   -6.1197    1.0000 </r>
+       <r>   -5.2989    1.0000 </r>
+       <r>   -5.2446    1.0000 </r>
+       <r>   -5.2157    1.0000 </r>
+       <r>   -5.0946    1.0000 </r>
+       <r>   -3.1818    1.0000 </r>
+       <r>   -3.0010    1.0000 </r>
+       <r>   -2.5827    1.0000 </r>
+       <r>   -2.5440    1.0000 </r>
+       <r>   -2.1929    1.0000 </r>
+       <r>   -2.1170    1.0000 </r>
+       <r>   -1.8013    1.0000 </r>
+       <r>   -1.6390    1.0000 </r>
+       <r>   -1.4880    1.0000 </r>
+       <r>   -1.4197    1.0000 </r>
+       <r>   -1.0675    1.0000 </r>
+       <r>   -0.9204    1.0000 </r>
+       <r>   -0.8388    1.0000 </r>
+       <r>   -0.6820    1.0000 </r>
+       <r>   -0.2086    1.0000 </r>
+       <r>   -0.0936    1.0000 </r>
+       <r>    8.5366    0.0000 </r>
+       <r>    9.2141    0.0000 </r>
+       <r>   10.0404    0.0000 </r>
+       <r>   10.4294    0.0000 </r>
+       <r>   10.5131    0.0000 </r>
+       <r>   10.7457    0.0000 </r>
+       <r>   11.0137    0.0000 </r>
+       <r>   11.2034    0.0000 </r>
+       <r>   11.4271    0.0000 </r>
+       <r>   11.7021    0.0000 </r>
+      </set>
+      <set comment="kpoint 20">
+       <r>  -20.1526    1.0000 </r>
+       <r>  -19.9178    1.0000 </r>
+       <r>  -18.8750    1.0000 </r>
+       <r>  -18.5694    1.0000 </r>
+       <r>  -18.2466    1.0000 </r>
+       <r>  -18.2348    1.0000 </r>
+       <r>  -18.2248    1.0000 </r>
+       <r>  -18.2234    1.0000 </r>
+       <r>   -8.7697    1.0000 </r>
+       <r>   -8.2322    1.0000 </r>
+       <r>   -6.3133    1.0000 </r>
+       <r>   -5.9514    1.0000 </r>
+       <r>   -5.4730    1.0000 </r>
+       <r>   -5.3411    1.0000 </r>
+       <r>   -5.2676    1.0000 </r>
+       <r>   -5.0904    1.0000 </r>
+       <r>   -2.9802    1.0000 </r>
+       <r>   -2.8495    1.0000 </r>
+       <r>   -2.6933    1.0000 </r>
+       <r>   -2.4756    1.0000 </r>
+       <r>   -2.0659    1.0000 </r>
+       <r>   -1.9374    1.0000 </r>
+       <r>   -1.7268    1.0000 </r>
+       <r>   -1.6538    1.0000 </r>
+       <r>   -1.5516    1.0000 </r>
+       <r>   -1.4800    1.0000 </r>
+       <r>   -1.1214    1.0000 </r>
+       <r>   -0.7683    1.0000 </r>
+       <r>   -0.6762    1.0000 </r>
+       <r>   -0.5233    1.0000 </r>
+       <r>   -0.3471    1.0000 </r>
+       <r>   -0.0975    1.0000 </r>
+       <r>    7.5981    0.0000 </r>
+       <r>    8.6373    0.0000 </r>
+       <r>   10.1617    0.0000 </r>
+       <r>   10.5583    0.0000 </r>
+       <r>   10.8529    0.0000 </r>
+       <r>   10.9835    0.0000 </r>
+       <r>   11.1329    0.0000 </r>
+       <r>   11.5592    0.0000 </r>
+       <r>   11.8088    0.0000 </r>
+       <r>   12.2111    0.0000 </r>
+      </set>
+      <set comment="kpoint 21">
+       <r>  -19.9481    1.0000 </r>
+       <r>  -19.8153    1.0000 </r>
+       <r>  -18.9688    1.0000 </r>
+       <r>  -18.8062    1.0000 </r>
+       <r>  -18.2894    1.0000 </r>
+       <r>  -18.2826    1.0000 </r>
+       <r>  -18.2331    1.0000 </r>
+       <r>  -18.2317    1.0000 </r>
+       <r>   -8.3906    1.0000 </r>
+       <r>   -8.1198    1.0000 </r>
+       <r>   -6.3270    1.0000 </r>
+       <r>   -6.1198    1.0000 </r>
+       <r>   -5.2988    1.0000 </r>
+       <r>   -5.2448    1.0000 </r>
+       <r>   -5.2154    1.0000 </r>
+       <r>   -5.0947    1.0000 </r>
+       <r>   -3.1819    1.0000 </r>
+       <r>   -3.0009    1.0000 </r>
+       <r>   -2.5828    1.0000 </r>
+       <r>   -2.5440    1.0000 </r>
+       <r>   -2.1928    1.0000 </r>
+       <r>   -2.1169    1.0000 </r>
+       <r>   -1.8013    1.0000 </r>
+       <r>   -1.6389    1.0000 </r>
+       <r>   -1.4882    1.0000 </r>
+       <r>   -1.4195    1.0000 </r>
+       <r>   -1.0675    1.0000 </r>
+       <r>   -0.9206    1.0000 </r>
+       <r>   -0.8388    1.0000 </r>
+       <r>   -0.6819    1.0000 </r>
+       <r>   -0.2088    1.0000 </r>
+       <r>   -0.0935    1.0000 </r>
+       <r>    8.5366    0.0000 </r>
+       <r>    9.2141    0.0000 </r>
+       <r>   10.0404    0.0000 </r>
+       <r>   10.4297    0.0000 </r>
+       <r>   10.5128    0.0000 </r>
+       <r>   10.7456    0.0000 </r>
+       <r>   11.0135    0.0000 </r>
+       <r>   11.2035    0.0000 </r>
+       <r>   11.4272    0.0000 </r>
+       <r>   11.7021    0.0000 </r>
+      </set>
+      <set comment="kpoint 22">
+       <r>  -19.7051    1.0000 </r>
+       <r>  -19.5980    1.0000 </r>
+       <r>  -19.1655    1.0000 </r>
+       <r>  -19.0441    1.0000 </r>
+       <r>  -18.3085    1.0000 </r>
+       <r>  -18.3011    1.0000 </r>
+       <r>  -18.2945    1.0000 </r>
+       <r>  -18.2907    1.0000 </r>
+       <r>   -7.9012    1.0000 </r>
+       <r>   -7.6972    1.0000 </r>
+       <r>   -6.8412    1.0000 </r>
+       <r>   -6.6714    1.0000 </r>
+       <r>   -5.0511    1.0000 </r>
+       <r>   -5.0111    1.0000 </r>
+       <r>   -4.9667    1.0000 </r>
+       <r>   -4.9162    1.0000 </r>
+       <r>   -3.1677    1.0000 </r>
+       <r>   -3.0416    1.0000 </r>
+       <r>   -2.7284    1.0000 </r>
+       <r>   -2.5995    1.0000 </r>
+       <r>   -2.4816    1.0000 </r>
+       <r>   -2.2898    1.0000 </r>
+       <r>   -1.9056    1.0000 </r>
+       <r>   -1.7681    1.0000 </r>
+       <r>   -1.3844    1.0000 </r>
+       <r>   -1.2885    1.0000 </r>
+       <r>   -1.1893    1.0000 </r>
+       <r>   -1.0956    1.0000 </r>
+       <r>   -0.7098    1.0000 </r>
+       <r>   -0.5828    1.0000 </r>
+       <r>   -0.2704    1.0000 </r>
+       <r>   -0.2263    1.0000 </r>
+       <r>    9.2954    0.0000 </r>
+       <r>    9.6386    0.0000 </r>
+       <r>   10.1185    0.0000 </r>
+       <r>   10.3048    0.0000 </r>
+       <r>   10.7157    0.0000 </r>
+       <r>   10.8343    0.0000 </r>
+       <r>   10.9178    0.0000 </r>
+       <r>   11.1860    0.0000 </r>
+       <r>   11.2201    0.0000 </r>
+       <r>   11.5732    0.0000 </r>
+      </set>
+      <set comment="kpoint 23">
+       <r>  -19.7051    1.0000 </r>
+       <r>  -19.5979    1.0000 </r>
+       <r>  -19.1656    1.0000 </r>
+       <r>  -19.0440    1.0000 </r>
+       <r>  -18.3084    1.0000 </r>
+       <r>  -18.3013    1.0000 </r>
+       <r>  -18.2944    1.0000 </r>
+       <r>  -18.2905    1.0000 </r>
+       <r>   -7.9012    1.0000 </r>
+       <r>   -7.6972    1.0000 </r>
+       <r>   -6.8413    1.0000 </r>
+       <r>   -6.6713    1.0000 </r>
+       <r>   -5.0512    1.0000 </r>
+       <r>   -5.0110    1.0000 </r>
+       <r>   -4.9668    1.0000 </r>
+       <r>   -4.9162    1.0000 </r>
+       <r>   -3.1677    1.0000 </r>
+       <r>   -3.0416    1.0000 </r>
+       <r>   -2.7284    1.0000 </r>
+       <r>   -2.5994    1.0000 </r>
+       <r>   -2.4816    1.0000 </r>
+       <r>   -2.2899    1.0000 </r>
+       <r>   -1.9056    1.0000 </r>
+       <r>   -1.7681    1.0000 </r>
+       <r>   -1.3842    1.0000 </r>
+       <r>   -1.2885    1.0000 </r>
+       <r>   -1.1894    1.0000 </r>
+       <r>   -1.0957    1.0000 </r>
+       <r>   -0.7099    1.0000 </r>
+       <r>   -0.5828    1.0000 </r>
+       <r>   -0.2704    1.0000 </r>
+       <r>   -0.2262    1.0000 </r>
+       <r>    9.2954    0.0000 </r>
+       <r>    9.6387    0.0000 </r>
+       <r>   10.1186    0.0000 </r>
+       <r>   10.3046    0.0000 </r>
+       <r>   10.7158    0.0000 </r>
+       <r>   10.8343    0.0000 </r>
+       <r>   10.9177    0.0000 </r>
+       <r>   11.1864    0.0000 </r>
+       <r>   11.2202    0.0000 </r>
+       <r>   11.5729    0.0000 </r>
+      </set>
+      <set comment="kpoint 24">
+       <r>  -19.9481    1.0000 </r>
+       <r>  -19.8153    1.0000 </r>
+       <r>  -18.9688    1.0000 </r>
+       <r>  -18.8061    1.0000 </r>
+       <r>  -18.2894    1.0000 </r>
+       <r>  -18.2827    1.0000 </r>
+       <r>  -18.2331    1.0000 </r>
+       <r>  -18.2317    1.0000 </r>
+       <r>   -8.3906    1.0000 </r>
+       <r>   -8.1198    1.0000 </r>
+       <r>   -6.3270    1.0000 </r>
+       <r>   -6.1198    1.0000 </r>
+       <r>   -5.2989    1.0000 </r>
+       <r>   -5.2449    1.0000 </r>
+       <r>   -5.2153    1.0000 </r>
+       <r>   -5.0947    1.0000 </r>
+       <r>   -3.1819    1.0000 </r>
+       <r>   -3.0009    1.0000 </r>
+       <r>   -2.5829    1.0000 </r>
+       <r>   -2.5439    1.0000 </r>
+       <r>   -2.1928    1.0000 </r>
+       <r>   -2.1170    1.0000 </r>
+       <r>   -1.8014    1.0000 </r>
+       <r>   -1.6388    1.0000 </r>
+       <r>   -1.4881    1.0000 </r>
+       <r>   -1.4195    1.0000 </r>
+       <r>   -1.0676    1.0000 </r>
+       <r>   -0.9205    1.0000 </r>
+       <r>   -0.8388    1.0000 </r>
+       <r>   -0.6820    1.0000 </r>
+       <r>   -0.2088    1.0000 </r>
+       <r>   -0.0935    1.0000 </r>
+       <r>    8.5366    0.0000 </r>
+       <r>    9.2141    0.0000 </r>
+       <r>   10.0404    0.0000 </r>
+       <r>   10.4296    0.0000 </r>
+       <r>   10.5129    0.0000 </r>
+       <r>   10.7458    0.0000 </r>
+       <r>   11.0135    0.0000 </r>
+       <r>   11.2034    0.0000 </r>
+       <r>   11.4271    0.0000 </r>
+       <r>   11.7021    0.0000 </r>
+      </set>
+      <set comment="kpoint 25">
+       <r>  -19.9481    1.0000 </r>
+       <r>  -19.8153    1.0000 </r>
+       <r>  -18.9689    1.0000 </r>
+       <r>  -18.8060    1.0000 </r>
+       <r>  -18.2893    1.0000 </r>
+       <r>  -18.2828    1.0000 </r>
+       <r>  -18.2330    1.0000 </r>
+       <r>  -18.2318    1.0000 </r>
+       <r>   -8.3906    1.0000 </r>
+       <r>   -8.1198    1.0000 </r>
+       <r>   -6.3271    1.0000 </r>
+       <r>   -6.1197    1.0000 </r>
+       <r>   -5.2989    1.0000 </r>
+       <r>   -5.2446    1.0000 </r>
+       <r>   -5.2157    1.0000 </r>
+       <r>   -5.0947    1.0000 </r>
+       <r>   -3.1818    1.0000 </r>
+       <r>   -3.0010    1.0000 </r>
+       <r>   -2.5827    1.0000 </r>
+       <r>   -2.5440    1.0000 </r>
+       <r>   -2.1929    1.0000 </r>
+       <r>   -2.1169    1.0000 </r>
+       <r>   -1.8013    1.0000 </r>
+       <r>   -1.6390    1.0000 </r>
+       <r>   -1.4881    1.0000 </r>
+       <r>   -1.4196    1.0000 </r>
+       <r>   -1.0675    1.0000 </r>
+       <r>   -0.9204    1.0000 </r>
+       <r>   -0.8388    1.0000 </r>
+       <r>   -0.6820    1.0000 </r>
+       <r>   -0.2087    1.0000 </r>
+       <r>   -0.0936    1.0000 </r>
+       <r>    8.5366    0.0000 </r>
+       <r>    9.2141    0.0000 </r>
+       <r>   10.0404    0.0000 </r>
+       <r>   10.4295    0.0000 </r>
+       <r>   10.5131    0.0000 </r>
+       <r>   10.7456    0.0000 </r>
+       <r>   11.0136    0.0000 </r>
+       <r>   11.2034    0.0000 </r>
+       <r>   11.4271    0.0000 </r>
+       <r>   11.7021    0.0000 </r>
+      </set>
+      <set comment="kpoint 26">
+       <r>  -19.7051    1.0000 </r>
+       <r>  -19.5979    1.0000 </r>
+       <r>  -19.1656    1.0000 </r>
+       <r>  -19.0440    1.0000 </r>
+       <r>  -18.3084    1.0000 </r>
+       <r>  -18.3013    1.0000 </r>
+       <r>  -18.2945    1.0000 </r>
+       <r>  -18.2906    1.0000 </r>
+       <r>   -7.9012    1.0000 </r>
+       <r>   -7.6972    1.0000 </r>
+       <r>   -6.8412    1.0000 </r>
+       <r>   -6.6714    1.0000 </r>
+       <r>   -5.0511    1.0000 </r>
+       <r>   -5.0110    1.0000 </r>
+       <r>   -4.9668    1.0000 </r>
+       <r>   -4.9162    1.0000 </r>
+       <r>   -3.1677    1.0000 </r>
+       <r>   -3.0416    1.0000 </r>
+       <r>   -2.7284    1.0000 </r>
+       <r>   -2.5995    1.0000 </r>
+       <r>   -2.4816    1.0000 </r>
+       <r>   -2.2899    1.0000 </r>
+       <r>   -1.9056    1.0000 </r>
+       <r>   -1.7681    1.0000 </r>
+       <r>   -1.3842    1.0000 </r>
+       <r>   -1.2885    1.0000 </r>
+       <r>   -1.1894    1.0000 </r>
+       <r>   -1.0957    1.0000 </r>
+       <r>   -0.7099    1.0000 </r>
+       <r>   -0.5828    1.0000 </r>
+       <r>   -0.2704    1.0000 </r>
+       <r>   -0.2262    1.0000 </r>
+       <r>    9.2954    0.0000 </r>
+       <r>    9.6387    0.0000 </r>
+       <r>   10.1186    0.0000 </r>
+       <r>   10.3047    0.0000 </r>
+       <r>   10.7157    0.0000 </r>
+       <r>   10.8343    0.0000 </r>
+       <r>   10.9178    0.0000 </r>
+       <r>   11.1862    0.0000 </r>
+       <r>   11.2201    0.0000 </r>
+       <r>   11.5730    0.0000 </r>
+      </set>
+      <set comment="kpoint 27">
+       <r>  -19.7051    1.0000 </r>
+       <r>  -19.5978    1.0000 </r>
+       <r>  -19.1657    1.0000 </r>
+       <r>  -19.0439    1.0000 </r>
+       <r>  -18.3084    1.0000 </r>
+       <r>  -18.3015    1.0000 </r>
+       <r>  -18.2944    1.0000 </r>
+       <r>  -18.2904    1.0000 </r>
+       <r>   -7.9012    1.0000 </r>
+       <r>   -7.6971    1.0000 </r>
+       <r>   -6.8414    1.0000 </r>
+       <r>   -6.6713    1.0000 </r>
+       <r>   -5.0512    1.0000 </r>
+       <r>   -5.0109    1.0000 </r>
+       <r>   -4.9669    1.0000 </r>
+       <r>   -4.9161    1.0000 </r>
+       <r>   -3.1677    1.0000 </r>
+       <r>   -3.0416    1.0000 </r>
+       <r>   -2.7284    1.0000 </r>
+       <r>   -2.5994    1.0000 </r>
+       <r>   -2.4817    1.0000 </r>
+       <r>   -2.2900    1.0000 </r>
+       <r>   -1.9056    1.0000 </r>
+       <r>   -1.7681    1.0000 </r>
+       <r>   -1.3840    1.0000 </r>
+       <r>   -1.2885    1.0000 </r>
+       <r>   -1.1895    1.0000 </r>
+       <r>   -1.0957    1.0000 </r>
+       <r>   -0.7099    1.0000 </r>
+       <r>   -0.5829    1.0000 </r>
+       <r>   -0.2704    1.0000 </r>
+       <r>   -0.2261    1.0000 </r>
+       <r>    9.2954    0.0000 </r>
+       <r>    9.6387    0.0000 </r>
+       <r>   10.1186    0.0000 </r>
+       <r>   10.3044    0.0000 </r>
+       <r>   10.7158    0.0000 </r>
+       <r>   10.8343    0.0000 </r>
+       <r>   10.9177    0.0000 </r>
+       <r>   11.1866    0.0000 </r>
+       <r>   11.2202    0.0000 </r>
+       <r>   11.5726    0.0000 </r>
+      </set>
+      <set comment="kpoint 28">
+       <r>  -19.9481    1.0000 </r>
+       <r>  -19.8153    1.0000 </r>
+       <r>  -18.9690    1.0000 </r>
+       <r>  -18.8060    1.0000 </r>
+       <r>  -18.2893    1.0000 </r>
+       <r>  -18.2828    1.0000 </r>
+       <r>  -18.2330    1.0000 </r>
+       <r>  -18.2317    1.0000 </r>
+       <r>   -8.3906    1.0000 </r>
+       <r>   -8.1198    1.0000 </r>
+       <r>   -6.3271    1.0000 </r>
+       <r>   -6.1197    1.0000 </r>
+       <r>   -5.2989    1.0000 </r>
+       <r>   -5.2447    1.0000 </r>
+       <r>   -5.2155    1.0000 </r>
+       <r>   -5.0946    1.0000 </r>
+       <r>   -3.1818    1.0000 </r>
+       <r>   -3.0010    1.0000 </r>
+       <r>   -2.5828    1.0000 </r>
+       <r>   -2.5439    1.0000 </r>
+       <r>   -2.1929    1.0000 </r>
+       <r>   -2.1170    1.0000 </r>
+       <r>   -1.8013    1.0000 </r>
+       <r>   -1.6389    1.0000 </r>
+       <r>   -1.4880    1.0000 </r>
+       <r>   -1.4196    1.0000 </r>
+       <r>   -1.0676    1.0000 </r>
+       <r>   -0.9204    1.0000 </r>
+       <r>   -0.8389    1.0000 </r>
+       <r>   -0.6820    1.0000 </r>
+       <r>   -0.2087    1.0000 </r>
+       <r>   -0.0936    1.0000 </r>
+       <r>    8.5366    0.0000 </r>
+       <r>    9.2141    0.0000 </r>
+       <r>   10.0404    0.0000 </r>
+       <r>   10.4294    0.0000 </r>
+       <r>   10.5131    0.0000 </r>
+       <r>   10.7459    0.0000 </r>
+       <r>   11.0137    0.0000 </r>
+       <r>   11.2033    0.0000 </r>
+       <r>   11.4270    0.0000 </r>
+       <r>   11.7022    0.0000 </r>
+      </set>
+      <set comment="kpoint 29">
+       <r>  -20.1526    1.0000 </r>
+       <r>  -19.9178    1.0000 </r>
+       <r>  -18.8749    1.0000 </r>
+       <r>  -18.5695    1.0000 </r>
+       <r>  -18.2466    1.0000 </r>
+       <r>  -18.2348    1.0000 </r>
+       <r>  -18.2247    1.0000 </r>
+       <r>  -18.2235    1.0000 </r>
+       <r>   -8.7697    1.0000 </r>
+       <r>   -8.2322    1.0000 </r>
+       <r>   -6.3132    1.0000 </r>
+       <r>   -5.9515    1.0000 </r>
+       <r>   -5.4730    1.0000 </r>
+       <r>   -5.3411    1.0000 </r>
+       <r>   -5.2675    1.0000 </r>
+       <r>   -5.0904    1.0000 </r>
+       <r>   -2.9802    1.0000 </r>
+       <r>   -2.8495    1.0000 </r>
+       <r>   -2.6932    1.0000 </r>
+       <r>   -2.4757    1.0000 </r>
+       <r>   -2.0659    1.0000 </r>
+       <r>   -1.9374    1.0000 </r>
+       <r>   -1.7268    1.0000 </r>
+       <r>   -1.6539    1.0000 </r>
+       <r>   -1.5515    1.0000 </r>
+       <r>   -1.4800    1.0000 </r>
+       <r>   -1.1214    1.0000 </r>
+       <r>   -0.7682    1.0000 </r>
+       <r>   -0.6763    1.0000 </r>
+       <r>   -0.5232    1.0000 </r>
+       <r>   -0.3472    1.0000 </r>
+       <r>   -0.0974    1.0000 </r>
+       <r>    7.5981    0.0000 </r>
+       <r>    8.6373    0.0000 </r>
+       <r>   10.1618    0.0000 </r>
+       <r>   10.5582    0.0000 </r>
+       <r>   10.8528    0.0000 </r>
+       <r>   10.9835    0.0000 </r>
+       <r>   11.1329    0.0000 </r>
+       <r>   11.5594    0.0000 </r>
+       <r>   11.8088    0.0000 </r>
+       <r>   12.2424    0.0000 </r>
+      </set>
+      <set comment="kpoint 30">
+       <r>  -19.9481    1.0000 </r>
+       <r>  -19.8153    1.0000 </r>
+       <r>  -18.9688    1.0000 </r>
+       <r>  -18.8062    1.0000 </r>
+       <r>  -18.2895    1.0000 </r>
+       <r>  -18.2826    1.0000 </r>
+       <r>  -18.2332    1.0000 </r>
+       <r>  -18.2316    1.0000 </r>
+       <r>   -8.3906    1.0000 </r>
+       <r>   -8.1198    1.0000 </r>
+       <r>   -6.3270    1.0000 </r>
+       <r>   -6.1198    1.0000 </r>
+       <r>   -5.2989    1.0000 </r>
+       <r>   -5.2449    1.0000 </r>
+       <r>   -5.2152    1.0000 </r>
+       <r>   -5.0947    1.0000 </r>
+       <r>   -3.1819    1.0000 </r>
+       <r>   -3.0008    1.0000 </r>
+       <r>   -2.5829    1.0000 </r>
+       <r>   -2.5439    1.0000 </r>
+       <r>   -2.1928    1.0000 </r>
+       <r>   -2.1170    1.0000 </r>
+       <r>   -1.8014    1.0000 </r>
+       <r>   -1.6388    1.0000 </r>
+       <r>   -1.4882    1.0000 </r>
+       <r>   -1.4194    1.0000 </r>
+       <r>   -1.0676    1.0000 </r>
+       <r>   -0.9205    1.0000 </r>
+       <r>   -0.8388    1.0000 </r>
+       <r>   -0.6820    1.0000 </r>
+       <r>   -0.2088    1.0000 </r>
+       <r>   -0.0934    1.0000 </r>
+       <r>    8.5366    0.0000 </r>
+       <r>    9.2141    0.0000 </r>
+       <r>   10.0404    0.0000 </r>
+       <r>   10.4296    0.0000 </r>
+       <r>   10.5128    0.0000 </r>
+       <r>   10.7458    0.0000 </r>
+       <r>   11.0135    0.0000 </r>
+       <r>   11.2034    0.0000 </r>
+       <r>   11.4272    0.0000 </r>
+       <r>   11.7021    0.0000 </r>
+      </set>
+      <set comment="kpoint 31">
+       <r>  -19.9481    1.0000 </r>
+       <r>  -19.8152    1.0000 </r>
+       <r>  -18.9690    1.0000 </r>
+       <r>  -18.8060    1.0000 </r>
+       <r>  -18.2893    1.0000 </r>
+       <r>  -18.2828    1.0000 </r>
+       <r>  -18.2331    1.0000 </r>
+       <r>  -18.2317    1.0000 </r>
+       <r>   -8.3907    1.0000 </r>
+       <r>   -8.1198    1.0000 </r>
+       <r>   -6.3271    1.0000 </r>
+       <r>   -6.1196    1.0000 </r>
+       <r>   -5.2989    1.0000 </r>
+       <r>   -5.2446    1.0000 </r>
+       <r>   -5.2156    1.0000 </r>
+       <r>   -5.0946    1.0000 </r>
+       <r>   -3.1818    1.0000 </r>
+       <r>   -3.0010    1.0000 </r>
+       <r>   -2.5827    1.0000 </r>
+       <r>   -2.5439    1.0000 </r>
+       <r>   -2.1929    1.0000 </r>
+       <r>   -2.1170    1.0000 </r>
+       <r>   -1.8013    1.0000 </r>
+       <r>   -1.6390    1.0000 </r>
+       <r>   -1.4880    1.0000 </r>
+       <r>   -1.4196    1.0000 </r>
+       <r>   -1.0676    1.0000 </r>
+       <r>   -0.9204    1.0000 </r>
+       <r>   -0.8389    1.0000 </r>
+       <r>   -0.6821    1.0000 </r>
+       <r>   -0.2086    1.0000 </r>
+       <r>   -0.0936    1.0000 </r>
+       <r>    8.5366    0.0000 </r>
+       <r>    9.2141    0.0000 </r>
+       <r>   10.0404    0.0000 </r>
+       <r>   10.4293    0.0000 </r>
+       <r>   10.5131    0.0000 </r>
+       <r>   10.7458    0.0000 </r>
+       <r>   11.0137    0.0000 </r>
+       <r>   11.2033    0.0000 </r>
+       <r>   11.4270    0.0000 </r>
+       <r>   11.7022    0.0000 </r>
+      </set>
+      <set comment="kpoint 32">
+       <r>  -20.1526    1.0000 </r>
+       <r>  -19.9178    1.0000 </r>
+       <r>  -18.8750    1.0000 </r>
+       <r>  -18.5694    1.0000 </r>
+       <r>  -18.2467    1.0000 </r>
+       <r>  -18.2348    1.0000 </r>
+       <r>  -18.2250    1.0000 </r>
+       <r>  -18.2231    1.0000 </r>
+       <r>   -8.7697    1.0000 </r>
+       <r>   -8.2322    1.0000 </r>
+       <r>   -6.3133    1.0000 </r>
+       <r>   -5.9513    1.0000 </r>
+       <r>   -5.4731    1.0000 </r>
+       <r>   -5.3410    1.0000 </r>
+       <r>   -5.2676    1.0000 </r>
+       <r>   -5.0903    1.0000 </r>
+       <r>   -2.9801    1.0000 </r>
+       <r>   -2.8495    1.0000 </r>
+       <r>   -2.6935    1.0000 </r>
+       <r>   -2.4754    1.0000 </r>
+       <r>   -2.0660    1.0000 </r>
+       <r>   -1.9374    1.0000 </r>
+       <r>   -1.7270    1.0000 </r>
+       <r>   -1.6536    1.0000 </r>
+       <r>   -1.5516    1.0000 </r>
+       <r>   -1.4800    1.0000 </r>
+       <r>   -1.1213    1.0000 </r>
+       <r>   -0.7683    1.0000 </r>
+       <r>   -0.6762    1.0000 </r>
+       <r>   -0.5234    1.0000 </r>
+       <r>   -0.3470    1.0000 </r>
+       <r>   -0.0975    1.0000 </r>
+       <r>    7.5981    0.0000 </r>
+       <r>    8.6373    0.0000 </r>
+       <r>   10.1616    0.0000 </r>
+       <r>   10.5584    0.0000 </r>
+       <r>   10.8529    0.0000 </r>
+       <r>   10.9835    0.0000 </r>
+       <r>   11.1330    0.0000 </r>
+       <r>   11.5590    0.0000 </r>
+       <r>   11.8088    0.0000 </r>
+       <r>   12.2060    0.0000 </r>
+      </set>
+      <set comment="kpoint 33">
+       <r>  -20.1526    1.0000 </r>
+       <r>  -19.9178    1.0000 </r>
+       <r>  -18.8750    1.0000 </r>
+       <r>  -18.5694    1.0000 </r>
+       <r>  -18.2467    1.0000 </r>
+       <r>  -18.2348    1.0000 </r>
+       <r>  -18.2250    1.0000 </r>
+       <r>  -18.2231    1.0000 </r>
+       <r>   -8.7697    1.0000 </r>
+       <r>   -8.2322    1.0000 </r>
+       <r>   -6.3133    1.0000 </r>
+       <r>   -5.9513    1.0000 </r>
+       <r>   -5.4731    1.0000 </r>
+       <r>   -5.3410    1.0000 </r>
+       <r>   -5.2676    1.0000 </r>
+       <r>   -5.0903    1.0000 </r>
+       <r>   -2.9801    1.0000 </r>
+       <r>   -2.8495    1.0000 </r>
+       <r>   -2.6935    1.0000 </r>
+       <r>   -2.4754    1.0000 </r>
+       <r>   -2.0660    1.0000 </r>
+       <r>   -1.9374    1.0000 </r>
+       <r>   -1.7270    1.0000 </r>
+       <r>   -1.6536    1.0000 </r>
+       <r>   -1.5516    1.0000 </r>
+       <r>   -1.4800    1.0000 </r>
+       <r>   -1.1213    1.0000 </r>
+       <r>   -0.7683    1.0000 </r>
+       <r>   -0.6762    1.0000 </r>
+       <r>   -0.5234    1.0000 </r>
+       <r>   -0.3470    1.0000 </r>
+       <r>   -0.0975    1.0000 </r>
+       <r>    7.5981    0.0000 </r>
+       <r>    8.6373    0.0000 </r>
+       <r>   10.1616    0.0000 </r>
+       <r>   10.5584    0.0000 </r>
+       <r>   10.8529    0.0000 </r>
+       <r>   10.9835    0.0000 </r>
+       <r>   11.1330    0.0000 </r>
+       <r>   11.5590    0.0000 </r>
+       <r>   11.8088    0.0000 </r>
+       <r>   12.2069    0.0000 </r>
+      </set>
+      <set comment="kpoint 34">
+       <r>  -19.9481    1.0000 </r>
+       <r>  -19.8152    1.0000 </r>
+       <r>  -18.9690    1.0000 </r>
+       <r>  -18.8060    1.0000 </r>
+       <r>  -18.2893    1.0000 </r>
+       <r>  -18.2828    1.0000 </r>
+       <r>  -18.2331    1.0000 </r>
+       <r>  -18.2317    1.0000 </r>
+       <r>   -8.3907    1.0000 </r>
+       <r>   -8.1198    1.0000 </r>
+       <r>   -6.3271    1.0000 </r>
+       <r>   -6.1196    1.0000 </r>
+       <r>   -5.2989    1.0000 </r>
+       <r>   -5.2446    1.0000 </r>
+       <r>   -5.2156    1.0000 </r>
+       <r>   -5.0946    1.0000 </r>
+       <r>   -3.1818    1.0000 </r>
+       <r>   -3.0010    1.0000 </r>
+       <r>   -2.5827    1.0000 </r>
+       <r>   -2.5439    1.0000 </r>
+       <r>   -2.1929    1.0000 </r>
+       <r>   -2.1170    1.0000 </r>
+       <r>   -1.8013    1.0000 </r>
+       <r>   -1.6390    1.0000 </r>
+       <r>   -1.4880    1.0000 </r>
+       <r>   -1.4196    1.0000 </r>
+       <r>   -1.0676    1.0000 </r>
+       <r>   -0.9204    1.0000 </r>
+       <r>   -0.8389    1.0000 </r>
+       <r>   -0.6821    1.0000 </r>
+       <r>   -0.2086    1.0000 </r>
+       <r>   -0.0936    1.0000 </r>
+       <r>    8.5366    0.0000 </r>
+       <r>    9.2141    0.0000 </r>
+       <r>   10.0404    0.0000 </r>
+       <r>   10.4293    0.0000 </r>
+       <r>   10.5131    0.0000 </r>
+       <r>   10.7458    0.0000 </r>
+       <r>   11.0137    0.0000 </r>
+       <r>   11.2033    0.0000 </r>
+       <r>   11.4270    0.0000 </r>
+       <r>   11.7022    0.0000 </r>
+      </set>
+      <set comment="kpoint 35">
+       <r>  -19.9481    1.0000 </r>
+       <r>  -19.8153    1.0000 </r>
+       <r>  -18.9688    1.0000 </r>
+       <r>  -18.8062    1.0000 </r>
+       <r>  -18.2895    1.0000 </r>
+       <r>  -18.2826    1.0000 </r>
+       <r>  -18.2332    1.0000 </r>
+       <r>  -18.2316    1.0000 </r>
+       <r>   -8.3906    1.0000 </r>
+       <r>   -8.1198    1.0000 </r>
+       <r>   -6.3270    1.0000 </r>
+       <r>   -6.1198    1.0000 </r>
+       <r>   -5.2989    1.0000 </r>
+       <r>   -5.2449    1.0000 </r>
+       <r>   -5.2152    1.0000 </r>
+       <r>   -5.0947    1.0000 </r>
+       <r>   -3.1819    1.0000 </r>
+       <r>   -3.0008    1.0000 </r>
+       <r>   -2.5829    1.0000 </r>
+       <r>   -2.5439    1.0000 </r>
+       <r>   -2.1928    1.0000 </r>
+       <r>   -2.1170    1.0000 </r>
+       <r>   -1.8014    1.0000 </r>
+       <r>   -1.6388    1.0000 </r>
+       <r>   -1.4882    1.0000 </r>
+       <r>   -1.4194    1.0000 </r>
+       <r>   -1.0676    1.0000 </r>
+       <r>   -0.9205    1.0000 </r>
+       <r>   -0.8388    1.0000 </r>
+       <r>   -0.6820    1.0000 </r>
+       <r>   -0.2088    1.0000 </r>
+       <r>   -0.0934    1.0000 </r>
+       <r>    8.5366    0.0000 </r>
+       <r>    9.2141    0.0000 </r>
+       <r>   10.0404    0.0000 </r>
+       <r>   10.4296    0.0000 </r>
+       <r>   10.5128    0.0000 </r>
+       <r>   10.7458    0.0000 </r>
+       <r>   11.0135    0.0000 </r>
+       <r>   11.2034    0.0000 </r>
+       <r>   11.4272    0.0000 </r>
+       <r>   11.7021    0.0000 </r>
+      </set>
+      <set comment="kpoint 36">
+       <r>  -20.1526    1.0000 </r>
+       <r>  -19.9178    1.0000 </r>
+       <r>  -18.8749    1.0000 </r>
+       <r>  -18.5695    1.0000 </r>
+       <r>  -18.2466    1.0000 </r>
+       <r>  -18.2348    1.0000 </r>
+       <r>  -18.2247    1.0000 </r>
+       <r>  -18.2235    1.0000 </r>
+       <r>   -8.7697    1.0000 </r>
+       <r>   -8.2322    1.0000 </r>
+       <r>   -6.3132    1.0000 </r>
+       <r>   -5.9515    1.0000 </r>
+       <r>   -5.4730    1.0000 </r>
+       <r>   -5.3411    1.0000 </r>
+       <r>   -5.2675    1.0000 </r>
+       <r>   -5.0904    1.0000 </r>
+       <r>   -2.9802    1.0000 </r>
+       <r>   -2.8495    1.0000 </r>
+       <r>   -2.6932    1.0000 </r>
+       <r>   -2.4757    1.0000 </r>
+       <r>   -2.0659    1.0000 </r>
+       <r>   -1.9374    1.0000 </r>
+       <r>   -1.7268    1.0000 </r>
+       <r>   -1.6539    1.0000 </r>
+       <r>   -1.5515    1.0000 </r>
+       <r>   -1.4800    1.0000 </r>
+       <r>   -1.1214    1.0000 </r>
+       <r>   -0.7682    1.0000 </r>
+       <r>   -0.6763    1.0000 </r>
+       <r>   -0.5232    1.0000 </r>
+       <r>   -0.3472    1.0000 </r>
+       <r>   -0.0974    1.0000 </r>
+       <r>    7.5981    0.0000 </r>
+       <r>    8.6373    0.0000 </r>
+       <r>   10.1618    0.0000 </r>
+       <r>   10.5582    0.0000 </r>
+       <r>   10.8528    0.0000 </r>
+       <r>   10.9835    0.0000 </r>
+       <r>   11.1329    0.0000 </r>
+       <r>   11.5594    0.0000 </r>
+       <r>   11.8088    0.0000 </r>
+       <r>   12.2316    0.0000 </r>
+      </set>
+      <set comment="kpoint 37">
+       <r>  -19.9481    1.0000 </r>
+       <r>  -19.8153    1.0000 </r>
+       <r>  -18.9690    1.0000 </r>
+       <r>  -18.8060    1.0000 </r>
+       <r>  -18.2893    1.0000 </r>
+       <r>  -18.2828    1.0000 </r>
+       <r>  -18.2330    1.0000 </r>
+       <r>  -18.2317    1.0000 </r>
+       <r>   -8.3906    1.0000 </r>
+       <r>   -8.1198    1.0000 </r>
+       <r>   -6.3271    1.0000 </r>
+       <r>   -6.1197    1.0000 </r>
+       <r>   -5.2989    1.0000 </r>
+       <r>   -5.2447    1.0000 </r>
+       <r>   -5.2155    1.0000 </r>
+       <r>   -5.0946    1.0000 </r>
+       <r>   -3.1818    1.0000 </r>
+       <r>   -3.0010    1.0000 </r>
+       <r>   -2.5828    1.0000 </r>
+       <r>   -2.5439    1.0000 </r>
+       <r>   -2.1929    1.0000 </r>
+       <r>   -2.1170    1.0000 </r>
+       <r>   -1.8013    1.0000 </r>
+       <r>   -1.6389    1.0000 </r>
+       <r>   -1.4880    1.0000 </r>
+       <r>   -1.4196    1.0000 </r>
+       <r>   -1.0676    1.0000 </r>
+       <r>   -0.9204    1.0000 </r>
+       <r>   -0.8389    1.0000 </r>
+       <r>   -0.6820    1.0000 </r>
+       <r>   -0.2087    1.0000 </r>
+       <r>   -0.0936    1.0000 </r>
+       <r>    8.5366    0.0000 </r>
+       <r>    9.2141    0.0000 </r>
+       <r>   10.0404    0.0000 </r>
+       <r>   10.4294    0.0000 </r>
+       <r>   10.5131    0.0000 </r>
+       <r>   10.7459    0.0000 </r>
+       <r>   11.0137    0.0000 </r>
+       <r>   11.2033    0.0000 </r>
+       <r>   11.4270    0.0000 </r>
+       <r>   11.7022    0.0000 </r>
+      </set>
+      <set comment="kpoint 38">
+       <r>  -19.7051    1.0000 </r>
+       <r>  -19.5978    1.0000 </r>
+       <r>  -19.1657    1.0000 </r>
+       <r>  -19.0439    1.0000 </r>
+       <r>  -18.3084    1.0000 </r>
+       <r>  -18.3015    1.0000 </r>
+       <r>  -18.2944    1.0000 </r>
+       <r>  -18.2904    1.0000 </r>
+       <r>   -7.9012    1.0000 </r>
+       <r>   -7.6971    1.0000 </r>
+       <r>   -6.8414    1.0000 </r>
+       <r>   -6.6713    1.0000 </r>
+       <r>   -5.0512    1.0000 </r>
+       <r>   -5.0109    1.0000 </r>
+       <r>   -4.9669    1.0000 </r>
+       <r>   -4.9161    1.0000 </r>
+       <r>   -3.1677    1.0000 </r>
+       <r>   -3.0416    1.0000 </r>
+       <r>   -2.7284    1.0000 </r>
+       <r>   -2.5994    1.0000 </r>
+       <r>   -2.4817    1.0000 </r>
+       <r>   -2.2900    1.0000 </r>
+       <r>   -1.9056    1.0000 </r>
+       <r>   -1.7681    1.0000 </r>
+       <r>   -1.3840    1.0000 </r>
+       <r>   -1.2885    1.0000 </r>
+       <r>   -1.1895    1.0000 </r>
+       <r>   -1.0957    1.0000 </r>
+       <r>   -0.7099    1.0000 </r>
+       <r>   -0.5829    1.0000 </r>
+       <r>   -0.2704    1.0000 </r>
+       <r>   -0.2261    1.0000 </r>
+       <r>    9.2954    0.0000 </r>
+       <r>    9.6387    0.0000 </r>
+       <r>   10.1186    0.0000 </r>
+       <r>   10.3044    0.0000 </r>
+       <r>   10.7158    0.0000 </r>
+       <r>   10.8343    0.0000 </r>
+       <r>   10.9177    0.0000 </r>
+       <r>   11.1866    0.0000 </r>
+       <r>   11.2202    0.0000 </r>
+       <r>   11.5726    0.0000 </r>
+      </set>
+      <set comment="kpoint 39">
+       <r>  -19.7051    1.0000 </r>
+       <r>  -19.5979    1.0000 </r>
+       <r>  -19.1656    1.0000 </r>
+       <r>  -19.0440    1.0000 </r>
+       <r>  -18.3084    1.0000 </r>
+       <r>  -18.3013    1.0000 </r>
+       <r>  -18.2945    1.0000 </r>
+       <r>  -18.2906    1.0000 </r>
+       <r>   -7.9012    1.0000 </r>
+       <r>   -7.6972    1.0000 </r>
+       <r>   -6.8412    1.0000 </r>
+       <r>   -6.6714    1.0000 </r>
+       <r>   -5.0511    1.0000 </r>
+       <r>   -5.0110    1.0000 </r>
+       <r>   -4.9668    1.0000 </r>
+       <r>   -4.9162    1.0000 </r>
+       <r>   -3.1677    1.0000 </r>
+       <r>   -3.0416    1.0000 </r>
+       <r>   -2.7284    1.0000 </r>
+       <r>   -2.5995    1.0000 </r>
+       <r>   -2.4816    1.0000 </r>
+       <r>   -2.2899    1.0000 </r>
+       <r>   -1.9056    1.0000 </r>
+       <r>   -1.7681    1.0000 </r>
+       <r>   -1.3842    1.0000 </r>
+       <r>   -1.2885    1.0000 </r>
+       <r>   -1.1894    1.0000 </r>
+       <r>   -1.0957    1.0000 </r>
+       <r>   -0.7099    1.0000 </r>
+       <r>   -0.5828    1.0000 </r>
+       <r>   -0.2704    1.0000 </r>
+       <r>   -0.2262    1.0000 </r>
+       <r>    9.2954    0.0000 </r>
+       <r>    9.6387    0.0000 </r>
+       <r>   10.1186    0.0000 </r>
+       <r>   10.3047    0.0000 </r>
+       <r>   10.7157    0.0000 </r>
+       <r>   10.8343    0.0000 </r>
+       <r>   10.9178    0.0000 </r>
+       <r>   11.1862    0.0000 </r>
+       <r>   11.2201    0.0000 </r>
+       <r>   11.5730    0.0000 </r>
+      </set>
+      <set comment="kpoint 40">
+       <r>  -19.9481    1.0000 </r>
+       <r>  -19.8153    1.0000 </r>
+       <r>  -18.9689    1.0000 </r>
+       <r>  -18.8060    1.0000 </r>
+       <r>  -18.2893    1.0000 </r>
+       <r>  -18.2828    1.0000 </r>
+       <r>  -18.2330    1.0000 </r>
+       <r>  -18.2318    1.0000 </r>
+       <r>   -8.3906    1.0000 </r>
+       <r>   -8.1198    1.0000 </r>
+       <r>   -6.3271    1.0000 </r>
+       <r>   -6.1197    1.0000 </r>
+       <r>   -5.2989    1.0000 </r>
+       <r>   -5.2446    1.0000 </r>
+       <r>   -5.2157    1.0000 </r>
+       <r>   -5.0947    1.0000 </r>
+       <r>   -3.1818    1.0000 </r>
+       <r>   -3.0010    1.0000 </r>
+       <r>   -2.5827    1.0000 </r>
+       <r>   -2.5440    1.0000 </r>
+       <r>   -2.1929    1.0000 </r>
+       <r>   -2.1169    1.0000 </r>
+       <r>   -1.8013    1.0000 </r>
+       <r>   -1.6390    1.0000 </r>
+       <r>   -1.4881    1.0000 </r>
+       <r>   -1.4196    1.0000 </r>
+       <r>   -1.0675    1.0000 </r>
+       <r>   -0.9204    1.0000 </r>
+       <r>   -0.8388    1.0000 </r>
+       <r>   -0.6820    1.0000 </r>
+       <r>   -0.2087    1.0000 </r>
+       <r>   -0.0936    1.0000 </r>
+       <r>    8.5366    0.0000 </r>
+       <r>    9.2141    0.0000 </r>
+       <r>   10.0404    0.0000 </r>
+       <r>   10.4295    0.0000 </r>
+       <r>   10.5131    0.0000 </r>
+       <r>   10.7456    0.0000 </r>
+       <r>   11.0136    0.0000 </r>
+       <r>   11.2034    0.0000 </r>
+       <r>   11.4271    0.0000 </r>
+       <r>   11.7021    0.0000 </r>
+      </set>
+      <set comment="kpoint 41">
+       <r>  -19.9481    1.0000 </r>
+       <r>  -19.8153    1.0000 </r>
+       <r>  -18.9688    1.0000 </r>
+       <r>  -18.8061    1.0000 </r>
+       <r>  -18.2894    1.0000 </r>
+       <r>  -18.2827    1.0000 </r>
+       <r>  -18.2331    1.0000 </r>
+       <r>  -18.2317    1.0000 </r>
+       <r>   -8.3906    1.0000 </r>
+       <r>   -8.1198    1.0000 </r>
+       <r>   -6.3270    1.0000 </r>
+       <r>   -6.1198    1.0000 </r>
+       <r>   -5.2989    1.0000 </r>
+       <r>   -5.2449    1.0000 </r>
+       <r>   -5.2153    1.0000 </r>
+       <r>   -5.0947    1.0000 </r>
+       <r>   -3.1819    1.0000 </r>
+       <r>   -3.0009    1.0000 </r>
+       <r>   -2.5829    1.0000 </r>
+       <r>   -2.5439    1.0000 </r>
+       <r>   -2.1928    1.0000 </r>
+       <r>   -2.1170    1.0000 </r>
+       <r>   -1.8014    1.0000 </r>
+       <r>   -1.6388    1.0000 </r>
+       <r>   -1.4881    1.0000 </r>
+       <r>   -1.4195    1.0000 </r>
+       <r>   -1.0676    1.0000 </r>
+       <r>   -0.9205    1.0000 </r>
+       <r>   -0.8388    1.0000 </r>
+       <r>   -0.6820    1.0000 </r>
+       <r>   -0.2088    1.0000 </r>
+       <r>   -0.0935    1.0000 </r>
+       <r>    8.5366    0.0000 </r>
+       <r>    9.2141    0.0000 </r>
+       <r>   10.0404    0.0000 </r>
+       <r>   10.4296    0.0000 </r>
+       <r>   10.5129    0.0000 </r>
+       <r>   10.7458    0.0000 </r>
+       <r>   11.0135    0.0000 </r>
+       <r>   11.2034    0.0000 </r>
+       <r>   11.4271    0.0000 </r>
+       <r>   11.7021    0.0000 </r>
+      </set>
+      <set comment="kpoint 42">
+       <r>  -19.7051    1.0000 </r>
+       <r>  -19.5979    1.0000 </r>
+       <r>  -19.1656    1.0000 </r>
+       <r>  -19.0440    1.0000 </r>
+       <r>  -18.3084    1.0000 </r>
+       <r>  -18.3013    1.0000 </r>
+       <r>  -18.2944    1.0000 </r>
+       <r>  -18.2905    1.0000 </r>
+       <r>   -7.9012    1.0000 </r>
+       <r>   -7.6972    1.0000 </r>
+       <r>   -6.8413    1.0000 </r>
+       <r>   -6.6713    1.0000 </r>
+       <r>   -5.0512    1.0000 </r>
+       <r>   -5.0110    1.0000 </r>
+       <r>   -4.9668    1.0000 </r>
+       <r>   -4.9162    1.0000 </r>
+       <r>   -3.1677    1.0000 </r>
+       <r>   -3.0416    1.0000 </r>
+       <r>   -2.7284    1.0000 </r>
+       <r>   -2.5994    1.0000 </r>
+       <r>   -2.4816    1.0000 </r>
+       <r>   -2.2899    1.0000 </r>
+       <r>   -1.9056    1.0000 </r>
+       <r>   -1.7681    1.0000 </r>
+       <r>   -1.3842    1.0000 </r>
+       <r>   -1.2885    1.0000 </r>
+       <r>   -1.1894    1.0000 </r>
+       <r>   -1.0957    1.0000 </r>
+       <r>   -0.7099    1.0000 </r>
+       <r>   -0.5828    1.0000 </r>
+       <r>   -0.2704    1.0000 </r>
+       <r>   -0.2262    1.0000 </r>
+       <r>    9.2954    0.0000 </r>
+       <r>    9.6387    0.0000 </r>
+       <r>   10.1186    0.0000 </r>
+       <r>   10.3046    0.0000 </r>
+       <r>   10.7158    0.0000 </r>
+       <r>   10.8343    0.0000 </r>
+       <r>   10.9177    0.0000 </r>
+       <r>   11.1864    0.0000 </r>
+       <r>   11.2202    0.0000 </r>
+       <r>   11.5729    0.0000 </r>
+      </set>
+      <set comment="kpoint 43">
+       <r>  -19.7051    1.0000 </r>
+       <r>  -19.5980    1.0000 </r>
+       <r>  -19.1655    1.0000 </r>
+       <r>  -19.0441    1.0000 </r>
+       <r>  -18.3085    1.0000 </r>
+       <r>  -18.3011    1.0000 </r>
+       <r>  -18.2945    1.0000 </r>
+       <r>  -18.2907    1.0000 </r>
+       <r>   -7.9012    1.0000 </r>
+       <r>   -7.6972    1.0000 </r>
+       <r>   -6.8412    1.0000 </r>
+       <r>   -6.6714    1.0000 </r>
+       <r>   -5.0511    1.0000 </r>
+       <r>   -5.0111    1.0000 </r>
+       <r>   -4.9667    1.0000 </r>
+       <r>   -4.9162    1.0000 </r>
+       <r>   -3.1677    1.0000 </r>
+       <r>   -3.0416    1.0000 </r>
+       <r>   -2.7284    1.0000 </r>
+       <r>   -2.5995    1.0000 </r>
+       <r>   -2.4816    1.0000 </r>
+       <r>   -2.2898    1.0000 </r>
+       <r>   -1.9056    1.0000 </r>
+       <r>   -1.7681    1.0000 </r>
+       <r>   -1.3844    1.0000 </r>
+       <r>   -1.2885    1.0000 </r>
+       <r>   -1.1893    1.0000 </r>
+       <r>   -1.0956    1.0000 </r>
+       <r>   -0.7098    1.0000 </r>
+       <r>   -0.5828    1.0000 </r>
+       <r>   -0.2704    1.0000 </r>
+       <r>   -0.2263    1.0000 </r>
+       <r>    9.2954    0.0000 </r>
+       <r>    9.6386    0.0000 </r>
+       <r>   10.1185    0.0000 </r>
+       <r>   10.3048    0.0000 </r>
+       <r>   10.7157    0.0000 </r>
+       <r>   10.8343    0.0000 </r>
+       <r>   10.9178    0.0000 </r>
+       <r>   11.1860    0.0000 </r>
+       <r>   11.2201    0.0000 </r>
+       <r>   11.5732    0.0000 </r>
+      </set>
+      <set comment="kpoint 44">
+       <r>  -19.9481    1.0000 </r>
+       <r>  -19.8153    1.0000 </r>
+       <r>  -18.9688    1.0000 </r>
+       <r>  -18.8062    1.0000 </r>
+       <r>  -18.2894    1.0000 </r>
+       <r>  -18.2826    1.0000 </r>
+       <r>  -18.2331    1.0000 </r>
+       <r>  -18.2317    1.0000 </r>
+       <r>   -8.3906    1.0000 </r>
+       <r>   -8.1198    1.0000 </r>
+       <r>   -6.3270    1.0000 </r>
+       <r>   -6.1198    1.0000 </r>
+       <r>   -5.2988    1.0000 </r>
+       <r>   -5.2448    1.0000 </r>
+       <r>   -5.2154    1.0000 </r>
+       <r>   -5.0947    1.0000 </r>
+       <r>   -3.1819    1.0000 </r>
+       <r>   -3.0009    1.0000 </r>
+       <r>   -2.5828    1.0000 </r>
+       <r>   -2.5440    1.0000 </r>
+       <r>   -2.1928    1.0000 </r>
+       <r>   -2.1169    1.0000 </r>
+       <r>   -1.8013    1.0000 </r>
+       <r>   -1.6389    1.0000 </r>
+       <r>   -1.4882    1.0000 </r>
+       <r>   -1.4195    1.0000 </r>
+       <r>   -1.0675    1.0000 </r>
+       <r>   -0.9206    1.0000 </r>
+       <r>   -0.8388    1.0000 </r>
+       <r>   -0.6819    1.0000 </r>
+       <r>   -0.2088    1.0000 </r>
+       <r>   -0.0935    1.0000 </r>
+       <r>    8.5366    0.0000 </r>
+       <r>    9.2141    0.0000 </r>
+       <r>   10.0404    0.0000 </r>
+       <r>   10.4297    0.0000 </r>
+       <r>   10.5128    0.0000 </r>
+       <r>   10.7456    0.0000 </r>
+       <r>   11.0135    0.0000 </r>
+       <r>   11.2035    0.0000 </r>
+       <r>   11.4272    0.0000 </r>
+       <r>   11.7021    0.0000 </r>
+      </set>
+      <set comment="kpoint 45">
+       <r>  -20.1526    1.0000 </r>
+       <r>  -19.9178    1.0000 </r>
+       <r>  -18.8750    1.0000 </r>
+       <r>  -18.5694    1.0000 </r>
+       <r>  -18.2466    1.0000 </r>
+       <r>  -18.2348    1.0000 </r>
+       <r>  -18.2248    1.0000 </r>
+       <r>  -18.2234    1.0000 </r>
+       <r>   -8.7697    1.0000 </r>
+       <r>   -8.2322    1.0000 </r>
+       <r>   -6.3133    1.0000 </r>
+       <r>   -5.9514    1.0000 </r>
+       <r>   -5.4730    1.0000 </r>
+       <r>   -5.3411    1.0000 </r>
+       <r>   -5.2676    1.0000 </r>
+       <r>   -5.0904    1.0000 </r>
+       <r>   -2.9802    1.0000 </r>
+       <r>   -2.8495    1.0000 </r>
+       <r>   -2.6933    1.0000 </r>
+       <r>   -2.4756    1.0000 </r>
+       <r>   -2.0659    1.0000 </r>
+       <r>   -1.9374    1.0000 </r>
+       <r>   -1.7268    1.0000 </r>
+       <r>   -1.6538    1.0000 </r>
+       <r>   -1.5516    1.0000 </r>
+       <r>   -1.4800    1.0000 </r>
+       <r>   -1.1214    1.0000 </r>
+       <r>   -0.7683    1.0000 </r>
+       <r>   -0.6762    1.0000 </r>
+       <r>   -0.5233    1.0000 </r>
+       <r>   -0.3471    1.0000 </r>
+       <r>   -0.0975    1.0000 </r>
+       <r>    7.5981    0.0000 </r>
+       <r>    8.6373    0.0000 </r>
+       <r>   10.1617    0.0000 </r>
+       <r>   10.5583    0.0000 </r>
+       <r>   10.8529    0.0000 </r>
+       <r>   10.9835    0.0000 </r>
+       <r>   11.1329    0.0000 </r>
+       <r>   11.5592    0.0000 </r>
+       <r>   11.8088    0.0000 </r>
+       <r>   12.2249    0.0000 </r>
+      </set>
+      <set comment="kpoint 46">
+       <r>  -19.9481    1.0000 </r>
+       <r>  -19.8152    1.0000 </r>
+       <r>  -18.9690    1.0000 </r>
+       <r>  -18.8060    1.0000 </r>
+       <r>  -18.2893    1.0000 </r>
+       <r>  -18.2828    1.0000 </r>
+       <r>  -18.2331    1.0000 </r>
+       <r>  -18.2317    1.0000 </r>
+       <r>   -8.3907    1.0000 </r>
+       <r>   -8.1198    1.0000 </r>
+       <r>   -6.3271    1.0000 </r>
+       <r>   -6.1197    1.0000 </r>
+       <r>   -5.2989    1.0000 </r>
+       <r>   -5.2446    1.0000 </r>
+       <r>   -5.2157    1.0000 </r>
+       <r>   -5.0946    1.0000 </r>
+       <r>   -3.1818    1.0000 </r>
+       <r>   -3.0010    1.0000 </r>
+       <r>   -2.5827    1.0000 </r>
+       <r>   -2.5440    1.0000 </r>
+       <r>   -2.1929    1.0000 </r>
+       <r>   -2.1170    1.0000 </r>
+       <r>   -1.8013    1.0000 </r>
+       <r>   -1.6390    1.0000 </r>
+       <r>   -1.4880    1.0000 </r>
+       <r>   -1.4197    1.0000 </r>
+       <r>   -1.0675    1.0000 </r>
+       <r>   -0.9204    1.0000 </r>
+       <r>   -0.8388    1.0000 </r>
+       <r>   -0.6820    1.0000 </r>
+       <r>   -0.2086    1.0000 </r>
+       <r>   -0.0936    1.0000 </r>
+       <r>    8.5366    0.0000 </r>
+       <r>    9.2141    0.0000 </r>
+       <r>   10.0404    0.0000 </r>
+       <r>   10.4294    0.0000 </r>
+       <r>   10.5131    0.0000 </r>
+       <r>   10.7457    0.0000 </r>
+       <r>   11.0137    0.0000 </r>
+       <r>   11.2034    0.0000 </r>
+       <r>   11.4271    0.0000 </r>
+       <r>   11.7021    0.0000 </r>
+      </set>
+      <set comment="kpoint 47">
+       <r>  -19.9481    1.0000 </r>
+       <r>  -19.8153    1.0000 </r>
+       <r>  -18.9688    1.0000 </r>
+       <r>  -18.8062    1.0000 </r>
+       <r>  -18.2895    1.0000 </r>
+       <r>  -18.2826    1.0000 </r>
+       <r>  -18.2332    1.0000 </r>
+       <r>  -18.2316    1.0000 </r>
+       <r>   -8.3906    1.0000 </r>
+       <r>   -8.1198    1.0000 </r>
+       <r>   -6.3269    1.0000 </r>
+       <r>   -6.1198    1.0000 </r>
+       <r>   -5.2988    1.0000 </r>
+       <r>   -5.2448    1.0000 </r>
+       <r>   -5.2153    1.0000 </r>
+       <r>   -5.0948    1.0000 </r>
+       <r>   -3.1819    1.0000 </r>
+       <r>   -3.0009    1.0000 </r>
+       <r>   -2.5828    1.0000 </r>
+       <r>   -2.5439    1.0000 </r>
+       <r>   -2.1928    1.0000 </r>
+       <r>   -2.1169    1.0000 </r>
+       <r>   -1.8014    1.0000 </r>
+       <r>   -1.6389    1.0000 </r>
+       <r>   -1.4882    1.0000 </r>
+       <r>   -1.4195    1.0000 </r>
+       <r>   -1.0675    1.0000 </r>
+       <r>   -0.9206    1.0000 </r>
+       <r>   -0.8388    1.0000 </r>
+       <r>   -0.6819    1.0000 </r>
+       <r>   -0.2089    1.0000 </r>
+       <r>   -0.0934    1.0000 </r>
+       <r>    8.5366    0.0000 </r>
+       <r>    9.2141    0.0000 </r>
+       <r>   10.0404    0.0000 </r>
+       <r>   10.4297    0.0000 </r>
+       <r>   10.5128    0.0000 </r>
+       <r>   10.7456    0.0000 </r>
+       <r>   11.0134    0.0000 </r>
+       <r>   11.2035    0.0000 </r>
+       <r>   11.4273    0.0000 </r>
+       <r>   11.7021    0.0000 </r>
+      </set>
+      <set comment="kpoint 48">
+       <r>  -20.1526    1.0000 </r>
+       <r>  -19.9178    1.0000 </r>
+       <r>  -18.8749    1.0000 </r>
+       <r>  -18.5696    1.0000 </r>
+       <r>  -18.2466    1.0000 </r>
+       <r>  -18.2348    1.0000 </r>
+       <r>  -18.2246    1.0000 </r>
+       <r>  -18.2236    1.0000 </r>
+       <r>   -8.7697    1.0000 </r>
+       <r>   -8.2322    1.0000 </r>
+       <r>   -6.3132    1.0000 </r>
+       <r>   -5.9515    1.0000 </r>
+       <r>   -5.4729    1.0000 </r>
+       <r>   -5.3411    1.0000 </r>
+       <r>   -5.2675    1.0000 </r>
+       <r>   -5.0904    1.0000 </r>
+       <r>   -2.9803    1.0000 </r>
+       <r>   -2.8495    1.0000 </r>
+       <r>   -2.6931    1.0000 </r>
+       <r>   -2.4758    1.0000 </r>
+       <r>   -2.0659    1.0000 </r>
+       <r>   -1.9374    1.0000 </r>
+       <r>   -1.7266    1.0000 </r>
+       <r>   -1.6541    1.0000 </r>
+       <r>   -1.5515    1.0000 </r>
+       <r>   -1.4800    1.0000 </r>
+       <r>   -1.1214    1.0000 </r>
+       <r>   -0.7682    1.0000 </r>
+       <r>   -0.6763    1.0000 </r>
+       <r>   -0.5231    1.0000 </r>
+       <r>   -0.3474    1.0000 </r>
+       <r>   -0.0974    1.0000 </r>
+       <r>    7.5981    0.0000 </r>
+       <r>    8.6373    0.0000 </r>
+       <r>   10.1619    0.0000 </r>
+       <r>   10.5580    0.0000 </r>
+       <r>   10.8527    0.0000 </r>
+       <r>   10.9835    0.0000 </r>
+       <r>   11.1329    0.0000 </r>
+       <r>   11.5596    0.0000 </r>
+       <r>   11.8087    0.0000 </r>
+       <r>   12.2078    0.0000 </r>
+      </set>
+      <set comment="kpoint 49">
+       <r>  -20.2771    1.0000 </r>
+       <r>  -19.5997    1.0000 </r>
+       <r>  -19.2364    1.0000 </r>
+       <r>  -18.3673    1.0000 </r>
+       <r>  -18.2728    1.0000 </r>
+       <r>  -18.2323    1.0000 </r>
+       <r>  -18.2282    1.0000 </r>
+       <r>  -18.2263    1.0000 </r>
+       <r>   -9.0712    1.0000 </r>
+       <r>   -7.5619    1.0000 </r>
+       <r>   -6.8794    1.0000 </r>
+       <r>   -5.7632    1.0000 </r>
+       <r>   -5.6111    1.0000 </r>
+       <r>   -5.4680    1.0000 </r>
+       <r>   -5.1103    1.0000 </r>
+       <r>   -4.9260    1.0000 </r>
+       <r>   -3.1254    1.0000 </r>
+       <r>   -2.9633    1.0000 </r>
+       <r>   -2.7897    1.0000 </r>
+       <r>   -2.2536    1.0000 </r>
+       <r>   -2.1037    1.0000 </r>
+       <r>   -1.8134    1.0000 </r>
+       <r>   -1.7876    1.0000 </r>
+       <r>   -1.6216    1.0000 </r>
+       <r>   -1.5462    1.0000 </r>
+       <r>   -1.3756    1.0000 </r>
+       <r>   -1.2318    1.0000 </r>
+       <r>   -0.8881    1.0000 </r>
+       <r>   -0.6773    1.0000 </r>
+       <r>   -0.4271    1.0000 </r>
+       <r>   -0.3185    1.0000 </r>
+       <r>    0.0247    1.0000 </r>
+       <r>    6.9360    0.0000 </r>
+       <r>    9.5366    0.0000 </r>
+       <r>   10.0820    0.0000 </r>
+       <r>   10.1626    0.0000 </r>
+       <r>   10.5737    0.0000 </r>
+       <r>   10.8992    0.0000 </r>
+       <r>   11.2949    0.0000 </r>
+       <r>   11.6065    0.0000 </r>
+       <r>   11.9732    0.0000 </r>
+       <r>   12.2585    0.0000 </r>
+      </set>
+      <set comment="kpoint 50">
+       <r>  -20.0267    1.0000 </r>
+       <r>  -19.6900    1.0000 </r>
+       <r>  -19.1060    1.0000 </r>
+       <r>  -18.6907    1.0000 </r>
+       <r>  -18.3066    1.0000 </r>
+       <r>  -18.2919    1.0000 </r>
+       <r>  -18.2325    1.0000 </r>
+       <r>  -18.2299    1.0000 </r>
+       <r>   -8.5468    1.0000 </r>
+       <r>   -7.8519    1.0000 </r>
+       <r>   -6.5988    1.0000 </r>
+       <r>   -6.0675    1.0000 </r>
+       <r>   -5.3835    1.0000 </r>
+       <r>   -5.2207    1.0000 </r>
+       <r>   -5.1751    1.0000 </r>
+       <r>   -4.9766    1.0000 </r>
+       <r>   -3.2016    1.0000 </r>
+       <r>   -2.8589    1.0000 </r>
+       <r>   -2.7401    1.0000 </r>
+       <r>   -2.5364    1.0000 </r>
+       <r>   -2.1526    1.0000 </r>
+       <r>   -2.0008    1.0000 </r>
+       <r>   -1.9478    1.0000 </r>
+       <r>   -1.6763    1.0000 </r>
+       <r>   -1.5490    1.0000 </r>
+       <r>   -1.3793    1.0000 </r>
+       <r>   -1.0210    1.0000 </r>
+       <r>   -0.8610    1.0000 </r>
+       <r>   -0.6378    1.0000 </r>
+       <r>   -0.5536    1.0000 </r>
+       <r>   -0.4443    1.0000 </r>
+       <r>   -0.1796    1.0000 </r>
+       <r>    8.0736    0.0000 </r>
+       <r>    9.5571    0.0000 </r>
+       <r>    9.8199    0.0000 </r>
+       <r>   10.2054    0.0000 </r>
+       <r>   10.5357    0.0000 </r>
+       <r>   10.8774    0.0000 </r>
+       <r>   11.1708    0.0000 </r>
+       <r>   11.3659    0.0000 </r>
+       <r>   11.7088    0.0000 </r>
+       <r>   11.9096    0.0000 </r>
+      </set>
+      <set comment="kpoint 51">
+       <r>  -20.0267    1.0000 </r>
+       <r>  -19.6900    1.0000 </r>
+       <r>  -19.1059    1.0000 </r>
+       <r>  -18.6908    1.0000 </r>
+       <r>  -18.3066    1.0000 </r>
+       <r>  -18.2918    1.0000 </r>
+       <r>  -18.2326    1.0000 </r>
+       <r>  -18.2298    1.0000 </r>
+       <r>   -8.5467    1.0000 </r>
+       <r>   -7.8519    1.0000 </r>
+       <r>   -6.5987    1.0000 </r>
+       <r>   -6.0676    1.0000 </r>
+       <r>   -5.3835    1.0000 </r>
+       <r>   -5.2209    1.0000 </r>
+       <r>   -5.1749    1.0000 </r>
+       <r>   -4.9766    1.0000 </r>
+       <r>   -3.2017    1.0000 </r>
+       <r>   -2.8588    1.0000 </r>
+       <r>   -2.7402    1.0000 </r>
+       <r>   -2.5364    1.0000 </r>
+       <r>   -2.1526    1.0000 </r>
+       <r>   -2.0009    1.0000 </r>
+       <r>   -1.9478    1.0000 </r>
+       <r>   -1.6763    1.0000 </r>
+       <r>   -1.5491    1.0000 </r>
+       <r>   -1.3792    1.0000 </r>
+       <r>   -1.0211    1.0000 </r>
+       <r>   -0.8610    1.0000 </r>
+       <r>   -0.6375    1.0000 </r>
+       <r>   -0.5535    1.0000 </r>
+       <r>   -0.4447    1.0000 </r>
+       <r>   -0.1794    1.0000 </r>
+       <r>    8.0736    0.0000 </r>
+       <r>    9.5571    0.0000 </r>
+       <r>    9.8200    0.0000 </r>
+       <r>   10.2053    0.0000 </r>
+       <r>   10.5358    0.0000 </r>
+       <r>   10.8772    0.0000 </r>
+       <r>   11.1707    0.0000 </r>
+       <r>   11.3661    0.0000 </r>
+       <r>   11.7088    0.0000 </r>
+       <r>   11.9103    0.0000 </r>
+      </set>
+      <set comment="kpoint 52">
+       <r>  -20.2771    1.0000 </r>
+       <r>  -19.5997    1.0000 </r>
+       <r>  -19.2363    1.0000 </r>
+       <r>  -18.3675    1.0000 </r>
+       <r>  -18.2727    1.0000 </r>
+       <r>  -18.2319    1.0000 </r>
+       <r>  -18.2285    1.0000 </r>
+       <r>  -18.2263    1.0000 </r>
+       <r>   -9.0712    1.0000 </r>
+       <r>   -7.5620    1.0000 </r>
+       <r>   -6.8793    1.0000 </r>
+       <r>   -5.7633    1.0000 </r>
+       <r>   -5.6110    1.0000 </r>
+       <r>   -5.4680    1.0000 </r>
+       <r>   -5.1103    1.0000 </r>
+       <r>   -4.9260    1.0000 </r>
+       <r>   -3.1254    1.0000 </r>
+       <r>   -2.9633    1.0000 </r>
+       <r>   -2.7897    1.0000 </r>
+       <r>   -2.2537    1.0000 </r>
+       <r>   -2.1038    1.0000 </r>
+       <r>   -1.8133    1.0000 </r>
+       <r>   -1.7875    1.0000 </r>
+       <r>   -1.6217    1.0000 </r>
+       <r>   -1.5462    1.0000 </r>
+       <r>   -1.3756    1.0000 </r>
+       <r>   -1.2317    1.0000 </r>
+       <r>   -0.8882    1.0000 </r>
+       <r>   -0.6772    1.0000 </r>
+       <r>   -0.4271    1.0000 </r>
+       <r>   -0.3185    1.0000 </r>
+       <r>    0.0247    1.0000 </r>
+       <r>    6.9360    0.0000 </r>
+       <r>    9.5367    0.0000 </r>
+       <r>   10.0820    0.0000 </r>
+       <r>   10.1625    0.0000 </r>
+       <r>   10.5736    0.0000 </r>
+       <r>   10.8991    0.0000 </r>
+       <r>   11.2949    0.0000 </r>
+       <r>   11.6066    0.0000 </r>
+       <r>   11.9733    0.0000 </r>
+       <r>   12.2585    0.0000 </r>
+      </set>
+      <set comment="kpoint 53">
+       <r>  -20.0267    1.0000 </r>
+       <r>  -19.6900    1.0000 </r>
+       <r>  -19.1059    1.0000 </r>
+       <r>  -18.6907    1.0000 </r>
+       <r>  -18.3066    1.0000 </r>
+       <r>  -18.2919    1.0000 </r>
+       <r>  -18.2325    1.0000 </r>
+       <r>  -18.2299    1.0000 </r>
+       <r>   -8.5468    1.0000 </r>
+       <r>   -7.8519    1.0000 </r>
+       <r>   -6.5988    1.0000 </r>
+       <r>   -6.0675    1.0000 </r>
+       <r>   -5.3835    1.0000 </r>
+       <r>   -5.2208    1.0000 </r>
+       <r>   -5.1751    1.0000 </r>
+       <r>   -4.9766    1.0000 </r>
+       <r>   -3.2016    1.0000 </r>
+       <r>   -2.8589    1.0000 </r>
+       <r>   -2.7401    1.0000 </r>
+       <r>   -2.5364    1.0000 </r>
+       <r>   -2.1526    1.0000 </r>
+       <r>   -2.0008    1.0000 </r>
+       <r>   -1.9478    1.0000 </r>
+       <r>   -1.6762    1.0000 </r>
+       <r>   -1.5490    1.0000 </r>
+       <r>   -1.3792    1.0000 </r>
+       <r>   -1.0210    1.0000 </r>
+       <r>   -0.8610    1.0000 </r>
+       <r>   -0.6378    1.0000 </r>
+       <r>   -0.5536    1.0000 </r>
+       <r>   -0.4444    1.0000 </r>
+       <r>   -0.1796    1.0000 </r>
+       <r>    8.0736    0.0000 </r>
+       <r>    9.5571    0.0000 </r>
+       <r>    9.8199    0.0000 </r>
+       <r>   10.2054    0.0000 </r>
+       <r>   10.5357    0.0000 </r>
+       <r>   10.8774    0.0000 </r>
+       <r>   11.1708    0.0000 </r>
+       <r>   11.3659    0.0000 </r>
+       <r>   11.7088    0.0000 </r>
+       <r>   11.9097    0.0000 </r>
+      </set>
+      <set comment="kpoint 54">
+       <r>  -19.7648    1.0000 </r>
+       <r>  -19.4619    1.0000 </r>
+       <r>  -19.3104    1.0000 </r>
+       <r>  -18.9723    1.0000 </r>
+       <r>  -18.3187    1.0000 </r>
+       <r>  -18.3077    1.0000 </r>
+       <r>  -18.2855    1.0000 </r>
+       <r>  -18.2837    1.0000 </r>
+       <r>   -8.0196    1.0000 </r>
+       <r>   -7.4422    1.0000 </r>
+       <r>   -7.1145    1.0000 </r>
+       <r>   -6.6219    1.0000 </r>
+       <r>   -5.0867    1.0000 </r>
+       <r>   -4.9993    1.0000 </r>
+       <r>   -4.9046    1.0000 </r>
+       <r>   -4.8239    1.0000 </r>
+       <r>   -3.1452    1.0000 </r>
+       <r>   -2.9617    1.0000 </r>
+       <r>   -2.8556    1.0000 </r>
+       <r>   -2.7168    1.0000 </r>
+       <r>   -2.3111    1.0000 </r>
+       <r>   -2.2288    1.0000 </r>
+       <r>   -1.9955    1.0000 </r>
+       <r>   -1.8531    1.0000 </r>
+       <r>   -1.5623    1.0000 </r>
+       <r>   -1.2536    1.0000 </r>
+       <r>   -1.1439    1.0000 </r>
+       <r>   -0.8697    1.0000 </r>
+       <r>   -0.6537    1.0000 </r>
+       <r>   -0.4801    1.0000 </r>
+       <r>   -0.4291    1.0000 </r>
+       <r>   -0.2878    1.0000 </r>
+       <r>    8.9402    0.0000 </r>
+       <r>    9.6608    0.0000 </r>
+       <r>    9.8053    0.0000 </r>
+       <r>    9.9821    0.0000 </r>
+       <r>   10.6356    0.0000 </r>
+       <r>   10.8655    0.0000 </r>
+       <r>   10.9376    0.0000 </r>
+       <r>   11.1189    0.0000 </r>
+       <r>   12.0574    0.0000 </r>
+       <r>   12.2129    0.0000 </r>
+      </set>
+      <set comment="kpoint 55">
+       <r>  -19.7648    1.0000 </r>
+       <r>  -19.4620    1.0000 </r>
+       <r>  -19.3103    1.0000 </r>
+       <r>  -18.9723    1.0000 </r>
+       <r>  -18.3187    1.0000 </r>
+       <r>  -18.3076    1.0000 </r>
+       <r>  -18.2856    1.0000 </r>
+       <r>  -18.2838    1.0000 </r>
+       <r>   -8.0195    1.0000 </r>
+       <r>   -7.4423    1.0000 </r>
+       <r>   -7.1144    1.0000 </r>
+       <r>   -6.6220    1.0000 </r>
+       <r>   -5.0867    1.0000 </r>
+       <r>   -4.9994    1.0000 </r>
+       <r>   -4.9046    1.0000 </r>
+       <r>   -4.8239    1.0000 </r>
+       <r>   -3.1452    1.0000 </r>
+       <r>   -2.9617    1.0000 </r>
+       <r>   -2.8556    1.0000 </r>
+       <r>   -2.7168    1.0000 </r>
+       <r>   -2.3111    1.0000 </r>
+       <r>   -2.2287    1.0000 </r>
+       <r>   -1.9955    1.0000 </r>
+       <r>   -1.8532    1.0000 </r>
+       <r>   -1.5624    1.0000 </r>
+       <r>   -1.2535    1.0000 </r>
+       <r>   -1.1440    1.0000 </r>
+       <r>   -0.8696    1.0000 </r>
+       <r>   -0.6536    1.0000 </r>
+       <r>   -0.4801    1.0000 </r>
+       <r>   -0.4291    1.0000 </r>
+       <r>   -0.2878    1.0000 </r>
+       <r>    8.9402    0.0000 </r>
+       <r>    9.6608    0.0000 </r>
+       <r>    9.8053    0.0000 </r>
+       <r>    9.9821    0.0000 </r>
+       <r>   10.6356    0.0000 </r>
+       <r>   10.8655    0.0000 </r>
+       <r>   10.9376    0.0000 </r>
+       <r>   11.1188    0.0000 </r>
+       <r>   12.0574    0.0000 </r>
+       <r>   12.2120    0.0000 </r>
+      </set>
+      <set comment="kpoint 56">
+       <r>  -20.0267    1.0000 </r>
+       <r>  -19.6900    1.0000 </r>
+       <r>  -19.1059    1.0000 </r>
+       <r>  -18.6907    1.0000 </r>
+       <r>  -18.3066    1.0000 </r>
+       <r>  -18.2919    1.0000 </r>
+       <r>  -18.2325    1.0000 </r>
+       <r>  -18.2299    1.0000 </r>
+       <r>   -8.5468    1.0000 </r>
+       <r>   -7.8519    1.0000 </r>
+       <r>   -6.5988    1.0000 </r>
+       <r>   -6.0675    1.0000 </r>
+       <r>   -5.3835    1.0000 </r>
+       <r>   -5.2207    1.0000 </r>
+       <r>   -5.1752    1.0000 </r>
+       <r>   -4.9766    1.0000 </r>
+       <r>   -3.2016    1.0000 </r>
+       <r>   -2.8589    1.0000 </r>
+       <r>   -2.7401    1.0000 </r>
+       <r>   -2.5364    1.0000 </r>
+       <r>   -2.1526    1.0000 </r>
+       <r>   -2.0009    1.0000 </r>
+       <r>   -1.9477    1.0000 </r>
+       <r>   -1.6763    1.0000 </r>
+       <r>   -1.5490    1.0000 </r>
+       <r>   -1.3792    1.0000 </r>
+       <r>   -1.0210    1.0000 </r>
+       <r>   -0.8610    1.0000 </r>
+       <r>   -0.6378    1.0000 </r>
+       <r>   -0.5535    1.0000 </r>
+       <r>   -0.4444    1.0000 </r>
+       <r>   -0.1796    1.0000 </r>
+       <r>    8.0736    0.0000 </r>
+       <r>    9.5572    0.0000 </r>
+       <r>    9.8199    0.0000 </r>
+       <r>   10.2054    0.0000 </r>
+       <r>   10.5356    0.0000 </r>
+       <r>   10.8773    0.0000 </r>
+       <r>   11.1708    0.0000 </r>
+       <r>   11.3659    0.0000 </r>
+       <r>   11.7088    0.0000 </r>
+       <r>   11.9093    0.0000 </r>
+      </set>
+      <set comment="kpoint 57">
+       <r>  -20.0267    1.0000 </r>
+       <r>  -19.6900    1.0000 </r>
+       <r>  -19.1059    1.0000 </r>
+       <r>  -18.6907    1.0000 </r>
+       <r>  -18.3066    1.0000 </r>
+       <r>  -18.2919    1.0000 </r>
+       <r>  -18.2326    1.0000 </r>
+       <r>  -18.2299    1.0000 </r>
+       <r>   -8.5467    1.0000 </r>
+       <r>   -7.8519    1.0000 </r>
+       <r>   -6.5987    1.0000 </r>
+       <r>   -6.0676    1.0000 </r>
+       <r>   -5.3835    1.0000 </r>
+       <r>   -5.2209    1.0000 </r>
+       <r>   -5.1750    1.0000 </r>
+       <r>   -4.9766    1.0000 </r>
+       <r>   -3.2017    1.0000 </r>
+       <r>   -2.8588    1.0000 </r>
+       <r>   -2.7401    1.0000 </r>
+       <r>   -2.5364    1.0000 </r>
+       <r>   -2.1526    1.0000 </r>
+       <r>   -2.0008    1.0000 </r>
+       <r>   -1.9478    1.0000 </r>
+       <r>   -1.6762    1.0000 </r>
+       <r>   -1.5490    1.0000 </r>
+       <r>   -1.3792    1.0000 </r>
+       <r>   -1.0211    1.0000 </r>
+       <r>   -0.8610    1.0000 </r>
+       <r>   -0.6376    1.0000 </r>
+       <r>   -0.5535    1.0000 </r>
+       <r>   -0.4446    1.0000 </r>
+       <r>   -0.1795    1.0000 </r>
+       <r>    8.0736    0.0000 </r>
+       <r>    9.5571    0.0000 </r>
+       <r>    9.8199    0.0000 </r>
+       <r>   10.2053    0.0000 </r>
+       <r>   10.5358    0.0000 </r>
+       <r>   10.8772    0.0000 </r>
+       <r>   11.1707    0.0000 </r>
+       <r>   11.3661    0.0000 </r>
+       <r>   11.7088    0.0000 </r>
+       <r>   11.9105    0.0000 </r>
+      </set>
+      <set comment="kpoint 58">
+       <r>  -19.7648    1.0000 </r>
+       <r>  -19.4620    1.0000 </r>
+       <r>  -19.3103    1.0000 </r>
+       <r>  -18.9723    1.0000 </r>
+       <r>  -18.3187    1.0000 </r>
+       <r>  -18.3077    1.0000 </r>
+       <r>  -18.2856    1.0000 </r>
+       <r>  -18.2837    1.0000 </r>
+       <r>   -8.0195    1.0000 </r>
+       <r>   -7.4423    1.0000 </r>
+       <r>   -7.1145    1.0000 </r>
+       <r>   -6.6220    1.0000 </r>
+       <r>   -5.0867    1.0000 </r>
+       <r>   -4.9994    1.0000 </r>
+       <r>   -4.9046    1.0000 </r>
+       <r>   -4.8239    1.0000 </r>
+       <r>   -3.1452    1.0000 </r>
+       <r>   -2.9617    1.0000 </r>
+       <r>   -2.8556    1.0000 </r>
+       <r>   -2.7168    1.0000 </r>
+       <r>   -2.3111    1.0000 </r>
+       <r>   -2.2288    1.0000 </r>
+       <r>   -1.9955    1.0000 </r>
+       <r>   -1.8531    1.0000 </r>
+       <r>   -1.5623    1.0000 </r>
+       <r>   -1.2536    1.0000 </r>
+       <r>   -1.1439    1.0000 </r>
+       <r>   -0.8696    1.0000 </r>
+       <r>   -0.6537    1.0000 </r>
+       <r>   -0.4801    1.0000 </r>
+       <r>   -0.4291    1.0000 </r>
+       <r>   -0.2878    1.0000 </r>
+       <r>    8.9402    0.0000 </r>
+       <r>    9.6608    0.0000 </r>
+       <r>    9.8053    0.0000 </r>
+       <r>    9.9821    0.0000 </r>
+       <r>   10.6356    0.0000 </r>
+       <r>   10.8655    0.0000 </r>
+       <r>   10.9376    0.0000 </r>
+       <r>   11.1189    0.0000 </r>
+       <r>   12.0574    0.0000 </r>
+       <r>   12.2121    0.0000 </r>
+      </set>
+      <set comment="kpoint 59">
+       <r>  -19.7648    1.0000 </r>
+       <r>  -19.4621    1.0000 </r>
+       <r>  -19.3102    1.0000 </r>
+       <r>  -18.9723    1.0000 </r>
+       <r>  -18.3187    1.0000 </r>
+       <r>  -18.3076    1.0000 </r>
+       <r>  -18.2856    1.0000 </r>
+       <r>  -18.2838    1.0000 </r>
+       <r>   -8.0195    1.0000 </r>
+       <r>   -7.4424    1.0000 </r>
+       <r>   -7.1144    1.0000 </r>
+       <r>   -6.6220    1.0000 </r>
+       <r>   -5.0867    1.0000 </r>
+       <r>   -4.9994    1.0000 </r>
+       <r>   -4.9046    1.0000 </r>
+       <r>   -4.8239    1.0000 </r>
+       <r>   -3.1452    1.0000 </r>
+       <r>   -2.9617    1.0000 </r>
+       <r>   -2.8556    1.0000 </r>
+       <r>   -2.7168    1.0000 </r>
+       <r>   -2.3111    1.0000 </r>
+       <r>   -2.2287    1.0000 </r>
+       <r>   -1.9954    1.0000 </r>
+       <r>   -1.8532    1.0000 </r>
+       <r>   -1.5625    1.0000 </r>
+       <r>   -1.2535    1.0000 </r>
+       <r>   -1.1441    1.0000 </r>
+       <r>   -0.8695    1.0000 </r>
+       <r>   -0.6535    1.0000 </r>
+       <r>   -0.4801    1.0000 </r>
+       <r>   -0.4291    1.0000 </r>
+       <r>   -0.2879    1.0000 </r>
+       <r>    8.9402    0.0000 </r>
+       <r>    9.6607    0.0000 </r>
+       <r>    9.8053    0.0000 </r>
+       <r>    9.9822    0.0000 </r>
+       <r>   10.6356    0.0000 </r>
+       <r>   10.8656    0.0000 </r>
+       <r>   10.9376    0.0000 </r>
+       <r>   11.1188    0.0000 </r>
+       <r>   12.0574    0.0000 </r>
+       <r>   12.2120    0.0000 </r>
+      </set>
+      <set comment="kpoint 60">
+       <r>  -20.0267    1.0000 </r>
+       <r>  -19.6900    1.0000 </r>
+       <r>  -19.1059    1.0000 </r>
+       <r>  -18.6908    1.0000 </r>
+       <r>  -18.3066    1.0000 </r>
+       <r>  -18.2918    1.0000 </r>
+       <r>  -18.2326    1.0000 </r>
+       <r>  -18.2299    1.0000 </r>
+       <r>   -8.5467    1.0000 </r>
+       <r>   -7.8519    1.0000 </r>
+       <r>   -6.5987    1.0000 </r>
+       <r>   -6.0676    1.0000 </r>
+       <r>   -5.3834    1.0000 </r>
+       <r>   -5.2208    1.0000 </r>
+       <r>   -5.1751    1.0000 </r>
+       <r>   -4.9766    1.0000 </r>
+       <r>   -3.2017    1.0000 </r>
+       <r>   -2.8588    1.0000 </r>
+       <r>   -2.7401    1.0000 </r>
+       <r>   -2.5365    1.0000 </r>
+       <r>   -2.1525    1.0000 </r>
+       <r>   -2.0009    1.0000 </r>
+       <r>   -1.9477    1.0000 </r>
+       <r>   -1.6763    1.0000 </r>
+       <r>   -1.5491    1.0000 </r>
+       <r>   -1.3792    1.0000 </r>
+       <r>   -1.0210    1.0000 </r>
+       <r>   -0.8610    1.0000 </r>
+       <r>   -0.6376    1.0000 </r>
+       <r>   -0.5534    1.0000 </r>
+       <r>   -0.4447    1.0000 </r>
+       <r>   -0.1795    1.0000 </r>
+       <r>    8.0736    0.0000 </r>
+       <r>    9.5572    0.0000 </r>
+       <r>    9.8200    0.0000 </r>
+       <r>   10.2053    0.0000 </r>
+       <r>   10.5357    0.0000 </r>
+       <r>   10.8772    0.0000 </r>
+       <r>   11.1707    0.0000 </r>
+       <r>   11.3661    0.0000 </r>
+       <r>   11.7089    0.0000 </r>
+       <r>   11.9105    0.0000 </r>
+      </set>
+      <set comment="kpoint 61">
+       <r>  -20.2771    1.0000 </r>
+       <r>  -19.5997    1.0000 </r>
+       <r>  -19.2363    1.0000 </r>
+       <r>  -18.3674    1.0000 </r>
+       <r>  -18.2728    1.0000 </r>
+       <r>  -18.2320    1.0000 </r>
+       <r>  -18.2284    1.0000 </r>
+       <r>  -18.2263    1.0000 </r>
+       <r>   -9.0712    1.0000 </r>
+       <r>   -7.5620    1.0000 </r>
+       <r>   -6.8793    1.0000 </r>
+       <r>   -5.7633    1.0000 </r>
+       <r>   -5.6110    1.0000 </r>
+       <r>   -5.4680    1.0000 </r>
+       <r>   -5.1103    1.0000 </r>
+       <r>   -4.9260    1.0000 </r>
+       <r>   -3.1254    1.0000 </r>
+       <r>   -2.9633    1.0000 </r>
+       <r>   -2.7897    1.0000 </r>
+       <r>   -2.2537    1.0000 </r>
+       <r>   -2.1038    1.0000 </r>
+       <r>   -1.8133    1.0000 </r>
+       <r>   -1.7875    1.0000 </r>
+       <r>   -1.6217    1.0000 </r>
+       <r>   -1.5462    1.0000 </r>
+       <r>   -1.3756    1.0000 </r>
+       <r>   -1.2317    1.0000 </r>
+       <r>   -0.8881    1.0000 </r>
+       <r>   -0.6773    1.0000 </r>
+       <r>   -0.4271    1.0000 </r>
+       <r>   -0.3185    1.0000 </r>
+       <r>    0.0247    1.0000 </r>
+       <r>    6.9360    0.0000 </r>
+       <r>    9.5366    0.0000 </r>
+       <r>   10.0820    0.0000 </r>
+       <r>   10.1625    0.0000 </r>
+       <r>   10.5736    0.0000 </r>
+       <r>   10.8991    0.0000 </r>
+       <r>   11.2949    0.0000 </r>
+       <r>   11.6066    0.0000 </r>
+       <r>   11.9733    0.0000 </r>
+       <r>   12.2585    0.0000 </r>
+      </set>
+      <set comment="kpoint 62">
+       <r>  -20.0267    1.0000 </r>
+       <r>  -19.6900    1.0000 </r>
+       <r>  -19.1060    1.0000 </r>
+       <r>  -18.6907    1.0000 </r>
+       <r>  -18.3066    1.0000 </r>
+       <r>  -18.2919    1.0000 </r>
+       <r>  -18.2325    1.0000 </r>
+       <r>  -18.2299    1.0000 </r>
+       <r>   -8.5468    1.0000 </r>
+       <r>   -7.8519    1.0000 </r>
+       <r>   -6.5988    1.0000 </r>
+       <r>   -6.0675    1.0000 </r>
+       <r>   -5.3835    1.0000 </r>
+       <r>   -5.2207    1.0000 </r>
+       <r>   -5.1752    1.0000 </r>
+       <r>   -4.9766    1.0000 </r>
+       <r>   -3.2016    1.0000 </r>
+       <r>   -2.8589    1.0000 </r>
+       <r>   -2.7401    1.0000 </r>
+       <r>   -2.5364    1.0000 </r>
+       <r>   -2.1526    1.0000 </r>
+       <r>   -2.0008    1.0000 </r>
+       <r>   -1.9478    1.0000 </r>
+       <r>   -1.6763    1.0000 </r>
+       <r>   -1.5490    1.0000 </r>
+       <r>   -1.3793    1.0000 </r>
+       <r>   -1.0210    1.0000 </r>
+       <r>   -0.8609    1.0000 </r>
+       <r>   -0.6379    1.0000 </r>
+       <r>   -0.5535    1.0000 </r>
+       <r>   -0.4443    1.0000 </r>
+       <r>   -0.1796    1.0000 </r>
+       <r>    8.0736    0.0000 </r>
+       <r>    9.5572    0.0000 </r>
+       <r>    9.8199    0.0000 </r>
+       <r>   10.2054    0.0000 </r>
+       <r>   10.5356    0.0000 </r>
+       <r>   10.8774    0.0000 </r>
+       <r>   11.1708    0.0000 </r>
+       <r>   11.3659    0.0000 </r>
+       <r>   11.7088    0.0000 </r>
+       <r>   11.9102    0.0000 </r>
+      </set>
+      <set comment="kpoint 63">
+       <r>  -20.0267    1.0000 </r>
+       <r>  -19.6900    1.0000 </r>
+       <r>  -19.1059    1.0000 </r>
+       <r>  -18.6908    1.0000 </r>
+       <r>  -18.3066    1.0000 </r>
+       <r>  -18.2918    1.0000 </r>
+       <r>  -18.2326    1.0000 </r>
+       <r>  -18.2298    1.0000 </r>
+       <r>   -8.5467    1.0000 </r>
+       <r>   -7.8519    1.0000 </r>
+       <r>   -6.5987    1.0000 </r>
+       <r>   -6.0676    1.0000 </r>
+       <r>   -5.3834    1.0000 </r>
+       <r>   -5.2208    1.0000 </r>
+       <r>   -5.1750    1.0000 </r>
+       <r>   -4.9766    1.0000 </r>
+       <r>   -3.2017    1.0000 </r>
+       <r>   -2.8588    1.0000 </r>
+       <r>   -2.7401    1.0000 </r>
+       <r>   -2.5365    1.0000 </r>
+       <r>   -2.1526    1.0000 </r>
+       <r>   -2.0009    1.0000 </r>
+       <r>   -1.9477    1.0000 </r>
+       <r>   -1.6763    1.0000 </r>
+       <r>   -1.5491    1.0000 </r>
+       <r>   -1.3792    1.0000 </r>
+       <r>   -1.0211    1.0000 </r>
+       <r>   -0.8610    1.0000 </r>
+       <r>   -0.6376    1.0000 </r>
+       <r>   -0.5534    1.0000 </r>
+       <r>   -0.4447    1.0000 </r>
+       <r>   -0.1795    1.0000 </r>
+       <r>    8.0736    0.0000 </r>
+       <r>    9.5572    0.0000 </r>
+       <r>    9.8200    0.0000 </r>
+       <r>   10.2053    0.0000 </r>
+       <r>   10.5357    0.0000 </r>
+       <r>   10.8772    0.0000 </r>
+       <r>   11.1707    0.0000 </r>
+       <r>   11.3661    0.0000 </r>
+       <r>   11.7089    0.0000 </r>
+       <r>   11.9096    0.0000 </r>
+      </set>
+      <set comment="kpoint 64">
+       <r>  -20.2771    1.0000 </r>
+       <r>  -19.5998    1.0000 </r>
+       <r>  -19.2363    1.0000 </r>
+       <r>  -18.3675    1.0000 </r>
+       <r>  -18.2727    1.0000 </r>
+       <r>  -18.2317    1.0000 </r>
+       <r>  -18.2286    1.0000 </r>
+       <r>  -18.2264    1.0000 </r>
+       <r>   -9.0712    1.0000 </r>
+       <r>   -7.5620    1.0000 </r>
+       <r>   -6.8793    1.0000 </r>
+       <r>   -5.7634    1.0000 </r>
+       <r>   -5.6109    1.0000 </r>
+       <r>   -5.4680    1.0000 </r>
+       <r>   -5.1103    1.0000 </r>
+       <r>   -4.9260    1.0000 </r>
+       <r>   -3.1255    1.0000 </r>
+       <r>   -2.9632    1.0000 </r>
+       <r>   -2.7896    1.0000 </r>
+       <r>   -2.2538    1.0000 </r>
+       <r>   -2.1038    1.0000 </r>
+       <r>   -1.8131    1.0000 </r>
+       <r>   -1.7875    1.0000 </r>
+       <r>   -1.6218    1.0000 </r>
+       <r>   -1.5462    1.0000 </r>
+       <r>   -1.3757    1.0000 </r>
+       <r>   -1.2316    1.0000 </r>
+       <r>   -0.8882    1.0000 </r>
+       <r>   -0.6772    1.0000 </r>
+       <r>   -0.4271    1.0000 </r>
+       <r>   -0.3185    1.0000 </r>
+       <r>    0.0247    1.0000 </r>
+       <r>    6.9360    0.0000 </r>
+       <r>    9.5367    0.0000 </r>
+       <r>   10.0820    0.0000 </r>
+       <r>   10.1625    0.0000 </r>
+       <r>   10.5735    0.0000 </r>
+       <r>   10.8991    0.0000 </r>
+       <r>   11.2949    0.0000 </r>
+       <r>   11.6066    0.0000 </r>
+       <r>   11.9734    0.0000 </r>
+       <r>   12.2586    0.0000 </r>
+      </set>
+     </set>
+    </set>
+   </array>
+  </eigenvalues>
+  <separator name="orbital magnetization" >
+   <v name="MAGDIPOLOUT">      0.00000000      0.00000000      0.00000000</v>
+  </separator>
+  <dos>
+   <i name="efermi">      0.52775786 </i>
+   <total>
+    <array>
+     <dimension dim="1">gridpoints</dimension>
+     <dimension dim="2">spin</dimension>
+     <field>energy</field>
+     <field>total</field>
+     <field>integrated</field>
+     <set>
+      <set comment="spin 1">
+       <r>   -21.9039     0.0000     0.0000 </r>
+       <r>   -21.7846     0.0000     0.0000 </r>
+       <r>   -21.6653     0.0000     0.0000 </r>
+       <r>   -21.5460     0.0000     0.0000 </r>
+       <r>   -21.4267     0.0000     0.0000 </r>
+       <r>   -21.3074     0.0000     0.0000 </r>
+       <r>   -21.1881     0.0000     0.0000 </r>
+       <r>   -21.0688     0.0000     0.0000 </r>
+       <r>   -20.9495     0.0000     0.0000 </r>
+       <r>   -20.8302     0.0000     0.0000 </r>
+       <r>   -20.7109     0.0000     0.0000 </r>
+       <r>   -20.5916     0.0000     0.0000 </r>
+       <r>   -20.4723     0.0060     0.0007 </r>
+       <r>   -20.3530     0.2953     0.0359 </r>
+       <r>   -20.2337     1.4995     0.2148 </r>
+       <r>   -20.1144     2.2454     0.4827 </r>
+       <r>   -19.9951     4.3078     0.9966 </r>
+       <r>   -19.8758     6.0019     1.7126 </r>
+       <r>   -19.7565     6.0310     2.4321 </r>
+       <r>   -19.6372     6.6923     3.2305 </r>
+       <r>   -19.5179     4.2376     3.7360 </r>
+       <r>   -19.3986     2.0605     3.9818 </r>
+       <r>   -19.2794     2.2567     4.2510 </r>
+       <r>   -19.1601     3.9293     4.7198 </r>
+       <r>   -19.0408     5.7146     5.4015 </r>
+       <r>   -18.9215     6.2105     6.1424 </r>
+       <r>   -18.8022     5.0535     6.7453 </r>
+       <r>   -18.6829     4.3522     7.2645 </r>
+       <r>   -18.5636     2.9479     7.6162 </r>
+       <r>   -18.4443     2.0241     7.8577 </r>
+       <r>   -18.3250    15.4788     9.7042 </r>
+       <r>   -18.2057    37.6387    14.1944 </r>
+       <r>   -18.0864    14.4280    15.9157 </r>
+       <r>   -17.9671     0.7039    15.9996 </r>
+       <r>   -17.8478     0.0031    16.0000 </r>
+       <r>   -17.7285     0.0000    16.0000 </r>
+       <r>   -17.6092     0.0000    16.0000 </r>
+       <r>   -17.4899     0.0000    16.0000 </r>
+       <r>   -17.3706     0.0000    16.0000 </r>
+       <r>   -17.2513     0.0000    16.0000 </r>
+       <r>   -17.1320     0.0000    16.0000 </r>
+       <r>   -17.0127     0.0000    16.0000 </r>
+       <r>   -16.8934     0.0000    16.0000 </r>
+       <r>   -16.7741     0.0000    16.0000 </r>
+       <r>   -16.6548     0.0000    16.0000 </r>
+       <r>   -16.5355     0.0000    16.0000 </r>
+       <r>   -16.4162     0.0000    16.0000 </r>
+       <r>   -16.2969     0.0000    16.0000 </r>
+       <r>   -16.1776     0.0000    16.0000 </r>
+       <r>   -16.0583     0.0000    16.0000 </r>
+       <r>   -15.9390     0.0000    16.0000 </r>
+       <r>   -15.8197     0.0000    16.0000 </r>
+       <r>   -15.7004     0.0000    16.0000 </r>
+       <r>   -15.5811     0.0000    16.0000 </r>
+       <r>   -15.4618     0.0000    16.0000 </r>
+       <r>   -15.3425     0.0000    16.0000 </r>
+       <r>   -15.2232     0.0000    16.0000 </r>
+       <r>   -15.1039     0.0000    16.0000 </r>
+       <r>   -14.9846     0.0000    16.0000 </r>
+       <r>   -14.8653     0.0000    16.0000 </r>
+       <r>   -14.7460     0.0000    16.0000 </r>
+       <r>   -14.6267     0.0000    16.0000 </r>
+       <r>   -14.5075     0.0000    16.0000 </r>
+       <r>   -14.3882     0.0000    16.0000 </r>
+       <r>   -14.2689     0.0000    16.0000 </r>
+       <r>   -14.1496     0.0000    16.0000 </r>
+       <r>   -14.0303     0.0000    16.0000 </r>
+       <r>   -13.9110     0.0000    16.0000 </r>
+       <r>   -13.7917     0.0000    16.0000 </r>
+       <r>   -13.6724     0.0000    16.0000 </r>
+       <r>   -13.5531     0.0000    16.0000 </r>
+       <r>   -13.4338     0.0000    16.0000 </r>
+       <r>   -13.3145     0.0000    16.0000 </r>
+       <r>   -13.1952     0.0000    16.0000 </r>
+       <r>   -13.0759     0.0000    16.0000 </r>
+       <r>   -12.9566     0.0000    16.0000 </r>
+       <r>   -12.8373     0.0000    16.0000 </r>
+       <r>   -12.7180     0.0000    16.0000 </r>
+       <r>   -12.5987     0.0000    16.0000 </r>
+       <r>   -12.4794     0.0000    16.0000 </r>
+       <r>   -12.3601     0.0000    16.0000 </r>
+       <r>   -12.2408     0.0000    16.0000 </r>
+       <r>   -12.1215     0.0000    16.0000 </r>
+       <r>   -12.0022     0.0000    16.0000 </r>
+       <r>   -11.8829     0.0000    16.0000 </r>
+       <r>   -11.7636     0.0000    16.0000 </r>
+       <r>   -11.6443     0.0000    16.0000 </r>
+       <r>   -11.5250     0.0000    16.0000 </r>
+       <r>   -11.4057     0.0000    16.0000 </r>
+       <r>   -11.2864     0.0000    16.0000 </r>
+       <r>   -11.1671     0.0000    16.0000 </r>
+       <r>   -11.0478     0.0000    16.0000 </r>
+       <r>   -10.9285     0.0000    16.0000 </r>
+       <r>   -10.8092     0.0000    16.0000 </r>
+       <r>   -10.6899     0.0000    16.0000 </r>
+       <r>   -10.5706     0.0000    16.0000 </r>
+       <r>   -10.4513     0.0000    16.0000 </r>
+       <r>   -10.3320     0.0000    16.0000 </r>
+       <r>   -10.2127     0.0000    16.0000 </r>
+       <r>   -10.0934     0.0000    16.0000 </r>
+       <r>    -9.9741     0.0000    16.0000 </r>
+       <r>    -9.8549     0.0000    16.0000 </r>
+       <r>    -9.7356     0.0000    16.0000 </r>
+       <r>    -9.6163     0.0000    16.0000 </r>
+       <r>    -9.4970     0.0000    16.0000 </r>
+       <r>    -9.3777     0.0000    16.0000 </r>
+       <r>    -9.2584     0.0085    16.0010 </r>
+       <r>    -9.1391     0.3446    16.0421 </r>
+       <r>    -9.0198     1.2534    16.1917 </r>
+       <r>    -8.9005     0.5401    16.2561 </r>
+       <r>    -8.7812     0.8639    16.3591 </r>
+       <r>    -8.6619     1.2645    16.5100 </r>
+       <r>    -8.5426     2.1752    16.7695 </r>
+       <r>    -8.4233     3.1202    17.1417 </r>
+       <r>    -8.3040     2.8842    17.4858 </r>
+       <r>    -8.1847     2.4541    17.7786 </r>
+       <r>    -8.0654     3.5751    18.2051 </r>
+       <r>    -7.9461     3.0633    18.5705 </r>
+       <r>    -7.8268     3.9376    19.0403 </r>
+       <r>    -7.7075     2.6333    19.3544 </r>
+       <r>    -7.5882     1.8763    19.5783 </r>
+       <r>    -7.4689     1.9818    19.8147 </r>
+       <r>    -7.3496     1.3526    19.9760 </r>
+       <r>    -7.2303     0.3042    20.0123 </r>
+       <r>    -7.1110     0.9865    20.1300 </r>
+       <r>    -6.9917     1.0715    20.2578 </r>
+       <r>    -6.8724     1.7593    20.4677 </r>
+       <r>    -6.7531     2.4524    20.7603 </r>
+       <r>    -6.6338     3.5888    21.1884 </r>
+       <r>    -6.5145     4.0767    21.6748 </r>
+       <r>    -6.3952     1.5807    21.8633 </r>
+       <r>    -6.2759     3.7895    22.3154 </r>
+       <r>    -6.1566     3.1863    22.6955 </r>
+       <r>    -6.0373     5.0654    23.2998 </r>
+       <r>    -5.9180     3.0550    23.6643 </r>
+       <r>    -5.7987     1.3399    23.8241 </r>
+       <r>    -5.6794     1.5828    24.0130 </r>
+       <r>    -5.5601     1.9468    24.2452 </r>
+       <r>    -5.4408     3.9673    24.7185 </r>
+       <r>    -5.3215     8.1660    25.6927 </r>
+       <r>    -5.2022    14.0589    27.3699 </r>
+       <r>    -5.0830    14.3392    29.0805 </r>
+       <r>    -4.9637    13.1699    30.6516 </r>
+       <r>    -4.8444     8.7472    31.6952 </r>
+       <r>    -4.7251     2.3602    31.9767 </r>
+       <r>    -4.6058     0.1929    31.9997 </r>
+       <r>    -4.4865     0.0022    32.0000 </r>
+       <r>    -4.3672     0.0000    32.0000 </r>
+       <r>    -4.2479     0.0000    32.0000 </r>
+       <r>    -4.1286     0.0000    32.0000 </r>
+       <r>    -4.0093     0.0000    32.0000 </r>
+       <r>    -3.8900     0.0000    32.0000 </r>
+       <r>    -3.7707     0.0000    32.0000 </r>
+       <r>    -3.6514     0.0000    32.0000 </r>
+       <r>    -3.5321     0.0000    32.0000 </r>
+       <r>    -3.4128     0.0090    32.0011 </r>
+       <r>    -3.2935     0.7727    32.0933 </r>
+       <r>    -3.1742     6.5294    32.8722 </r>
+       <r>    -3.0549     9.0170    33.9479 </r>
+       <r>    -2.9356     9.1335    35.0375 </r>
+       <r>    -2.8163     9.4298    36.1625 </r>
+       <r>    -2.6970     9.7848    37.3298 </r>
+       <r>    -2.5777     9.6345    38.4791 </r>
+       <r>    -2.4584     9.9318    39.6640 </r>
+       <r>    -2.3391     4.3940    40.1882 </r>
+       <r>    -2.2198     7.2945    41.0584 </r>
+       <r>    -2.1005    11.2001    42.3945 </r>
+       <r>    -1.9812    10.6787    43.6685 </r>
+       <r>    -1.8619    10.4274    44.9124 </r>
+       <r>    -1.7426    10.8032    46.2012 </r>
+       <r>    -1.6233    12.1921    47.6557 </r>
+       <r>    -1.5040    13.7552    49.2967 </r>
+       <r>    -1.3847    12.4300    50.7796 </r>
+       <r>    -1.2654     8.8696    51.8377 </r>
+       <r>    -1.1461     7.5671    52.7404 </r>
+       <r>    -1.0268     8.9854    53.8123 </r>
+       <r>    -0.9075     9.0471    54.8916 </r>
+       <r>    -0.7882    10.9478    56.1977 </r>
+       <r>    -0.6689    11.2499    57.5398 </r>
+       <r>    -0.5496    12.3166    59.0091 </r>
+       <r>    -0.4303    10.2134    60.2276 </r>
+       <r>    -0.3111     8.6817    61.2633 </r>
+       <r>    -0.1918     9.7902    62.4312 </r>
+       <r>    -0.0725     8.4444    63.4386 </r>
+       <r>     0.0468     3.7699    63.8883 </r>
+       <r>     0.1661     0.8876    63.9942 </r>
+       <r>     0.2854     0.0481    64.0000 </r>
+       <r>     0.4047     0.0002    64.0000 </r>
+       <r>     0.5240     0.0000    64.0000 </r>
+       <r>     0.6433     0.0000    64.0000 </r>
+       <r>     0.7626     0.0000    64.0000 </r>
+       <r>     0.8819     0.0000    64.0000 </r>
+       <r>     1.0012     0.0000    64.0000 </r>
+       <r>     1.1205     0.0000    64.0000 </r>
+       <r>     1.2398     0.0000    64.0000 </r>
+       <r>     1.3591     0.0000    64.0000 </r>
+       <r>     1.4784     0.0000    64.0000 </r>
+       <r>     1.5977     0.0000    64.0000 </r>
+       <r>     1.7170     0.0000    64.0000 </r>
+       <r>     1.8363     0.0000    64.0000 </r>
+       <r>     1.9556     0.0000    64.0000 </r>
+       <r>     2.0749     0.0000    64.0000 </r>
+       <r>     2.1942     0.0000    64.0000 </r>
+       <r>     2.3135     0.0000    64.0000 </r>
+       <r>     2.4328     0.0000    64.0000 </r>
+       <r>     2.5521     0.0000    64.0000 </r>
+       <r>     2.6714     0.0000    64.0000 </r>
+       <r>     2.7907     0.0000    64.0000 </r>
+       <r>     2.9100     0.0000    64.0000 </r>
+       <r>     3.0293     0.0000    64.0000 </r>
+       <r>     3.1486     0.0000    64.0000 </r>
+       <r>     3.2679     0.0000    64.0000 </r>
+       <r>     3.3872     0.0000    64.0000 </r>
+       <r>     3.5065     0.0000    64.0000 </r>
+       <r>     3.6258     0.0000    64.0000 </r>
+       <r>     3.7451     0.0000    64.0000 </r>
+       <r>     3.8644     0.0000    64.0000 </r>
+       <r>     3.9837     0.0000    64.0000 </r>
+       <r>     4.1030     0.0000    64.0000 </r>
+       <r>     4.2223     0.0000    64.0000 </r>
+       <r>     4.3415     0.0000    64.0000 </r>
+       <r>     4.4608     0.0000    64.0000 </r>
+       <r>     4.5801     0.0000    64.0000 </r>
+       <r>     4.6994     0.0000    64.0000 </r>
+       <r>     4.8187     0.0000    64.0000 </r>
+       <r>     4.9380     0.0000    64.0000 </r>
+       <r>     5.0573     0.0000    64.0000 </r>
+       <r>     5.1766     0.0000    64.0000 </r>
+       <r>     5.2959     0.0000    64.0000 </r>
+       <r>     5.4152     0.0000    64.0000 </r>
+       <r>     5.5345     0.0000    64.0000 </r>
+       <r>     5.6538     0.0000    64.0000 </r>
+       <r>     5.7731     0.0000    64.0000 </r>
+       <r>     5.8924     0.0000    64.0000 </r>
+       <r>     6.0117     0.0000    64.0000 </r>
+       <r>     6.1310     0.0000    64.0000 </r>
+       <r>     6.2503     0.0000    64.0000 </r>
+       <r>     6.3696     0.0000    64.0000 </r>
+       <r>     6.4889     0.0000    64.0000 </r>
+       <r>     6.6082     0.0000    64.0000 </r>
+       <r>     6.7275     0.0033    64.0004 </r>
+       <r>     6.8468     0.2136    64.0259 </r>
+       <r>     6.9661     1.1760    64.1662 </r>
+       <r>     7.0854     0.6663    64.2457 </r>
+       <r>     7.2047     0.0362    64.2500 </r>
+       <r>     7.3240     0.0003    64.2500 </r>
+       <r>     7.4433     0.0298    64.2536 </r>
+       <r>     7.5626     0.6151    64.3270 </r>
+       <r>     7.6819     1.2033    64.4705 </r>
+       <r>     7.8012     0.2432    64.4995 </r>
+       <r>     7.9205     0.0677    64.5076 </r>
+       <r>     8.0398     1.2620    64.6581 </r>
+       <r>     8.1591     2.3906    64.9433 </r>
+       <r>     8.2784     0.4676    64.9991 </r>
+       <r>     8.3977     0.1117    65.0124 </r>
+       <r>     8.5170     1.6258    65.2064 </r>
+       <r>     8.6363     3.1641    65.5839 </r>
+       <r>     8.7556     1.2990    65.7388 </r>
+       <r>     8.8749     0.4649    65.7943 </r>
+       <r>     8.9942     1.2611    65.9447 </r>
+       <r>     9.1134     0.7829    66.0381 </r>
+       <r>     9.2327     2.6058    66.3490 </r>
+       <r>     9.3520     2.8285    66.6864 </r>
+       <r>     9.4713     1.3894    66.8522 </r>
+       <r>     9.5906     4.4937    67.3883 </r>
+       <r>     9.7099     4.6468    67.9426 </r>
+       <r>     9.8292     4.1338    68.4358 </r>
+       <r>     9.9485     3.6004    68.8653 </r>
+       <r>    10.0678     5.4881    69.5200 </r>
+       <r>    10.1871     7.8933    70.4617 </r>
+       <r>    10.3064     5.3457    71.0994 </r>
+       <r>    10.4257     3.9847    71.5748 </r>
+       <r>    10.5450     8.2444    72.5583 </r>
+       <r>    10.6643     7.6623    73.4724 </r>
+       <r>    10.7836     6.5721    74.2564 </r>
+       <r>    10.9029    10.5195    75.5114 </r>
+       <r>    11.0222     9.7877    76.6790 </r>
+       <r>    11.1415     8.0574    77.6403 </r>
+       <r>    11.2608    10.0644    78.8409 </r>
+       <r>    11.3801     6.6323    79.6321 </r>
+       <r>    11.4994     5.2877    80.2629 </r>
+       <r>    11.6187     5.2272    80.8865 </r>
+       <r>    11.7380     6.8923    81.7088 </r>
+       <r>    11.8573     4.9493    82.2992 </r>
+       <r>    11.9766     4.3850    82.8223 </r>
+       <r>    12.0959     3.0868    83.1906 </r>
+       <r>    12.2152     3.1380    83.5649 </r>
+       <r>    12.3345     3.1533    83.9411 </r>
+       <r>    12.4538     0.4858    83.9991 </r>
+       <r>    12.5731     0.0078    84.0000 </r>
+       <r>    12.6924     0.0000    84.0000 </r>
+       <r>    12.8117     0.0000    84.0000 </r>
+       <r>    12.9310     0.0000    84.0000 </r>
+       <r>    13.0503     0.0000    84.0000 </r>
+       <r>    13.1696     0.0000    84.0000 </r>
+       <r>    13.2889     0.0000    84.0000 </r>
+       <r>    13.4082     0.0000    84.0000 </r>
+       <r>    13.5275     0.0000    84.0000 </r>
+       <r>    13.6468     0.0000    84.0000 </r>
+       <r>    13.7660     0.0000    84.0000 </r>
+       <r>    13.8853     0.0000    84.0000 </r>
+      </set>
+     </set>
+    </array>
+   </total>
+  </dos>
+ </calculation>
+ <structure name="finalpos" >
+  <crystal>
+   <varray name="basis" >
+    <v>       4.89215449       0.00000025      -0.00001202 </v>
+    <v>       0.00000025       4.89215658      -0.00000629 </v>
+    <v>      -0.00001647      -0.00000911       6.73576729 </v>
+   </varray>
+   <i name="volume">    161.20836973 </i>
+   <varray name="rec_basis" >
+    <v>       0.20440892      -0.00000001       0.00000050 </v>
+    <v>      -0.00000001       0.20440883       0.00000028 </v>
+    <v>       0.00000036       0.00000019       0.14846119 </v>
+   </varray>
+  </crystal>
+  <varray name="positions" >
+   <v>       0.31282025       0.31281781       0.99999565 </v>
+   <v>       0.18718105       0.81281845       0.25000124 </v>
+   <v>       0.68718219       0.68717981       0.50000445 </v>
+   <v>       0.81281940       0.18718075       0.74999900 </v>
+   <v>       0.23396774       0.12889200       0.19080875 </v>
+   <v>       0.37110246       0.73396928       0.44080515 </v>
+   <v>       0.76603086       0.87110363       0.69080539 </v>
+   <v>       0.62889060       0.26603260       0.94080903 </v>
+   <v>       0.73396801       0.37110804       0.55919202 </v>
+   <v>       0.26603123       0.62889584       0.05919383 </v>
+   <v>       0.12889704       0.23396923       0.80919481 </v>
+   <v>       0.87110916       0.76603257       0.30919066 </v>
+  </varray>
+ </structure>
+</modeling>

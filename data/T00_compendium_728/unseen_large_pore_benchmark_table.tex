@@ -1,0 +1,20 @@
+% Supplementary Table S9: Benchmark Performance on 33 Unseen Large & Extra-Large Pore Zeolites
+\begin{table}[htbp]
+    \centering
+    \caption{Generalization performance (MAE / RMSE) across 33 large- and extra-large-pore zeolite frameworks (137 state points across 5 pressures) completely omitted from the training dataset (train.xyz).}
+    \label{tab:s_unseen_large_pore_benchmark}
+    \small
+    \begin{tabular}{lccc}
+        \toprule
+        \textbf{Property} & \textbf{MACE-SiO2} & \textbf{DeepMD} & \textbf{MACE-m0} \\
+        & (MAE / RMSE) & (MAE / RMSE) & (MAE / RMSE) \\
+        \midrule
+        \textbf{Energy per Atom (E)} (meV/atom) & 1.21 / 1.65 & 1.54 / 2.09 & 3.20 / 4.02 \\
+        \textbf{Framework Density (FD)} (T/1000 Å³) & 0.10 / 0.22 & 0.38 / 0.43 & 0.77 / 0.88 \\
+        \textbf{Unit Cell Volume (V)} (Å³) & 31.14 / 68.27 & 109.13 / 126.72 & 225.25 / 264.12 \\
+        \textbf{Mean Si-O Bond Length (\langle d_{SiO \rangle)} (mÅ) & 0.48 / 0.76 & 12.84 / 12.89 & 14.21 / 14.25 \\
+        \textbf{Tetrahedral O-Si-O Angle (\langle \theta_{O-Si-O \rangle)} (°) & 0.00 / 0.00 & 0.00 / 0.00 & 0.00 / 0.00 \\
+        \textbf{Bridging Si-O-Si Angle (\langle \theta_{Si-O-Si \rangle)} (°) & 0.70 / 1.85 & 1.24 / 2.43 & 1.63 / 2.45 \\
+        \bottomrule
+    \end{tabular}
+\end{table}

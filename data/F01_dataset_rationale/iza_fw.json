@@ -1,0 +1,3219 @@
+{
+"FAR": {
+"cbu": [
+"can",
+"lio",
+"sod"
+],
+"sbu": [
+"6"
+],
+"fd": 17.1,
+"rings": "6 8 \u00b74 4 ",
+"chan": "0-dimensional"
+},
+"APC": {
+"cbu": [],
+"sbu": [
+"8",
+"4"
+],
+"fd": 17.7,
+"rings": "8 2 \u00b76 1 \u00b74 3 ",
+"chan": "2-dimensional"
+},
+"SBS": {
+"cbu": [
+"can",
+"d6r",
+"sti"
+],
+"sbu": [
+"8",
+"4"
+],
+"fd": 13.7,
+"rings": "12 3 \u00b78 3 \u00b76 3 \u00b74 6 ",
+"chan": "3-dimensional"
+},
+"PWN": {
+"cbu": [
+"d8r",
+"lta",
+"mwf",
+"pau"
+],
+"sbu": [],
+"fd": 15.6,
+"rings": "8 4 \u00b76 1 \u00b74 5 ",
+"chan": "3-"
+},
+"AVE": {
+"cbu": [
+"ave",
+"can",
+"d6r",
+"lev"
+],
+"sbu": [],
+"fd": 16.5,
+"rings": "8 2 \u00b76 6 \u00b74 5 ",
+"chan": "2-"
+},
+"RWY": {
+"cbu": [],
+"sbu": [
+"8",
+"3*1"
+],
+"fd": 7.6,
+"rings": "12 1 \u00b78 1 \u00b73 1 ",
+"chan": "3-dimensional"
+},
+"ESR": {
+"cbu": [
+"cas"
+],
+"sbu": [],
+"fd": 18.0,
+"rings": "8 1 \u00b76 1 \u00b75 3 \u00b74 1 ",
+"chan": "3-dimensional"
+},
+"-IRY": {
+"cbu": [
+"d3r",
+"d4r",
+"ddr"
+],
+"sbu": [],
+"fd": 11.1,
+"rings": "16 1 \u00b715 1 \u00b76 1 \u00b75 3 \u00b74 4 \u00b73 1 ",
+"chan": "3-dimensional"
+},
+"IRR": {
+"cbu": [
+"d3r",
+"d4r",
+"mel"
+],
+"sbu": [],
+"fd": 11.8,
+"rings": "18 1 \u00b712 1 \u00b76 2 \u00b75 2 \u00b74 4 \u00b73 1 ",
+"chan": "3-dimensional"
+},
+"SAS": {
+"cbu": [
+"d6r"
+],
+"sbu": [
+"6-2",
+"4"
+],
+"fd": 14.9,
+"rings": "8 1 \u00b76 2 \u00b74 2 ",
+"chan": "1-dimensional"
+},
+"LTL": {
+"cbu": [
+"can",
+"d6r",
+"ltl"
+],
+"sbu": [
+"6",
+"4-2"
+],
+"fd": 16.7,
+"rings": "12 1 \u00b78 2 \u00b76 2 \u00b74 3 ",
+"chan": "3-dimensional"
+},
+"RTH": {
+"cbu": [
+"rth"
+],
+"sbu": [
+"4"
+],
+"fd": 16.1,
+"rings": "8 2 \u00b76 1 \u00b75 2 \u00b74 3 ",
+"chan": "2-dimensional"
+},
+"PSI": {
+"cbu": [
+"afi",
+"bog"
+],
+"sbu": [],
+"fd": 20.7,
+"rings": "10 1 \u00b78 1 \u00b76 29 \u00b74 2 ",
+"chan": "1-dimensional"
+},
+"GON": {
+"cbu": [
+"cas",
+"mtw"
+],
+"sbu": [
+"5-3"
+],
+"fd": 17.7,
+"rings": "12 1 \u00b78 1 \u00b76 5 \u00b75 1 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"HEI": {
+"cbu": [
+"d4r"
+],
+"sbu": [],
+"fd": 17.6,
+"rings": "12 2 \u00b78 3 \u00b77 1 \u00b75 4 \u00b74 8 ",
+"chan": "3-dimensional"
+},
+"MEI": {
+"cbu": [
+"mei"
+],
+"sbu": [
+"6*1 AND 3 (2:1)"
+],
+"fd": 14.7,
+"rings": "12 1 \u00b77 1 \u00b75 1 \u00b74 2 \u00b73 1 ",
+"chan": "3-dimensional"
+},
+"SFH": {
+"cbu": [
+"afi",
+"cas",
+"mtw"
+],
+"sbu": [
+"5-3"
+],
+"fd": 16.5,
+"rings": "14 1 \u00b76 7 \u00b75 4 \u00b74 3 ",
+"chan": "1-dimensional"
+},
+"IMF": {
+"cbu": [
+"ats",
+"fer",
+"imf",
+"mor",
+"mtt",
+"stf"
+],
+"sbu": [
+"5-1"
+],
+"fd": 17.5,
+"rings": "10 10 \u00b76 12 \u00b75 16 \u00b74 3 ",
+"chan": "3-dimensional"
+},
+"SOF": {
+"cbu": [
+"d4r"
+],
+"sbu": [],
+"fd": 16.4,
+"rings": "12 2 \u00b79 1 \u00b75 2 \u00b74 3 ",
+"chan": "3-dimensional"
+},
+"SSY": {
+"cbu": [
+"jbw",
+"mtt",
+"ton"
+],
+"sbu": [
+"5-3 AND 5-1 (1:1)"
+],
+"fd": 16.9,
+"rings": "12 2 \u00b76 5 \u00b75 4 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"CGF": {
+"cbu": [
+"bog",
+"mei"
+],
+"sbu": [
+"4-4-1"
+],
+"fd": 19.0,
+"rings": "10 1 \u00b78 2 \u00b76 3 \u00b74 3 ",
+"chan": "2-dimensional"
+},
+"FAU": {
+"cbu": [
+"d6r",
+"sod"
+],
+"sbu": [
+"6-6",
+"6-2",
+"6",
+"4-2",
+"1-4-1",
+"4"
+],
+"fd": 13.3,
+"rings": "12 1 \u00b76 2 \u00b74 2 ",
+"chan": "3-dimensional"
+},
+"AEN": {
+"cbu": [],
+"sbu": [
+"6",
+"4"
+],
+"fd": 20.1,
+"rings": "8 2 \u00b76 6 \u00b74 2 ",
+"chan": "2-dimensional"
+},
+"UTL": {
+"cbu": [
+"cas",
+"d4r",
+"fer",
+"mor",
+"mtt",
+"non",
+"ton"
+],
+"sbu": [
+"combinations only"
+],
+"fd": 15.6,
+"rings": "14 2 \u00b712 1 \u00b76 2 \u00b75 10 \u00b74 3 ",
+"chan": "2-dimensional"
+},
+"ACO": {
+"cbu": [
+"d4r"
+],
+"sbu": [
+"8",
+"4-4",
+"4"
+],
+"fd": 16.5,
+"rings": "8 1 \u00b74 1 ",
+"chan": "3-dimensional"
+},
+"POS": {
+"cbu": [
+"d4r",
+"lau",
+"mel",
+"stf"
+],
+"sbu": [],
+"fd": 15.5,
+"rings": "12 1 \u00b711 2 \u00b76 4 \u00b75 3 \u00b74 6 ",
+"chan": "3-dimensional"
+},
+"CDO": {
+"cbu": [
+"fer",
+"mor"
+],
+"sbu": [
+"5-1"
+],
+"fd": 18.1,
+"rings": "8 2 \u00b75 4 ",
+"chan": "2-dimensional"
+},
+"NJO": {
+"cbu": [
+"bog",
+"bre",
+"d5r",
+"mor",
+"non",
+"sew"
+],
+"sbu": [],
+"fd": 12.3,
+"rings": "22 1 \u00b710 3 \u00b76 4 \u00b75 10 \u00b74 9 ",
+"chan": "3-dimensional"
+},
+"EOS": {
+"cbu": [
+"d4r",
+"mtw"
+],
+"sbu": [],
+"fd": 17.6,
+"rings": "10 1 \u00b78 3 \u00b76 1 \u00b75 1 \u00b74 3 ",
+"chan": "3-dimensional"
+},
+"SZR": {
+"cbu": [
+"d6r",
+"mso",
+"mtt"
+],
+"sbu": [
+"6"
+],
+"fd": 17.6,
+"rings": "10 1 \u00b78 2 \u00b76 2 \u00b75 1 \u00b74 2 ",
+"chan": "3-dimensional"
+},
+"JOZ": {
+"cbu": [
+"lov"
+],
+"sbu": [],
+"fd": 16.4,
+"rings": "8 3 \u00b74 1 \u00b73 1 ",
+"chan": "3-dimensional"
+},
+"PWO": {
+"cbu": [
+"bre"
+],
+"sbu": [],
+"fd": 17.1,
+"rings": "9 1 \u00b75 3 \u00b74 2 ",
+"chan": "2-dimensional"
+},
+"AFG": {
+"cbu": [
+"can",
+"lio"
+],
+"sbu": [
+"6",
+"4"
+],
+"fd": 16.9,
+"rings": "6 6 \u00b74 2 ",
+"chan": "0-dimensional"
+},
+"MFI": {
+"cbu": [
+"cas",
+"mel",
+"mfi",
+"mor"
+],
+"sbu": [
+"5-1"
+],
+"fd": 18.4,
+"rings": "10 6 \u00b76 8 \u00b75 11 \u00b74 1 ",
+"chan": "3-dimensional"
+},
+"TSC": {
+"cbu": [
+"d6r",
+"d8r",
+"lta",
+"sod"
+],
+"sbu": [
+"8-8",
+"8",
+"6-6",
+"6",
+"4-2",
+"4"
+],
+"fd": 13.2,
+"rings": "8 2 \u00b76 3 \u00b74 4 ",
+"chan": "3-dimensional"
+},
+"JBW": {
+"cbu": [
+"abw",
+"jbw"
+],
+"sbu": [
+"6"
+],
+"fd": 18.8,
+"rings": "8 1 \u00b76 2 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"MSE": {
+"cbu": [
+"bea",
+"mor",
+"mtw"
+],
+"sbu": [
+"1-5-1 and 5-[1,1]"
+],
+"fd": 16.4,
+"rings": "12 2 \u00b710 1 \u00b76 4 \u00b75 6 \u00b74 5 ",
+"chan": "3-dimensional"
+},
+"YUG": {
+"cbu": [],
+"sbu": [
+"8",
+"4"
+],
+"fd": 18.0,
+"rings": "8 3 \u00b75 1 \u00b74 2 ",
+"chan": "2-dimensional"
+},
+"HEU": {
+"cbu": [
+"bre"
+],
+"sbu": [
+"4-4=1"
+],
+"fd": 17.5,
+"rings": "10 1 \u00b78 2 \u00b75 3 \u00b74 2 ",
+"chan": "2-dimensional"
+},
+"OKO": {
+"cbu": [
+"cas",
+"fer",
+"mor",
+"mtt",
+"non",
+"ton"
+],
+"sbu": [],
+"fd": 17.5,
+"rings": "12 2 \u00b710 1 \u00b76 2 \u00b75 10 \u00b74 1 ",
+"chan": "2-dimensional"
+},
+"EZT": {
+"cbu": [
+"bph",
+"lau"
+],
+"sbu": [
+"4 and 6 and 6*1 (1:1:2)"
+],
+"fd": 17.2,
+"rings": "12 3 \u00b78 1 \u00b76 4 \u00b74 3 ",
+"chan": "1-dimensional"
+},
+"STT": {
+"cbu": [
+"bea",
+"cas"
+],
+"sbu": [
+"5-3"
+],
+"fd": 17.0,
+"rings": "9 1 \u00b77 1 \u00b76 4 \u00b75 8 \u00b74 7 ",
+"chan": "2-dimensional"
+},
+"JZT": {
+"cbu": [
+"bea",
+"d4r",
+"mor",
+"mtw"
+],
+"sbu": [],
+"fd": 12.8,
+"rings": "16 2 \u00b714 2 \u00b76 1 \u00b75 6 \u00b74 5 ",
+"chan": "3-dimensional"
+},
+"JSN": {
+"cbu": [
+"sti"
+],
+"sbu": [],
+"fd": 17.9,
+"rings": "8 2 \u00b76 2 \u00b74 3 ",
+"chan": "2-dimensional"
+},
+"MTF": {
+"cbu": [
+"cas",
+"mfi"
+],
+"sbu": [
+"5-5=1"
+],
+"fd": 20.7,
+"rings": "8 1 \u00b76 4 \u00b75 4 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"DON": {
+"cbu": [
+"afi",
+"mel"
+],
+"sbu": [
+"5-3"
+],
+"fd": 17.1,
+"rings": "14 1 \u00b76 10 \u00b75 1 \u00b74 2 ",
+"chan": "1-dimensional"
+},
+"STF": {
+"cbu": [
+"cas",
+"stf"
+],
+"sbu": [
+"5-3"
+],
+"fd": 16.9,
+"rings": "10 1 \u00b76 3 \u00b75 3 \u00b74 2 ",
+"chan": "1-dimensional"
+},
+"ATT": {
+"cbu": [
+"abw",
+"gis"
+],
+"sbu": [
+"4-2",
+"6"
+],
+"fd": 17.1,
+"rings": "8 2 \u00b76 1 \u00b74 3 ",
+"chan": "2-dimensional"
+},
+"SIV": {
+"cbu": [
+"gis",
+"phi"
+],
+"sbu": [
+"4",
+"8"
+],
+"fd": 16.4,
+"rings": "8 5 \u00b74 6 ",
+"chan": "3-dimensional"
+},
+"RWR": {
+"cbu": [
+"mor"
+],
+"sbu": [
+"6-2"
+],
+"fd": 19.2,
+"rings": "8 1 \u00b76 2 \u00b75 1 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"AFV": {
+"cbu": [
+"cha",
+"d6r",
+"lev"
+],
+"sbu": [],
+"fd": 15.7,
+"rings": "8 1 \u00b76 4 \u00b74 4 ",
+"chan": "2-dimensional"
+},
+"AST": {
+"cbu": [
+"ast",
+"d4r"
+],
+"sbu": [
+"4-1"
+],
+"fd": 15.8,
+"rings": "6 1 \u00b74 1 ",
+"chan": "0-dimensional"
+},
+"KLW": {
+"cbu": [
+"cas",
+"mtw"
+],
+"sbu": [],
+"fd": 20.0,
+"rings": "10 1 \u00b76 4 \u00b75 2 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"EUO": {
+"cbu": [
+"cas",
+"non"
+],
+"sbu": [
+"1-5-1"
+],
+"fd": 17.1,
+"rings": "10 1 \u00b76 4 \u00b75 7 \u00b74 2 ",
+"chan": "1-dimensional"
+},
+"-LIT": {
+"cbu": [
+"abw"
+],
+"sbu": [
+"6",
+"4-[1,1]",
+"4-2"
+],
+"fd": 19.2,
+"rings": "10 1 \u00b78 3 \u00b76 2 \u00b74 2 ",
+"chan": "3-dimensional"
+},
+"STI": {
+"cbu": [
+"bre",
+"sti"
+],
+"sbu": [
+"4-4=1"
+],
+"fd": 16.7,
+"rings": "10 1 \u00b78 2 \u00b76 1 \u00b75 1 \u00b74 2 ",
+"chan": "2-dimensional"
+},
+"PWW": {
+"cbu": [
+"bre"
+],
+"sbu": [],
+"fd": 17.0,
+"rings": "10 1 \u00b78 1 \u00b75 3 \u00b74 2 ",
+"chan": "2-dimensional"
+},
+"CAS": {
+"cbu": [
+"bik",
+"cas"
+],
+"sbu": [
+"5-1"
+],
+"fd": 18.8,
+"rings": "8 1 \u00b76 3 \u00b75 1 ",
+"chan": "1-dimensional"
+},
+"IWW": {
+"cbu": [
+"bre",
+"d4r",
+"mel",
+"mor",
+"stf"
+],
+"sbu": [
+"1-5-1"
+],
+"fd": 16.6,
+"rings": "12 2 \u00b710 3 \u00b78 2 \u00b76 5 \u00b75 11 \u00b74 9 ",
+"chan": "3-dimensional"
+},
+"-CLO": {
+"cbu": [
+"clo",
+"d4r",
+"lta"
+],
+"sbu": [
+"4-4",
+"4"
+],
+"fd": 11.1,
+"rings": "20 1 \u00b78 2 \u00b76 3 \u00b74 7 ",
+"chan": "3-dimensional"
+},
+"SFW": {
+"cbu": [
+"d6r",
+"gme"
+],
+"sbu": [],
+"fd": 15.1,
+"rings": "8 2 \u00b76 3 \u00b74 5 ",
+"chan": "3-dimensional"
+},
+"ATN": {
+"cbu": [
+"atn"
+],
+"sbu": [
+"8",
+"4"
+],
+"fd": 17.8,
+"rings": "8 2 \u00b76 1 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"JNT": {
+"cbu": [],
+"sbu": [],
+"fd": 20.5,
+"rings": "8 7 \u00b76 7 \u00b74 4 ",
+"chan": "2-dimensional"
+},
+"BPH": {
+"cbu": [
+"afs",
+"bph"
+],
+"sbu": [
+"6*1"
+],
+"fd": 14.6,
+"rings": "12 1 \u00b78 1 \u00b76 1 \u00b74 3 ",
+"chan": "3-dimensional"
+},
+"CSV": {
+"cbu": [
+"cas",
+"mtw",
+"sti"
+],
+"sbu": [],
+"fd": 16.2,
+"rings": "10 1 \u00b78 1 \u00b76 5 \u00b75 4 \u00b74 5 ",
+"chan": "2-dimensional"
+},
+"NPO": {
+"cbu": [],
+"sbu": [
+"3"
+],
+"fd": 15.9,
+"rings": "12 1 \u00b76 1 \u00b73 1 ",
+"chan": "1-dimensional"
+},
+"ESV": {
+"cbu": [],
+"sbu": [
+"5-1"
+],
+"fd": 17.7,
+"rings": "8 1 \u00b76 4 \u00b75 2 \u00b74 4 ",
+"chan": "1-dimensional"
+},
+"MEP": {
+"cbu": [
+"mtn"
+],
+"sbu": [
+"combinations only"
+],
+"fd": 17.9,
+"rings": "6 1 \u00b75 2 ",
+"chan": "0-dimensional"
+},
+"RFE": {
+"cbu": [
+"afi",
+"imf",
+"mel"
+],
+"sbu": [],
+"fd": 19.7,
+"rings": "10 1 \u00b76 9 \u00b75 1 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"JSY": {
+"cbu": [
+"can",
+"cha",
+"d6r",
+"eri"
+],
+"sbu": [],
+"fd": 15.8,
+"rings": "8 1 \u00b76 4 \u00b74 4 ",
+"chan": "3-dimensional"
+},
+"CGS": {
+"cbu": [],
+"sbu": [
+"4"
+],
+"fd": 16.9,
+"rings": "10 1 \u00b78 1 \u00b76 1 \u00b74 4 ",
+"chan": "3-dimensional"
+},
+"LTA": {
+"cbu": [
+"d4r",
+"lta",
+"sod"
+],
+"sbu": [
+"8",
+"4-4",
+"6-2",
+"6",
+"1-4-1",
+"4"
+],
+"fd": 14.2,
+"rings": "8 1 \u00b76 1 \u00b74 2 ",
+"chan": "3-dimensional"
+},
+"STW": {
+"cbu": [
+"d4r"
+],
+"sbu": [],
+"fd": 16.4,
+"rings": "10 1 \u00b78 1 \u00b75 2 \u00b74 3 ",
+"chan": "3-dimensional"
+},
+"USI": {
+"cbu": [
+"bog",
+"mei"
+],
+"sbu": [
+"4-1"
+],
+"fd": 15.9,
+"rings": "12 1 \u00b710 1 \u00b76 6 \u00b74 5 ",
+"chan": "2-dimensional"
+},
+"FER": {
+"cbu": [
+"fer",
+"mor",
+"pcr"
+],
+"sbu": [
+"5-1"
+],
+"fd": 17.6,
+"rings": "10 1 \u00b78 1 \u00b76 1 \u00b75 4 ",
+"chan": "2-dimensional"
+},
+"PTT": {
+"cbu": [
+"d6r",
+"lev",
+"sod"
+],
+"sbu": [],
+"fd": 16.5,
+"rings": "8 1 \u00b76 3 \u00b74 3 ",
+"chan": "2-dimensional"
+},
+"RSN": {
+"cbu": [
+"lov",
+"vsv"
+],
+"sbu": [
+"4-1 AND 4 (1:1)"
+],
+"fd": 16.8,
+"rings": "9 2 \u00b78 4 \u00b76 1 \u00b75 1 \u00b74 3 \u00b73 2 ",
+"chan": "3-dimensional"
+},
+"MAZ": {
+"cbu": [
+"gme"
+],
+"sbu": [
+"5-1",
+"4-2"
+],
+"fd": 16.7,
+"rings": "12 1 \u00b78 2 \u00b76 1 \u00b75 1 \u00b74 2 ",
+"chan": "1-"
+},
+"MWW": {
+"cbu": [
+"d6r",
+"mel"
+],
+"sbu": [
+"1-6-1 AND 6-1 (1:4)"
+],
+"fd": 15.9,
+"rings": "10 2 \u00b76 3 \u00b75 4 \u00b74 3 ",
+"chan": "2-dimensional"
+},
+"UOS": {
+"cbu": [
+"d4r",
+"mtw"
+],
+"sbu": [],
+"fd": 17.6,
+"rings": "10 1 \u00b78 3 \u00b76 1 \u00b75 1 \u00b74 3 ",
+"chan": "3-dimensional"
+},
+"AEL": {
+"cbu": [
+"afi",
+"bog"
+],
+"sbu": [
+"10",
+"4-1"
+],
+"fd": 19.2,
+"rings": "10 1 \u00b76 9 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"SFF": {
+"cbu": [
+"cas",
+"stf"
+],
+"sbu": [
+"5-3"
+],
+"fd": 17.8,
+"rings": "10 1 \u00b76 4 \u00b75 6 \u00b74 3 ",
+"chan": "1-dimensional"
+},
+"ISV": {
+"cbu": [
+"d4r",
+"mor",
+"mtw"
+],
+"sbu": [
+"6-2"
+],
+"fd": 15.0,
+"rings": "12 4 \u00b76 2 \u00b75 4 \u00b74 7 ",
+"chan": "3-dimensional"
+},
+"PUN": {
+"cbu": [
+"lov",
+"vsv"
+],
+"sbu": [],
+"fd": 15.0,
+"rings": "10 2 \u00b78 1 \u00b74 3 \u00b73 1 ",
+"chan": "3-dimensional"
+},
+"PTF": {
+"cbu": [
+"d4r",
+"ifw"
+],
+"sbu": [],
+"fd": 16.0,
+"rings": "10 1 \u00b78 3 \u00b76 2 \u00b75 4 \u00b74 8 ",
+"chan": "2-dimensional"
+},
+"AFR": {
+"cbu": [
+"afr",
+"sti"
+],
+"sbu": [
+"6-2",
+"4-4-",
+"4"
+],
+"fd": 15.2,
+"rings": "12 1 \u00b78 1 \u00b76 3 \u00b74 5 ",
+"chan": "2-dimensional"
+},
+"SSF": {
+"cbu": [
+"d6r",
+"mel",
+"mso",
+"mtw"
+],
+"sbu": [],
+"fd": 16.5,
+"rings": "12 1 \u00b76 7 \u00b75 1 \u00b74 3 ",
+"chan": "2-dimensional"
+},
+"SBT": {
+"cbu": [
+"can",
+"d6r",
+"sti"
+],
+"sbu": [
+"4"
+],
+"fd": 13.7,
+"rings": "12 3 \u00b78 3 \u00b76 3 \u00b74 5 ",
+"chan": "3-dimensional"
+},
+"BOG": {
+"cbu": [
+"bog",
+"bre",
+"cas"
+],
+"sbu": [
+"6",
+"5-1",
+"4"
+],
+"fd": 16.1,
+"rings": "12 2 \u00b710 2 \u00b76 5 \u00b75 3 \u00b74 5 ",
+"chan": "3-dimensional"
+},
+"ATO": {
+"cbu": [
+"lau"
+],
+"sbu": [
+"12",
+"6",
+"4"
+],
+"fd": 18.8,
+"rings": "12 2 \u00b76 3 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"SOS": {
+"cbu": [],
+"sbu": [
+"4-2"
+],
+"fd": 17.0,
+"rings": "12 1 \u00b78 4 \u00b76 1 \u00b74 1 \u00b73 1 ",
+"chan": "3-dimensional"
+},
+"UOZ": {
+"cbu": [
+"d4r",
+"lau"
+],
+"sbu": [
+"4-1"
+],
+"fd": 19.5,
+"rings": "6 3 \u00b74 3 ",
+"chan": "0-dimensional"
+},
+"ATV": {
+"cbu": [
+"afi",
+"bog"
+],
+"sbu": [
+"6",
+"4-[1,1]"
+],
+"fd": 18.9,
+"rings": "8 1 \u00b76 6 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"-IVY": {
+"cbu": [],
+"sbu": [],
+"fd": 10.0,
+"rings": "32 2 \u00b718 1 \u00b75 3 \u00b74 2 ",
+"chan": "3-dimensional"
+},
+"-HOS": {
+"cbu": [
+"d4r",
+"lau",
+"mel"
+],
+"sbu": [],
+"fd": 14.7,
+"rings": "12 2 \u00b710 3 \u00b76 7 \u00b75 4 \u00b74 12 ",
+"chan": "3-dimensional"
+},
+"GIS": {
+"cbu": [
+"gis"
+],
+"sbu": [
+"8",
+"4"
+],
+"fd": 16.4,
+"rings": "8 1 \u00b74 2 ",
+"chan": "3-dimensional"
+},
+"ITH": {
+"cbu": [
+"d4r",
+"lau",
+"mel",
+"stf"
+],
+"sbu": [
+"combinations only"
+],
+"fd": 17.4,
+"rings": "10 3 \u00b79 2 \u00b76 7 \u00b75 5 \u00b74 7 ",
+"chan": "3-dimensional"
+},
+"VSV": {
+"cbu": [
+"lov",
+"vsv"
+],
+"sbu": [
+"4-1 AND 4 (1:1)"
+],
+"fd": 16.8,
+"rings": "9 1 \u00b78 2 \u00b75 1 \u00b74 1 \u00b73 1 ",
+"chan": "3-dimensional"
+},
+"JSW": {
+"cbu": [],
+"sbu": [],
+"fd": 18.4,
+"rings": "8 1 \u00b76 5 \u00b74 3 ",
+"chan": "1-dimensional"
+},
+"AFN": {
+"cbu": [
+"mei"
+],
+"sbu": [
+"8",
+"4"
+],
+"fd": 17.4,
+"rings": "8 6 \u00b76 1 \u00b74 4 ",
+"chan": "3-dimensional"
+},
+"-EWT": {
+"cbu": [],
+"sbu": [],
+"fd": 14.5,
+"rings": "21 1 \u00b710 2 \u00b75 9 \u00b74 2 ",
+"chan": "3-dimensional"
+},
+"ITW": {
+"cbu": [
+"d4r"
+],
+"sbu": [
+"1-4-1",
+"4-[1,1]"
+],
+"fd": 17.7,
+"rings": "8 3 \u00b76 1 \u00b75 1 \u00b74 3 ",
+"chan": "2-dimensional"
+},
+"MON": {
+"cbu": [],
+"sbu": [
+"4"
+],
+"fd": 17.6,
+"rings": "8 2 \u00b75 1 \u00b74 1 ",
+"chan": "3-dimensional"
+},
+"VFI": {
+"cbu": [
+"afi",
+"bog"
+],
+"sbu": [
+"18",
+"6",
+"4-2"
+],
+"fd": 14.5,
+"rings": "18 1 \u00b76 6 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"AFY": {
+"cbu": [
+"afy",
+"d4r"
+],
+"sbu": [
+"4-4",
+"4"
+],
+"fd": 14.1,
+"rings": "12 1 \u00b78 1 \u00b74 2 ",
+"chan": "3-dimensional"
+},
+"ERI": {
+"cbu": [
+"can",
+"d6r"
+],
+"sbu": [
+"6",
+"4"
+],
+"fd": 16.1,
+"rings": "8 1 \u00b76 3 \u00b74 2 ",
+"chan": "3-dimensional"
+},
+"ETV": {
+"cbu": [
+"bre",
+"mei"
+],
+"sbu": [],
+"fd": 17.3,
+"rings": "10 2 \u00b78 2 \u00b76 1 \u00b75 2 \u00b74 5 ",
+"chan": "3-dimensional"
+},
+"-CHI": {
+"cbu": [],
+"sbu": [
+"5-[1,1]"
+],
+"fd": 19.9,
+"rings": "10 1 \u00b79 1 \u00b76 3 \u00b75 1 \u00b74 2 ",
+"chan": "1-dimensional"
+},
+"ZJN": {
+"cbu": [
+"can",
+"los"
+],
+"sbu": [],
+"fd": 17.1,
+"rings": "6 6 \u00b74 3 ",
+"chan": "0-dimensional"
+},
+"BUT": {
+"cbu": [
+"afi"
+],
+"sbu": [],
+"fd": 19.8,
+"rings": "10 1 \u00b76 17 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"AHT": {
+"cbu": [
+"bog"
+],
+"sbu": [
+"4-2",
+"6"
+],
+"fd": 19.2,
+"rings": "10 1 \u00b76 5 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"DOH": {
+"cbu": [
+"doh",
+"mtn"
+],
+"sbu": [
+"combinations only"
+],
+"fd": 17.0,
+"rings": "6 2 \u00b75 3 \u00b74 1 ",
+"chan": "0-dimensional"
+},
+"MOZ": {
+"cbu": [
+"can",
+"d6r",
+"ltl",
+"pau"
+],
+"sbu": [
+"6",
+"4-2"
+],
+"fd": 17.0,
+"rings": "12 2 \u00b78 5 \u00b76 3 \u00b74 6 ",
+"chan": "3-dimensional"
+},
+"PTY": {
+"cbu": [
+"bre"
+],
+"sbu": [],
+"fd": 17.0,
+"rings": "10 1 \u00b78 1 \u00b75 3 \u00b74 3 ",
+"chan": "2-dimensional"
+},
+"GOO": {
+"cbu": [],
+"sbu": [
+"-4-4-"
+],
+"fd": 19.0,
+"rings": "8 4 \u00b76 2 \u00b74 3 ",
+"chan": "3-dimensional"
+},
+"TER": {
+"cbu": [
+"bog",
+"bre",
+"cas"
+],
+"sbu": [
+"2-6-2",
+"4-1"
+],
+"fd": 17.0,
+"rings": "10 4 \u00b76 5 \u00b75 3 \u00b74 2 ",
+"chan": "2-dimensional"
+},
+"GIU": {
+"cbu": [
+"can",
+"sod"
+],
+"sbu": [
+"6",
+"4"
+],
+"fd": 17.1,
+"rings": "6 10 \u00b74 4 ",
+"chan": "0-dimensional"
+},
+"-JSI": {
+"cbu": [
+"sgt"
+],
+"sbu": [],
+"fd": 9.2,
+"rings": "36 1 \u00b76 3 \u00b75 8 \u00b74 4 ",
+"chan": "1-dimensional"
+},
+"CZP": {
+"cbu": [],
+"sbu": [
+"4-[1,1]",
+"4"
+],
+"fd": 21.2,
+"rings": "12 1 \u00b78 1 \u00b74 2 ",
+"chan": "1-dimensional"
+},
+"AFO": {
+"cbu": [
+"afi",
+"bog"
+],
+"sbu": [
+"2-6-2",
+"4-1"
+],
+"fd": 19.2,
+"rings": "10 1 \u00b76 10 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"EPI": {
+"cbu": [
+"mor"
+],
+"sbu": [
+"5-1"
+],
+"fd": 17.7,
+"rings": "8 2 \u00b75 3 \u00b74 1 ",
+"chan": "2-dimensional"
+},
+"SBN": {
+"cbu": [
+"vsv"
+],
+"sbu": [],
+"fd": 16.1,
+"rings": "8 1 \u00b74 1 \u00b73 1 ",
+"chan": "3-dimensional"
+},
+"VNI": {
+"cbu": [
+"vsv"
+],
+"sbu": [
+"4 AND 3 (3:1)"
+],
+"fd": 17.6,
+"rings": "8 5 \u00b75 3 \u00b74 2 \u00b73 2 ",
+"chan": "3-dimensional"
+},
+"EFN": {
+"cbu": [
+"bea",
+"cas",
+"mor",
+"mtw",
+"stf"
+],
+"sbu": [],
+"fd": 16.7,
+"rings": "12 5 \u00b710 4 \u00b76 11 \u00b75 22 \u00b74 7 ",
+"chan": "3-dimensional"
+},
+"MAN": {
+"cbu": [
+"afr"
+],
+"sbu": [],
+"fd": 17.3,
+"rings": "8 2 \u00b76 1 \u00b74 3 ",
+"chan": "2-dimensional"
+},
+"MAR": {
+"cbu": [
+"can",
+"lio",
+"sod"
+],
+"sbu": [
+"8",
+"4"
+],
+"fd": 17.6,
+"rings": "6 8 \u00b74 3 ",
+"chan": "0-dimensional"
+},
+"GME": {
+"cbu": [
+"d6r",
+"gme"
+],
+"sbu": [
+"12",
+"6-6",
+"8",
+"6",
+"4-2",
+"4"
+],
+"fd": 15.1,
+"rings": "12 1 \u00b78 1 \u00b76 1 \u00b74 3 ",
+"chan": "3-dimensional"
+},
+"MTN": {
+"cbu": [
+"mtn"
+],
+"sbu": [
+"combinations only"
+],
+"fd": 17.2,
+"rings": "6 1 \u00b75 2 ",
+"chan": "0-dimensional"
+},
+"LTN": {
+"cbu": [
+"can",
+"d6r",
+"lta",
+"sod"
+],
+"sbu": [
+"6",
+"4-2"
+],
+"fd": 17.0,
+"rings": "8 1 \u00b76 7 \u00b74 5 ",
+"chan": "0-dimensional"
+},
+"DFO": {
+"cbu": [
+"bog",
+"d4r",
+"lau",
+"sti"
+],
+"sbu": [
+"1-4-1 AND 4-1 (1:1)"
+],
+"fd": 14.9,
+"rings": "12 5 \u00b710 1 \u00b78 1 \u00b76 7 \u00b74 8 ",
+"chan": "3-dimensional"
+},
+"JZO": {
+"cbu": [
+"bea",
+"mel",
+"mor",
+"mtw",
+"sti"
+],
+"sbu": [],
+"fd": 13.2,
+"rings": "16 4 \u00b712 5 \u00b76 10 \u00b75 9 \u00b74 13 ",
+"chan": "3-dimensional"
+},
+"EEI": {
+"cbu": [
+"cas",
+"non"
+],
+"sbu": [],
+"fd": 17.9,
+"rings": "8 1 \u00b76 4 \u00b75 6 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"SEW": {
+"cbu": [
+"bea",
+"lau",
+"sew"
+],
+"sbu": [],
+"fd": 17.0,
+"rings": "12 1 \u00b710 1 \u00b76 6 \u00b75 5 \u00b74 7 ",
+"chan": "2-dimensional"
+},
+"SAT": {
+"cbu": [
+"can",
+"d6r"
+],
+"sbu": [
+"6",
+"4"
+],
+"fd": 16.4,
+"rings": "8 1 \u00b76 3 \u00b74 3 ",
+"chan": "3-dimensional"
+},
+"IWS": {
+"cbu": [
+"d4r",
+"lau",
+"mel",
+"mor",
+"mtw"
+],
+"sbu": [],
+"fd": 14.8,
+"rings": "12 3 \u00b76 4 \u00b75 3 \u00b74 8 ",
+"chan": "3-dimensional"
+},
+"-IFT": {
+"cbu": [
+"d3r",
+"d4r"
+],
+"sbu": [],
+"fd": 12.1,
+"rings": "14 3 \u00b76 4 \u00b75 6 \u00b74 5 \u00b73 1 ",
+"chan": "3-dimensional"
+},
+"EWE": {
+"cbu": [
+"cas",
+"non"
+],
+"sbu": [],
+"fd": 17.3,
+"rings": "10 1 \u00b76 4 \u00b75 6 \u00b74 3 ",
+"chan": "1-dimensional"
+},
+"AWW": {
+"cbu": [
+"aww",
+"clo"
+],
+"sbu": [
+"6",
+"4"
+],
+"fd": 16.9,
+"rings": "8 1 \u00b76 2 \u00b74 3 ",
+"chan": "1-dimensional"
+},
+"MTT": {
+"cbu": [
+"bik",
+"jbw",
+"mtt",
+"ton"
+],
+"sbu": [
+"5-1"
+],
+"fd": 18.2,
+"rings": "10 1 \u00b76 5 \u00b75 2 ",
+"chan": "1-dimensional"
+},
+"EON": {
+"cbu": [
+"gme",
+"mor"
+],
+"sbu": [
+"5-1"
+],
+"fd": 16.8,
+"rings": "12 1 \u00b78 6 \u00b76 1 \u00b75 8 \u00b74 5 ",
+"chan": "2-dimensional"
+},
+"MOR": {
+"cbu": [
+"mor"
+],
+"sbu": [
+"5-1"
+],
+"fd": 17.0,
+"rings": "12 1 \u00b78 3 \u00b75 5 \u00b74 1 ",
+"chan": "2-dimensional"
+},
+"TUN": {
+"cbu": [
+"cas",
+"lau",
+"mor",
+"mtt",
+"stf"
+],
+"sbu": [
+"5-1"
+],
+"fd": 17.6,
+"rings": "10 8 \u00b76 12 \u00b75 21 \u00b74 4 ",
+"chan": "3-dimensional"
+},
+"AEI": {
+"cbu": [
+"d6r"
+],
+"sbu": [
+"6-6",
+"4-2",
+"6",
+"4"
+],
+"fd": 15.1,
+"rings": "8 2 \u00b76 1 \u00b74 4 ",
+"chan": "3-dimensional"
+},
+"IRN": {
+"cbu": [
+"d4r"
+],
+"sbu": [],
+"fd": 15.3,
+"rings": "10 1 \u00b78 1 \u00b77 1 \u00b76 4 \u00b75 1 \u00b74 5 ",
+"chan": "1-dimensional"
+},
+"SBE": {
+"cbu": [
+"atn",
+"d8r",
+"sti"
+],
+"sbu": [
+"8",
+"4"
+],
+"fd": 13.7,
+"rings": "12 1 \u00b78 7 \u00b76 1 \u00b74 6 ",
+"chan": "3-dimensional"
+},
+"JST": {
+"cbu": [
+"lov"
+],
+"sbu": [],
+"fd": 14.3,
+"rings": "10 1 \u00b76 1 \u00b73 2 ",
+"chan": "3-dimensional"
+},
+"KFI": {
+"cbu": [
+"d6r",
+"lta",
+"pau"
+],
+"sbu": [
+"6-6",
+"6-2",
+"8",
+"6",
+"4-2",
+"4"
+],
+"fd": 15.0,
+"rings": "8 2 \u00b76 1 \u00b74 2 ",
+"chan": "3-dimensional"
+},
+"-ITV": {
+"cbu": [
+"d4r",
+"lau"
+],
+"sbu": [],
+"fd": 10.5,
+"rings": "30 6 \u00b76 6 \u00b74 5 ",
+"chan": "3-dimensional"
+},
+"LAU": {
+"cbu": [
+"bog",
+"lau"
+],
+"sbu": [
+"6",
+"1-4-1"
+],
+"fd": 18.0,
+"rings": "10 1 \u00b76 5 \u00b74 3 ",
+"chan": "1-dimensional"
+},
+"AET": {
+"cbu": [
+"afi",
+"bog"
+],
+"sbu": [
+"6"
+],
+"fd": 18.2,
+"rings": "14 1 \u00b76 16 \u00b74 2 ",
+"chan": "1-dimensional"
+},
+"SOR": {
+"cbu": [
+"d4r",
+"mtw"
+],
+"sbu": [],
+"fd": 17.1,
+"rings": "12 1 \u00b78 4 \u00b76 2 \u00b75 1 \u00b74 4 ",
+"chan": "3-dimensional"
+},
+"THO": {
+"cbu": [
+"nat"
+],
+"sbu": [
+"4=1"
+],
+"fd": 15.7,
+"rings": "8 3 \u00b74 3 ",
+"chan": "3-dimensional"
+},
+"SOD": {
+"cbu": [
+"sod"
+],
+"sbu": [
+"6"
+],
+"fd": 16.7,
+"rings": "6 1 \u00b74 1 ",
+"chan": "0-dimensional"
+},
+"MFS": {
+"cbu": [
+"fer",
+"mor",
+"mtt"
+],
+"sbu": [
+"6 AND 5-1 (1:2)"
+],
+"fd": 17.4,
+"rings": "10 1 \u00b78 2 \u00b76 1 \u00b75 6 \u00b74 1 ",
+"chan": "2-dimensional"
+},
+"-RON": {
+"cbu": [
+"lau",
+"vsv"
+],
+"sbu": [
+"6-[1,1] AND 3 (1:2)"
+],
+"fd": 19.1,
+"rings": "12 2 \u00b710 2 \u00b76 1 \u00b74 2 ",
+"chan": "1-dimensional"
+},
+"BEC": {
+"cbu": [
+"d4r",
+"mor",
+"mtw"
+],
+"sbu": [
+"6-2"
+],
+"fd": 15.1,
+"rings": "12 3 \u00b76 1 \u00b75 2 \u00b74 4 ",
+"chan": "3-dimensional"
+},
+"PAU": {
+"cbu": [
+"d8r",
+"gis",
+"lta",
+"mwf",
+"pau",
+"phi"
+],
+"sbu": [
+"4",
+"8"
+],
+"fd": 15.9,
+"rings": "8 9 \u00b76 2 \u00b74 11 ",
+"chan": "3-dimensional"
+},
+"OFF": {
+"cbu": [
+"can",
+"d6r",
+"gme"
+],
+"sbu": [
+"6",
+"4-2"
+],
+"fd": 16.1,
+"rings": "12 1 \u00b78 1 \u00b76 3 \u00b74 3 ",
+"chan": "3-dimensional"
+},
+"CAN": {
+"cbu": [
+"can"
+],
+"sbu": [
+"12",
+"6",
+"4"
+],
+"fd": 16.9,
+"rings": "12 1 \u00b76 2 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"ZON": {
+"cbu": [
+"sti"
+],
+"sbu": [
+"6-2",
+"4-4-",
+"4"
+],
+"fd": 18.0,
+"rings": "8 2 \u00b76 2 \u00b74 3 ",
+"chan": "2-dimensional"
+},
+"YFI": {
+"cbu": [
+"d8r",
+"mel",
+"mor",
+"mtt",
+"mtw"
+],
+"sbu": [],
+"fd": 16.4,
+"rings": "12 3 \u00b78 3 \u00b76 4 \u00b75 8 \u00b74 6 ",
+"chan": "3-dimensional"
+},
+"SFS": {
+"cbu": [
+"cas",
+"mel",
+"mor"
+],
+"sbu": [],
+"fd": 16.6,
+"rings": "12 2 \u00b710 4 \u00b76 8 \u00b75 11 \u00b74 4 ",
+"chan": "2-dimensional"
+},
+"LOV": {
+"cbu": [
+"lov",
+"vsv"
+],
+"sbu": [
+"4-1 AND 4 (1:1)"
+],
+"fd": 16.8,
+"rings": "9 1 \u00b78 2 \u00b76 1 \u00b74 2 \u00b73 1 ",
+"chan": "3-dimensional"
+},
+"-ION": {
+"cbu": [
+"cas",
+"mel",
+"mfi",
+"mor",
+"stf"
+],
+"sbu": [],
+"fd": 17.0,
+"rings": "16 4 \u00b710 2 \u00b76 8 \u00b75 20 \u00b74 1 ",
+"chan": "3-dimensional"
+},
+"ETR": {
+"cbu": [],
+"sbu": [
+"4"
+],
+"fd": 15.4,
+"rings": "18 1 \u00b78 1 \u00b76 2 \u00b74 4 ",
+"chan": "3-dimensional"
+},
+"SFG": {
+"cbu": [
+"d5r",
+"mel"
+],
+"sbu": [
+"combinations only"
+],
+"fd": 17.6,
+"rings": "10 2 \u00b77 2 \u00b76 8 \u00b75 7 \u00b74 6 ",
+"chan": "2-dimensional"
+},
+"MRT": {
+"cbu": [
+"phi"
+],
+"sbu": [],
+"fd": 17.1,
+"rings": "8 4 \u00b76 2 \u00b74 4 ",
+"chan": "2-dimensional"
+},
+"AFT": {
+"cbu": [
+"aft",
+"cha",
+"d6r",
+"gme"
+],
+"sbu": [
+"6-6",
+"4-2",
+"6",
+"4"
+],
+"fd": 15.1,
+"rings": "8 2 \u00b76 3 \u00b74 6 ",
+"chan": "3-dimensional"
+},
+"BCT": {
+"cbu": [
+"lau"
+],
+"sbu": [
+"8",
+"4"
+],
+"fd": 19.0,
+"rings": "8 1 \u00b76 1 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"SAV": {
+"cbu": [
+"d6r"
+],
+"sbu": [
+"6-6",
+"6",
+"4-2",
+"4"
+],
+"fd": 14.6,
+"rings": "8 3 \u00b76 1 \u00b74 4 ",
+"chan": "3-dimensional"
+},
+"RHO": {
+"cbu": [
+"d8r",
+"lta"
+],
+"sbu": [
+"8-8",
+"8",
+"6",
+"4"
+],
+"fd": 14.5,
+"rings": "8 1 \u00b76 1 \u00b74 2 ",
+"chan": "3-dimensional"
+},
+"FRA": {
+"cbu": [
+"can",
+"los",
+"sod"
+],
+"sbu": [
+"6",
+"4"
+],
+"fd": 17.1,
+"rings": "6 12 \u00b74 5 ",
+"chan": "0-dimensional"
+},
+"OSO": {
+"cbu": [
+"lov"
+],
+"sbu": [
+"spiro-5 AND 3-1 (1:1)"
+],
+"fd": 13.3,
+"rings": "14 1 \u00b78 1 \u00b73 1 ",
+"chan": "3-dimensional"
+},
+"NAT": {
+"cbu": [
+"nat"
+],
+"sbu": [
+"4=1"
+],
+"fd": 16.2,
+"rings": "9 1 \u00b78 1 \u00b74 2 ",
+"chan": "3-dimensional"
+},
+"PCR": {
+"cbu": [
+"cas",
+"fer",
+"mor",
+"mso",
+"mtt",
+"pcr",
+"ton"
+],
+"sbu": [],
+"fd": 18.8,
+"rings": "10 2 \u00b78 1 \u00b76 4 \u00b75 7 ",
+"chan": "2-dimensional"
+},
+"AVL": {
+"cbu": [
+"d6r",
+"gme"
+],
+"sbu": [],
+"fd": 15.8,
+"rings": "8 2 \u00b76 5 \u00b74 5 ",
+"chan": "2-dimensional"
+},
+"MWF": {
+"cbu": [
+"d8r",
+"gis",
+"lta",
+"mwf",
+"pau",
+"phi"
+],
+"sbu": [],
+"fd": 16.1,
+"rings": "8 17 \u00b76 2 \u00b74 20 ",
+"chan": "3-dimensional"
+},
+"IHW": {
+"cbu": [
+"cas",
+"non",
+"ton"
+],
+"sbu": [
+"combinations only"
+],
+"fd": 18.5,
+"rings": "8 1 \u00b76 4 \u00b75 7 \u00b74 1 ",
+"chan": "2-dimensional"
+},
+"OWE": {
+"cbu": [
+"sti"
+],
+"sbu": [
+"4",
+"4-4-"
+],
+"fd": 17.1,
+"rings": "8 3 \u00b76 1 \u00b74 3 ",
+"chan": "2-dimensional"
+},
+"CON": {
+"cbu": [
+"bea",
+"bre",
+"lau",
+"mel"
+],
+"sbu": [
+"1-5-1"
+],
+"fd": 15.7,
+"rings": "12 3 \u00b710 1 \u00b76 6 \u00b75 3 \u00b74 5 ",
+"chan": "3-dimensional"
+},
+"LTF": {
+"cbu": [
+"gme"
+],
+"sbu": [],
+"fd": 16.9,
+"rings": "12 2 \u00b78 4 \u00b76 2 \u00b75 2 \u00b74 5 ",
+"chan": "3-dimensional"
+},
+"OBW": {
+"cbu": [
+"boz",
+"lov",
+"obw",
+"vsv"
+],
+"sbu": [
+"3-1 AND 3 (2:5)"
+],
+"fd": 12.7,
+"rings": "10 1 \u00b78 3 \u00b74 1 \u00b73 4 ",
+"chan": "3-dimensional"
+},
+"VET": {
+"cbu": [
+"cas"
+],
+"sbu": [
+"5-1 AND 5 (2:1)"
+],
+"fd": 20.2,
+"rings": "12 2 \u00b76 3 \u00b75 3 ",
+"chan": "1-dimensional"
+},
+"EWF": {
+"cbu": [
+"afi",
+"bea",
+"non"
+],
+"sbu": [],
+"fd": 17.9,
+"rings": "10 1 \u00b76 7 \u00b75 6 \u00b74 3 ",
+"chan": "2-dimensional"
+},
+"ANA": {
+"cbu": [],
+"sbu": [
+"6-2",
+"6",
+"4-[1,1]",
+"1-4-1",
+"4"
+],
+"fd": 19.2,
+"rings": "8 1 \u00b76 1 \u00b74 1 ",
+"chan": "3-dimensional"
+},
+"UOV": {
+"cbu": [
+"bre",
+"d4r",
+"lau",
+"mel",
+"mor",
+"mtw",
+"stf"
+],
+"sbu": [],
+"fd": 16.2,
+"rings": "12 4 \u00b710 4 \u00b78 2 \u00b76 15 \u00b75 15 \u00b74 21 ",
+"chan": "3-dimensional"
+},
+"PTO": {
+"cbu": [],
+"sbu": [],
+"fd": 18.2,
+"rings": "9 1 \u00b77 1 \u00b76 3 \u00b75 8 \u00b74 3 ",
+"chan": "2-dimensional"
+},
+"-IFU": {
+"cbu": [
+"d4r",
+"ddr"
+],
+"sbu": [],
+"fd": 12.1,
+"rings": "20 3 \u00b714 1 \u00b712 1 \u00b78 1 \u00b76 1 \u00b75 4 \u00b74 8 ",
+"chan": "3-dimensional"
+},
+"EWO": {
+"cbu": [
+"cas",
+"mso",
+"mtt",
+"ton"
+],
+"sbu": [],
+"fd": 19.1,
+"rings": "10 1 \u00b76 4 \u00b75 2 ",
+"chan": "1-dimensional"
+},
+"POR": {
+"cbu": [
+"d4r",
+"phi"
+],
+"sbu": [],
+"fd": 17.6,
+"rings": "8 4 \u00b76 3 \u00b74 5 ",
+"chan": "3-dimensional"
+},
+"NES": {
+"cbu": [
+"cas",
+"non",
+"ton"
+],
+"sbu": [
+"5-1 AND 5 (2:1)"
+],
+"fd": 16.4,
+"rings": "10 1 \u00b76 2 \u00b75 5 \u00b74 2 ",
+"chan": "2-dimensional"
+},
+"LEV": {
+"cbu": [
+"d6r",
+"lev"
+],
+"sbu": [
+"6"
+],
+"fd": 15.9,
+"rings": "8 1 \u00b76 3 \u00b74 2 ",
+"chan": "2-dimensional"
+},
+"SFN": {
+"cbu": [
+"cas",
+"jbw",
+"mtw"
+],
+"sbu": [
+"5-3"
+],
+"fd": 16.6,
+"rings": "14 1 \u00b76 6 \u00b75 2 \u00b74 2 ",
+"chan": "1-dimensional"
+},
+"UFI": {
+"cbu": [
+"d4r",
+"lta",
+"rth"
+],
+"sbu": [
+"8"
+],
+"fd": 15.2,
+"rings": "8 2 \u00b76 1 \u00b75 1 \u00b74 4 ",
+"chan": "2-dimensional"
+},
+"-SSO": {
+"cbu": [
+"bik",
+"cas",
+"jbw",
+"mor",
+"mtw"
+],
+"sbu": [],
+"fd": 16.7,
+"rings": "18 2 \u00b76 13 \u00b75 14 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"SAO": {
+"cbu": [
+"aww",
+"lau",
+"sti"
+],
+"sbu": [
+"4"
+],
+"fd": 14.2,
+"rings": "12 3 \u00b76 3 \u00b74 5 ",
+"chan": "3-dimensional"
+},
+"AFX": {
+"cbu": [
+"aft",
+"d6r",
+"gme"
+],
+"sbu": [
+"6-6",
+"4-2",
+"6",
+"4"
+],
+"fd": 15.1,
+"rings": "8 2 \u00b76 2 \u00b74 4 ",
+"chan": "3-dimensional"
+},
+"ETL": {
+"cbu": [
+"bik",
+"mor"
+],
+"sbu": [],
+"fd": 18.0,
+"rings": "8 5 \u00b76 1 \u00b75 5 \u00b74 2 ",
+"chan": "2-dimensional"
+},
+"SFO": {
+"cbu": [
+"sti"
+],
+"sbu": [
+"6-2",
+"4-4-",
+"4"
+],
+"fd": 15.2,
+"rings": "12 1 \u00b78 1 \u00b76 3 \u00b74 5 ",
+"chan": "2-dimensional"
+},
+"-WEN": {
+"cbu": [
+"can",
+"d6r"
+],
+"sbu": [
+"6-1 AND 6 (2:1)"
+],
+"fd": 16.6,
+"rings": "10 1 \u00b78 1 \u00b76 2 \u00b74 3 ",
+"chan": "3-dimensional"
+},
+"-IRT": {
+"cbu": [
+"d4r",
+"lau",
+"mel",
+"stf"
+],
+"sbu": [],
+"fd": 11.7,
+"rings": "28 2 \u00b712 2 \u00b76 8 \u00b75 4 \u00b74 13 ",
+"chan": "3-dimensional"
+},
+"MTW": {
+"cbu": [
+"bik",
+"cas",
+"jbw",
+"mtw"
+],
+"sbu": [
+"5-[1,1]"
+],
+"fd": 18.2,
+"rings": "12 1 \u00b76 6 \u00b75 2 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"IFY": {
+"cbu": [
+"d4r",
+"sod",
+"sti"
+],
+"sbu": [],
+"fd": 17.6,
+"rings": "8 2 \u00b76 1 \u00b74 5 ",
+"chan": "3-dimensional"
+},
+"CFI": {
+"cbu": [
+"cas",
+"mtt",
+"ton"
+],
+"sbu": [
+"5-[1,1,1]"
+],
+"fd": 16.8,
+"rings": "14 1 \u00b76 3 \u00b75 2 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"ITG": {
+"cbu": [
+"bre",
+"d4r",
+"mel",
+"mor",
+"mtw",
+"stf"
+],
+"sbu": [],
+"fd": 16.6,
+"rings": "12 2 \u00b710 5 \u00b76 6 \u00b75 11 \u00b74 9 ",
+"chan": "3-dimensional"
+},
+"DDR": {
+"cbu": [
+"ddr",
+"mtn"
+],
+"sbu": [
+"combinations only"
+],
+"fd": 17.9,
+"rings": "8 1 \u00b76 2 \u00b75 5 \u00b74 1 ",
+"chan": "2-dimensional"
+},
+"IWR": {
+"cbu": [
+"bre",
+"d4r",
+"lau",
+"mel"
+],
+"sbu": [
+"1-5-1"
+],
+"fd": 15.6,
+"rings": "12 2 \u00b710 1 \u00b76 4 \u00b75 2 \u00b74 6 ",
+"chan": "3-dimensional"
+},
+"-SVR": {
+"cbu": [
+"cas",
+"mfi",
+"mor"
+],
+"sbu": [],
+"fd": 17.2,
+"rings": "10 5 \u00b76 4 \u00b75 19 \u00b74 1 ",
+"chan": "3-dimensional"
+},
+"SWY": {
+"cbu": [
+"can",
+"d6r",
+"gme"
+],
+"sbu": [],
+"fd": 16.1,
+"rings": "8 2 \u00b76 4 \u00b74 5 ",
+"chan": "3-dimensional"
+},
+"IFR": {
+"cbu": [
+"bea",
+"lau"
+],
+"sbu": [
+"6-2"
+],
+"fd": 17.2,
+"rings": "12 2 \u00b76 4 \u00b75 1 \u00b74 4 ",
+"chan": "1-dimensional"
+},
+"BOF": {
+"cbu": [
+"mel"
+],
+"sbu": [],
+"fd": 18.3,
+"rings": "10 1 \u00b76 4 \u00b75 1 \u00b74 2 ",
+"chan": "1-dimensional"
+},
+"SAF": {
+"cbu": [
+"afi",
+"bog"
+],
+"sbu": [],
+"fd": 19.0,
+"rings": "12 1 \u00b76 14 \u00b74 2 ",
+"chan": "1-dimensional"
+},
+"PHI": {
+"cbu": [
+"phi"
+],
+"sbu": [
+"8",
+"4"
+],
+"fd": 16.4,
+"rings": "8 3 \u00b74 4 ",
+"chan": "3-dimensional"
+},
+"-PAR": {
+"cbu": [],
+"sbu": [
+"4"
+],
+"fd": 19.5,
+"rings": "10 1 \u00b78 1 \u00b76 3 \u00b74 2 ",
+"chan": "1-dimensional"
+},
+"BSV": {
+"cbu": [],
+"sbu": [],
+"fd": 18.7,
+"rings": "12 1 \u00b76 1 \u00b74 2 ",
+"chan": "3-dimensional"
+},
+"EVF": {
+"cbu": [],
+"sbu": [],
+"fd": 16.7,
+"rings": "12 1 \u00b78 3 \u00b75 5 \u00b74 2 ",
+"chan": "2-dimensional"
+},
+"DFT": {
+"cbu": [],
+"sbu": [
+"4"
+],
+"fd": 17.7,
+"rings": "8 2 \u00b76 1 \u00b74 2 ",
+"chan": "3-dimensional"
+},
+"UEI": {
+"cbu": [],
+"sbu": [
+"6",
+"4-2",
+"4"
+],
+"fd": 17.5,
+"rings": "8 2 \u00b76 2 \u00b74 4 ",
+"chan": "2-dimensional"
+},
+"ASV": {
+"cbu": [
+"d4r",
+"lau"
+],
+"sbu": [
+"4-1"
+],
+"fd": 19.1,
+"rings": "12 1 \u00b76 2 \u00b74 2 ",
+"chan": "1-dimensional"
+},
+"OSI": {
+"cbu": [
+"ats",
+"lau"
+],
+"sbu": [
+"6-2"
+],
+"fd": 17.7,
+"rings": "12 1 \u00b76 3 \u00b74 2 ",
+"chan": "1-dimensional"
+},
+"AFS": {
+"cbu": [
+"afs",
+"afy",
+"bph"
+],
+"sbu": [
+"6\u00e2\u0088\u00971"
+],
+"fd": 14.6,
+"rings": "12 1 \u00b78 1 \u00b76 1 \u00b74 3 ",
+"chan": "3-dimensional"
+},
+"WEI": {
+"cbu": [
+"lov",
+"vsv"
+],
+"sbu": [
+"spiro-5"
+],
+"fd": 16.5,
+"rings": "10 1 \u00b78 1 \u00b76 1 \u00b74 1 \u00b73 1 ",
+"chan": "3-dimensional"
+},
+"BRE": {
+"cbu": [
+"bre"
+],
+"sbu": [
+"4"
+],
+"fd": 18.3,
+"rings": "8 2 \u00b76 1 \u00b75 2 \u00b74 2 ",
+"chan": "2-dimensional"
+},
+"TON": {
+"cbu": [
+"bik",
+"jbw",
+"mtt",
+"ton"
+],
+"sbu": [
+"5-1"
+],
+"fd": 18.1,
+"rings": "10 1 \u00b76 3 \u00b75 1 ",
+"chan": "1-dimensional"
+},
+"JSR": {
+"cbu": [
+"d6r",
+"lov"
+],
+"sbu": [],
+"fd": 12.3,
+"rings": "11 1 \u00b76 2 \u00b74 1 \u00b73 2 ",
+"chan": "3-dimensional"
+},
+"EDI": {
+"cbu": [
+"nat"
+],
+"sbu": [
+"4=1"
+],
+"fd": 16.3,
+"rings": "8 2 \u00b74 2 ",
+"chan": "3-dimensional"
+},
+"MVY": {
+"cbu": [],
+"sbu": [],
+"fd": 21.0,
+"rings": "10 1 \u00b76 3 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"EAB": {
+"cbu": [
+"d6r",
+"eab",
+"gme"
+],
+"sbu": [
+"6",
+"4"
+],
+"fd": 16.0,
+"rings": "8 1 \u00b76 3 \u00b74 3 ",
+"chan": "2-dimensional"
+},
+"EMT": {
+"cbu": [
+"d6r",
+"sod"
+],
+"sbu": [
+"6-6",
+"6-2",
+"6",
+"4-2",
+"1-4-1",
+"4"
+],
+"fd": 13.3,
+"rings": "12 2 \u00b76 4 \u00b74 6 ",
+"chan": "3-dimensional"
+},
+"NPT": {
+"cbu": [
+"lov",
+"obw",
+"vsv"
+],
+"sbu": [],
+"fd": 13.5,
+"rings": "8 2 \u00b74 1 \u00b73 2 ",
+"chan": "3-dimensional"
+},
+"-SYT": {
+"cbu": [
+"clo",
+"d4r"
+],
+"sbu": [],
+"fd": 12.2,
+"rings": "24 1 \u00b78 2 \u00b76 1 \u00b74 4 ",
+"chan": "3-dimensional"
+},
+"JES": {
+"cbu": [
+"sgt"
+],
+"sbu": [],
+"fd": 15.3,
+"rings": "18 1 \u00b76 1 \u00b75 2 \u00b74 1 \u00b73 1 ",
+"chan": "1-dimensional"
+},
+"UWY": {
+"cbu": [
+"d4r",
+"lau",
+"stf"
+],
+"sbu": [],
+"fd": 16.3,
+"rings": "12 1 \u00b710 6 \u00b76 7 \u00b75 5 \u00b74 10 ",
+"chan": "3-dimensional"
+},
+"MSO": {
+"cbu": [
+"d6r",
+"lau",
+"mso"
+],
+"sbu": [
+"2-6-2",
+"4-1"
+],
+"fd": 17.8,
+"rings": "6 7 \u00b74 2 ",
+"chan": "0-dimensional"
+},
+"ITT": {
+"cbu": [
+"d4r",
+"mel"
+],
+"sbu": [],
+"fd": 12.8,
+"rings": "18 1 \u00b710 1 \u00b76 2 \u00b75 2 \u00b74 3 \u00b73 1 ",
+"chan": "3-dimensional"
+},
+"SVV": {
+"cbu": [
+"ast",
+"d4r",
+"rte",
+"rut"
+],
+"sbu": [],
+"fd": 18.0,
+"rings": "6 5 \u00b75 2 \u00b74 6 ",
+"chan": "0-dimensional"
+},
+"RRO": {
+"cbu": [
+"bre"
+],
+"sbu": [
+"4-4=1"
+],
+"fd": 17.9,
+"rings": "10 3 \u00b78 1 \u00b75 3 \u00b74 2 ",
+"chan": "2-dimensional"
+},
+"IFO": {
+"cbu": [
+"lau"
+],
+"sbu": [],
+"fd": 17.3,
+"rings": "16 3 \u00b76 9 \u00b74 2 ",
+"chan": "1-dimensional"
+},
+"ITE": {
+"cbu": [
+"rth"
+],
+"sbu": [
+"4"
+],
+"fd": 15.7,
+"rings": "8 2 \u00b76 1 \u00b75 2 \u00b74 3 ",
+"chan": "2-dimensional"
+},
+"NJW": {
+"cbu": [
+"bea",
+"d5r",
+"mor",
+"mtw"
+],
+"sbu": [],
+"fd": 12.4,
+"rings": "22 1 \u00b712 3 \u00b710 1 \u00b76 3 \u00b75 16 \u00b74 14 ",
+"chan": "3-dimensional"
+},
+"IWV": {
+"cbu": [
+"cas",
+"d4r",
+"non",
+"ton"
+],
+"sbu": [
+"5-1 and 5-[1,1] (2:1)"
+],
+"fd": 15.0,
+"rings": "12 1 \u00b76 2 \u00b75 5 \u00b74 4 ",
+"chan": "2-dimensional"
+},
+"AWO": {
+"cbu": [],
+"sbu": [
+"6",
+"4-2",
+"4"
+],
+"fd": 18.2,
+"rings": "8 2 \u00b76 2 \u00b74 4 ",
+"chan": "2-dimensional"
+},
+"TOL": {
+"cbu": [
+"can",
+"lio",
+"los"
+],
+"sbu": [
+"4",
+"6"
+],
+"fd": 17.9,
+"rings": "6 14 \u00b74 6 ",
+"chan": "0-dimensional"
+},
+"ABW": {
+"cbu": [
+"abw"
+],
+"sbu": [
+"8",
+"4"
+],
+"fd": 17.6,
+"rings": "8 1 \u00b76 1 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"ANO": {
+"cbu": [
+"ave",
+"can",
+"d6r",
+"eab",
+"gme"
+],
+"sbu": [],
+"fd": 16.5,
+"rings": "8 2 \u00b76 6 \u00b74 6 ",
+"chan": "2-"
+},
+"NON": {
+"cbu": [
+"non"
+],
+"sbu": [
+"6 AND 5 (1:1)"
+],
+"fd": 17.6,
+"rings": "6 2 \u00b75 3 \u00b74 1 ",
+"chan": "0-dimensional"
+},
+"ATS": {
+"cbu": [
+"ats"
+],
+"sbu": [
+"12",
+"6",
+"4"
+],
+"fd": 16.1,
+"rings": "12 1 \u00b76 3 \u00b74 2 ",
+"chan": "1-dimensional"
+},
+"SFE": {
+"cbu": [
+"bik",
+"jbw",
+"mtt",
+"ton"
+],
+"sbu": [
+"5-3 AND 5-1 (1:1)"
+],
+"fd": 16.9,
+"rings": "12 1 \u00b76 5 \u00b75 2 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"RUT": {
+"cbu": [
+"rte",
+"rut"
+],
+"sbu": [
+"6"
+],
+"fd": 18.1,
+"rings": "8 1 \u00b76 4 \u00b75 2 \u00b74 3 ",
+"chan": "0-dimensional"
+},
+"SOV": {
+"cbu": [
+"d4r",
+"lau",
+"mor",
+"mtw",
+"stf"
+],
+"sbu": [],
+"fd": 13.3,
+"rings": "12 5 \u00b710 1 \u00b76 5 \u00b75 7 \u00b74 11 ",
+"chan": "3-dimensional"
+},
+"JRY": {
+"cbu": [
+"bog"
+],
+"sbu": [],
+"fd": 18.5,
+"rings": "10 3 \u00b76 6 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"PON": {
+"cbu": [],
+"sbu": [
+"4-2"
+],
+"fd": 18.2,
+"rings": "10 3 \u00b76 7 \u00b74 3 ",
+"chan": "1-dimensional"
+},
+"BOZ": {
+"cbu": [
+"boz",
+"lov"
+],
+"sbu": [],
+"fd": 12.9,
+"rings": "10 2 \u00b78 4 \u00b76 1 \u00b74 1 \u00b73 6 ",
+"chan": "3-dimensional"
+},
+"ITR": {
+"cbu": [
+"d4r",
+"lau",
+"stf"
+],
+"sbu": [],
+"fd": 17.4,
+"rings": "10 2 \u00b79 2 \u00b76 7 \u00b75 5 \u00b74 6 ",
+"chan": "3-dimensional"
+},
+"CHA": {
+"cbu": [
+"cha",
+"d6r"
+],
+"sbu": [
+"6-6",
+"6",
+"4-2",
+"4"
+],
+"fd": 15.1,
+"rings": "8 1 \u00b76 1 \u00b74 2 ",
+"chan": "3-dimensional"
+},
+"-ERS": {
+"cbu": [],
+"sbu": [],
+"fd": 12.3,
+"rings": "24 1 \u00b76 1 \u00b75 6 ",
+"chan": "1-dimensional"
+},
+"APD": {
+"cbu": [],
+"sbu": [
+"8",
+"6-2",
+"4"
+],
+"fd": 18.0,
+"rings": "8 2 \u00b76 4 \u00b74 2 ",
+"chan": "2-dimensional"
+},
+"NAB": {
+"cbu": [
+"lov",
+"vsv"
+],
+"sbu": [
+"4-1",
+"1-3-1"
+],
+"fd": 16.1,
+"rings": "9 1 \u00b78 1 \u00b74 1 \u00b73 1 ",
+"chan": "3-dimensional"
+},
+"MER": {
+"cbu": [
+"d8r",
+"pau"
+],
+"sbu": [
+"8-8",
+"8",
+"4"
+],
+"fd": 16.4,
+"rings": "8 3 \u00b74 3 ",
+"chan": "3-dimensional"
+},
+"DAC": {
+"cbu": [
+"mor"
+],
+"sbu": [
+"5-1"
+],
+"fd": 17.5,
+"rings": "10 1 \u00b78 1 \u00b75 5 \u00b74 1 ",
+"chan": "2-dimensional"
+},
+"AFI": {
+"cbu": [
+"afi",
+"bog"
+],
+"sbu": [
+"12",
+"6",
+"4"
+],
+"fd": 16.9,
+"rings": "12 1 \u00b76 4 \u00b74 1 ",
+"chan": "1-dimensional"
+},
+"IFW": {
+"cbu": [
+"ifw",
+"rte"
+],
+"sbu": [],
+"fd": 15.8,
+"rings": "10 1 \u00b78 1 \u00b76 4 \u00b75 4 \u00b74 4 ",
+"chan": "3-dimensional"
+},
+"RTE": {
+"cbu": [
+"rte"
+],
+"sbu": [
+"6",
+"5-1"
+],
+"fd": 17.2,
+"rings": "8 1 \u00b76 2 \u00b75 1 \u00b74 3 ",
+"chan": "1-dimensional"
+},
+"LIO": {
+"cbu": [
+"can",
+"lio",
+"los"
+],
+"sbu": [
+"6",
+"4"
+],
+"fd": 17.6,
+"rings": "6 8 \u00b74 3 ",
+"chan": "0-dimensional"
+},
+"NSI": {
+"cbu": [
+"bik",
+"cas"
+],
+"sbu": [
+"5-1"
+],
+"fd": 18.8,
+"rings": "8 1 \u00b76 3 \u00b75 1 ",
+"chan": "1-dimensional"
+},
+"LOS": {
+"cbu": [
+"can",
+"los"
+],
+"sbu": [
+"6-2",
+"6",
+"4"
+],
+"fd": 16.9,
+"rings": "6 4 \u00b74 1 ",
+"chan": "0-dimensional"
+},
+"BIK": {
+"cbu": [
+"bik"
+],
+"sbu": [
+"5-1"
+],
+"fd": 18.7,
+"rings": "8 1 \u00b76 1 \u00b75 1 ",
+"chan": "1-dimensional"
+},
+"SGT": {
+"cbu": [
+"sgt"
+],
+"sbu": [
+"5-3"
+],
+"fd": 17.5,
+"rings": "6 2 \u00b75 2 \u00b74 2 ",
+"chan": "0-dimensional"
+},
+"HZF": {
+"cbu": [
+"bea",
+"d4r",
+"mor",
+"mtw"
+],
+"sbu": [],
+"fd": 10.8,
+"rings": "20 2 \u00b716 2 \u00b76 1 \u00b75 6 \u00b74 8 ",
+"chan": "3-dimensional"
+},
+"MEL": {
+"cbu": [
+"cas",
+"mel",
+"mfi",
+"mor"
+],
+"sbu": [
+"5-1"
+],
+"fd": 17.4,
+"rings": "10 3 \u00b78 2 \u00b76 4 \u00b75 5 \u00b74 2 ",
+"chan": "3-dimensional"
+},
+"EWS": {
+"cbu": [
+"fer",
+"mor"
+],
+"sbu": [],
+"fd": 17.3,
+"rings": "10 1 \u00b76 2 \u00b75 5 \u00b74 2 ",
+"chan": "2-dimensional"
+},
+"LTJ": {
+"cbu": [],
+"sbu": [],
+"fd": 18.5,
+"rings": "8 3 \u00b76 2 \u00b74 1 ",
+"chan": "3-dimensional"
+}
+}

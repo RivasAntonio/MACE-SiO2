@@ -1,0 +1,2 @@
+Model	Structure	Pressure_Label	Pressure_GPa	Num_Atoms	Total_Energy_eV	Energy_per_atom_eV	Volume_ang3	Volume_per_atom_ang3	FD_Si_T_per_1000ang3	a_ang	b_ang	c_ang	alpha_deg	beta_deg	gamma_deg	Space_Group	Space_Group_Number	Optimization_Time_s	Status
+MACE-m0	ZEO-5	posit_00.00GPa	0.0	288	-2266.507961168238	-7.8698193096119375	9155.609092993061	31.790309350670352	10.48537557959638	25.753724706717897	25.151964887879856	14.627796961672813	90.0002735547957	104.92468062067829	89.999812846686	C2/c (15)	15	182.64	Converged

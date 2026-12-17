@@ -1,0 +1,32 @@
+Topology	Category	Rings_3MR	Train_Frames	Val_Frames	Test_Frames	Total_Frames
+coe	Dense silica polymorph	0	234	34	33	301
+cri	Dense silica polymorph	0	752	65	83	900
+qua	Dense silica polymorph	0	469	68	66	603
+tri	Dense silica polymorph	0	713	96	91	900
+OBW	Small-pore zeolite (8MR / 3MR)	48	695	93	94	882
+WEI	Small-pore zeolite (8MR / 3MR)	32	700	72	82	854
+AFX	Small-pore zeolite (8MR)	0	938	112	121	1171
+AST	Small-pore zeolite (8MR / D4R)	0	646	77	81	804
+CHA	Small-pore zeolite (8MR)	0	812	101	92	1005
+EAB	Small-pore zeolite (8MR)	0	789	108	108	1005
+EZT	Small-pore zeolite (8MR)	0	785	115	105	1005
+GOO	Small-pore zeolite (8MR)	0	923	104	118	1145
+ITW	Small-pore zeolite (8MR)	0	154	25	22	201
+LTA	Small-pore zeolite (8MR / D4R)	0	813	87	105	1005
+PHI	Small-pore zeolite (8MR)	0	157	26	18	201
+RHO	Small-pore zeolite (8MR / D8R)	0	927	129	101	1157
+THO	Small-pore zeolite (8MR)	0	802	111	92	1005
+FER	Medium-pore zeolite (10MR)	0	803	110	92	1005
+HEU	Medium-pore zeolite (10MR)	0	854	100	128	1082
+ITE	Medium-pore zeolite (10MR)	0	224	26	27	277
+LAU	Medium-pore zeolite (10MR)	0	816	100	89	1005
+MEL	Medium-pore zeolite (10MR)	0	772	90	103	965
+MFI	Medium-pore zeolite (10MR)	0	743	91	92	926
+STT	Medium-pore zeolite (10MR)	0	786	102	117	1005
+AFI	Large-pore zeolite (12MR)	0	796	106	103	1005
+FAU	Large-pore zeolite (12MR / D6R)	0	801	106	98	1005
+IFR	Large-pore zeolite (12MR)	0	820	98	87	1005
+ISV	Large-pore zeolite (12MR)	0	816	95	94	1005
+IWR	Large-pore zeolite (12MR)	0	810	98	97	1005
+MOR	Large-pore zeolite (12MR)	0	809	102	106	1017
+ZEO-5	Extra-large-pore zeolite (16MR)	0	46	3	7	56

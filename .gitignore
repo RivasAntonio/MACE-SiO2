@@ -1,0 +1,28 @@
+# Zenodo raw trajectories, logs, and >100 MB archives (do not track in Git)
+raw/
+training_outputs/
+*.traj
+*.lammpstrj
+*.log
+*.out
+*.err
+*.h5
+*.tar.gz
+*.tar.bz2
+*.tgz
+
+# Large foundation models (hosted in Zenodo 01_models_and_training_configs.tar.gz)
+models/mace_agnesi_medium.model
+models/MACE-matpes-r2scan-omat-ft.model
+
+# Proprietary VASP pseudopotentials & wavefunctions
+POTCAR
+CHG
+CHGCAR
+WAVECAR
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,21 @@
+name: mace-sio2
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10,<3.13
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib>=3.7
+  - seaborn
+  - pillow
+  - ase
+  - spglib
+  - phonopy
+  - scikit-learn
+  - pip
+  - pip:
+      - dscribe==2.1.2
+      # Optional (for running MD/optimizations/training on GPU/HPC):
+      # - mace-torch==0.3.15
+      # - deepmd-kit

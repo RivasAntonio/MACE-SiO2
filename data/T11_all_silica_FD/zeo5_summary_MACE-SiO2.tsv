@@ -1,0 +1,2 @@
+Model	Structure	Pressure_Label	Pressure_GPa	Num_Atoms	Total_Energy_eV	Energy_per_atom_eV	Volume_ang3	Volume_per_atom_ang3	FD_Si_T_per_1000ang3	a_ang	b_ang	c_ang	alpha_deg	beta_deg	gamma_deg	Space_Group	Space_Group_Number	Optimization_Time_s	Status
+MACE-SiO2	ZEO-5	posit_00.00GPa	0.0	288	-2795.720016352676	-9.707361167891236	8816.461173405562	30.6127124076582	10.888722596497047	25.488720648680157	24.848829073306245	14.40521109529833	89.99787321298923	104.91262042808457	89.99922679143715	P2_1/c (14)	14	162.02	Converged

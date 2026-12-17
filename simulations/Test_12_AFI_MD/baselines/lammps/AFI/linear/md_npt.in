@@ -1,0 +1,94 @@
+# LAMMPS input for AFI (linear) NPT+NVT Molecular Dynamics
+# Equivalent to Python NPT equilibration (200ps) + NVT production (1ns) at 300K
+# Pressure: 0 bar | Timestep: 1.0 fs
+#
+units      metal
+boundary   p p p
+atom_style full
+
+# Force field setup
+bond_style     harmonic
+angle_style    harmonic
+pair_style     hybrid buck/coul/long/cs 12.0 lj/cut/coul/long 12.0
+read_data      optimized_AFI_linear.data
+kspace_style   ewald 1e-8
+pair_modify    table 0
+special_bonds  lj 0.0 0.0 0.00000 coul 0.0 0.0 0.00000
+
+neighbor 2.0 bin
+neigh_modify delay 0 every 1 check yes
+
+# PAIR COEFFICIENTS
+pair_coeff 1 1 lj/cut/coul/long  0.00000000  1.00000000
+pair_coeff 1 2 lj/cut/coul/long  0.00000000  1.00000000
+pair_coeff 1 3 buck/coul/long/cs 1283.90674  0.320520014  10.6615782
+pair_coeff 2 2 lj/cut/coul/long  0.00000000  1.00000000
+pair_coeff 2 3 lj/cut/coul/long  0.00000000  1.00000000
+pair_coeff 3 3 buck/coul/long/cs 22763.9961  0.148999989  27.8782978
+
+# MD parameters
+variable TK            equal 300         # Temperature (K)
+variable Pbar          equal 0.0         # Pressure (bar)
+variable dt            equal 0.00025       # 1.0 fs timestep
+variable tdamp         equal 100*${dt}   # Thermostat damping (100 fs)
+variable pdamp         equal 1000*${dt}  # Barostat damping (1000 fs)
+variable seed          equal 12345
+
+# Phase durations
+variable equil_steps   equal 800000      # 200 ps NPT equilibration
+variable prod_steps    equal 4000000     # 1.0 ns NVT production
+
+timestep ${dt}
+
+# ===============================
+# EQUILIBRATION PHASE (NPT)
+# ===============================
+print "Starting NPT equilibration (200 ps) at ${TK} K"
+
+# Initialize velocities at low temperature and ramp up
+velocity all create 10.0 ${seed} dist gaussian mom yes rot yes
+fix npt_equil all npt temp ${TK} ${TK} ${tdamp} tri ${Pbar} ${Pbar} ${pdamp}
+
+# Output
+dump        equil_dump all custom 100 outputs_md/equilibration_npt.lammpstrj element xs ys zs
+dump_modify equil_dump element Si O H first yes sort id
+thermo      1000
+thermo_style custom step temp press vol pe ke etotal lx ly lz
+
+run ${equil_steps}
+
+# Cleanup equilibration phase
+unfix npt_equil
+undump equil_dump
+
+# Save equilibrated structure
+write_data outputs_md/equilibrated_300K.data
+write_dump all xyz outputs_md/equilibrated_300K.xyz modify element Si O H
+
+# ===============================
+# PRODUCTION PHASE (NVT Langevin)
+# ===============================
+print "Starting NVT production (1.0 ns) at ${TK} K"
+
+# Langevin thermostat (friction=0.01 -> damp = 1/0.01 = 100 fs)
+fix nvt_prod all langevin ${TK} ${TK} $(100.0*v_dt) ${seed} 
+fix nve all nve
+
+# Output
+dump        prod_dump all custom 100 outputs_md/production_nvt.lammpstrj element xs ys zs
+dump_modify prod_dump element Si O H first yes sort id
+thermo      1000
+thermo_style custom step temp press vol pe ke etotal lx ly lz
+
+run ${prod_steps}
+
+# Cleanup
+unfix nvt_prod
+unfix nve
+undump prod_dump
+
+# Save final structure
+write_data outputs_md/final_300K.data
+write_dump all xyz outputs_md/final_300K.xyz modify element Si O H
+
+print "MD simulation complete."

@@ -1,0 +1,72 @@
+[
+ {
+  "code": "AST",
+  "dE": 13.077947977185783,
+  "exp": 10.9,
+  "unc": 1.2,
+  "how": "from -0.2 GPa (V0 by linear P(V) with -0.4)"
+ },
+ {
+  "code": "CHA",
+  "dE": 14.568693006406475,
+  "exp": 11.4,
+  "unc": 1.5,
+  "how": "SP 0 GPa"
+ },
+ {
+  "code": "IFR",
+  "dE": 12.23032045108742,
+  "exp": 10.0,
+  "unc": 1.2,
+  "how": "SP 0 GPa"
+ },
+ {
+  "code": "ISV",
+  "dE": 15.134506858295607,
+  "exp": 14.4,
+  "unc": 1.1,
+  "how": "SP 0 GPa"
+ },
+ {
+  "code": "ITE",
+  "dE": 12.50958167065721,
+  "exp": 10.1,
+  "unc": 1.2,
+  "how": "from -0.4 GPa (V0 by linear P(V) with +1.0)"
+ },
+ {
+  "code": "MEL",
+  "dE": 11.294799148707481,
+  "exp": 8.2,
+  "unc": 1.3,
+  "how": "SP 0 GPa"
+ },
+ {
+  "code": "MFI",
+  "dE": 10.261113696712151,
+  "exp": 6.8,
+  "unc": 0.8,
+  "how": "SP 0 GPa"
+ },
+ {
+  "code": "STT",
+  "dE": 13.222092796337202,
+  "exp": 9.2,
+  "unc": 1.2,
+  "how": "SP 0 GPa"
+ },
+ {
+  "code": "AFI",
+  "dE": 10.866370654349693,
+  "exp": 7.2,
+  "unc": null,
+  "how": "SP 0 GPa"
+ },
+ {
+  "code": "FER",
+  "dE": 10.965333298800509,
+  "exp": 6.6,
+  "unc": null,
+  "how": "SP 0 GPa"
+ }
+]
